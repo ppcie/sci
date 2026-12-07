@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate,tools} from '../src/lib/calculos.mjs';
+const check=(a,b)=>assert.ok(Math.abs(a-b)<1e-8, `${a} != ${b}`);
+test('Conversor',()=>{const x=calculate('conversor',[600]);check(x[0][1],0.01);check(x[1][1],36);});
+test('Stevin',()=>check(calculate('stevin',[15,1000])[0][1],147.15));
+test('Velocidade e Reynolds',()=>{const x=calculate('velocidade',[400,65,1]);check(x[1][1],(400/60000)/(Math.PI*0.065**2/4));check(x[2][1],x[1][1]*0.065/1e-6);});
+test('Energia',()=>check(calculate('energia',[5,25,1,7])[0][1],38));
+test('Darcy',()=>check(calculate('darcy',[50,80,2,0.025,3])[2][1],(0.025*50/0.08+3)*4/19.62));
+test('Fator K',()=>check(calculate('fator-k',[80,2.25])[0][1],120));
+test('Paralelo',()=>{const x=calculate('paralelo',[300,4]);check(x[0][1],200);check(x[1][1],100);});
+test('Potência',()=>check(calculate('potencia',[600,40,70])[1][1],3.924/0.7));
+test('Validação das entradas',()=>{assert.throws(()=>calculate('potencia',[600,40,0]));assert.throws(()=>calculate('velocidade',[400,0,1]));assert.throws(()=>calculate('fator-k',[80,-1]));assert.throws(()=>calculate('stevin',[NaN,1000]));assert.throws(()=>calculate('conversor',[]));for(const [id,t] of Object.entries(tools)){assert.ok(calculate(id,t.fields.map(f=>f.initial)).length);assert.throws(()=>calculate(id,t.fields.map(f=>f.max+1)));}});

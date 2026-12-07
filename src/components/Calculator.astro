@@ -1,0 +1,17 @@
+---
+import { tools, calculate } from '../lib/calculos.mjs';
+const {id}: {id:string}=Astro.props;
+const tool=tools[id];
+if (!tool) throw new Error(`Ferramenta desconhecida: ${id}`);
+const format=(v:number)=>v.toLocaleString('pt-BR',{maximumSignificantDigits:7});
+const initial=calculate(id,tool.fields.map(f=>f.initial)).map(([label,v,unit])=>`${label}: ${format(v)} ${unit}`.trim()).join('\n');
+---
+<section class="calculator" id="ferramenta" data-calc={id}><h2>Ferramenta interativa</h2><h3>{tool.title}</h3><div class="fields">{tool.fields.map((f,i)=><label class="field">{f.label}<input type="number" name={`v${i}`} min={f.min} max={f.max} step={f.step} value={f.initial} required/></label>)}</div><output class="calc-result" aria-live="polite">{initial}</output><p class="calc-note">{tool.note}</p></section>
+<script>
+import { calculate } from '../lib/calculos.mjs';
+for (const root of document.querySelectorAll<HTMLElement>('[data-calc]')) {
+ const inputs=Array.from(root.querySelectorAll<HTMLInputElement>('input')); const output=root.querySelector<HTMLOutputElement>('output');
+ function update(){if(!output)return;try {if(inputs.some(i=>!i.validity.valid||i.value===''))throw new Error('Preencha os campos dentro dos limites permitidos.');const results=calculate(root.dataset.calc??'',inputs.map(i=>i.valueAsNumber)); output.textContent=results.map(([label,v,unit])=>`${label}: ${v.toLocaleString('pt-BR',{maximumSignificantDigits:7})} ${unit}`.trim()).join('\n');}catch(e){output.textContent=e instanceof Error?e.message:'Entrada inválida.';}}
+ inputs.forEach(input=>input.addEventListener('input',update));update();
+}
+</script>

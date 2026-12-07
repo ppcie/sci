@@ -1,0 +1,12 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import { areas } from '../../../data/areas';
+import { modulos } from '../../../data/modulos';
+import { moduleUrl } from '../../../lib/conteudos';
+export function getStaticPaths(){return areas.filter(a=>a.available).map(area=>({params:{area:area.slug},props:{area}}));}
+interface Props { area: (typeof areas)[number]; }
+const { area } = Astro.props;
+const modules=modulos.filter(m=>m.area===area.slug);
+---
+<Base title={area.title} description={area.description}><Breadcrumb items={[{label:'Áreas',href:'/areas/'},{label:area.title}]}/><p class="eyebrow">TRILHA DE ESTUDOS</p><h1>{area.title}</h1><p class="lead">{area.description} Revisão dos conceitos essenciais para hidrantes, chuveiros automáticos e bombeamento.</p><div class="metrics"><span><strong>{modules.length}</strong> módulos</span><span><strong>{modules.reduce((n,m)=>n+m.topics.length,0)}</strong> tópicos</span><span>Teoria + prática</span></div><div class="cards modules">{modules.map(m=><article class="card module-card"><span class="module-number">{String(m.n).padStart(2,'0')}</span><h2>{m.title}</h2><p>{m.description}</p><details><summary>{m.topics.length} tópicos do programa</summary><ol class="topic-preview">{m.topics.map(([n,t])=><li><span>{n}</span> {t}</li>)}</ol></details><a class="button" href={moduleUrl(m.area,m.slug)}>Estudar módulo →</a></article>)}</div></Base>

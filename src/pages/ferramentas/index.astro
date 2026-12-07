@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { publicados,contentUrl } from '../../lib/conteudos';
+import { tools } from '../../lib/calculos.mjs';
+const entries=(await publicados()).filter(e=>e.data.tool&&tools[e.data.tool]);
+---
+<Base title="Ferramentas"><h1>Ferramentas interativas</h1><p class="lead">Calculadoras didáticas integradas aos conteúdos. Confira as hipóteses antes de interpretar os resultados.</p><div class="cards">{entries.map(e=><article class="card"><Icon name="calculator"/><h2>{tools[e.data.tool!].title}</h2><p>{tools[e.data.tool!].note}</p><a class="button" href={`${contentUrl(e)}#ferramenta`}>Abrir ferramenta →</a></article>)}</div></Base>

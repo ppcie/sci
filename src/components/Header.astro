@@ -1,0 +1,6 @@
+---
+import Logo from './Logo.astro';
+const links = [['/','Início'],['/areas/','Áreas'],['/biblioteca/','Biblioteca'],['/ferramentas/','Ferramentas'],['/sobre/','Sobre']];
+const path = Astro.url.pathname;
+---
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="/" aria-label="SCI – início"><Logo/><span><strong>EDRIOBRANCO</strong><small>SEGURANÇA CONTRA INCÊNDIO</small></span></a><nav class="desktop-nav" aria-label="Menu principal">{links.map(([url,label])=><a href={url} aria-current={path===url?'page':undefined}>{label}</a>)}</nav><details class="mobile-nav"><summary>Menu</summary><nav aria-label="Menu móvel">{links.map(([url,label])=><a href={url} aria-current={path===url?'page':undefined}>{label}</a>)}</nav></details></div></header>

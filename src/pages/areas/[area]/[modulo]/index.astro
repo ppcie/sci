@@ -1,0 +1,13 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Breadcrumb from '../../../../components/Breadcrumb.astro';
+import { areas } from '../../../../data/areas';
+import { modulos } from '../../../../data/modulos';
+import { publicados, contentUrl, moduleUrl } from '../../../../lib/conteudos';
+export function getStaticPaths(){return modulos.filter(m=>areas.some(a=>a.slug===m.area&&a.available)).map(m=>({params:{area:m.area,modulo:m.slug},props:{m}}));}
+interface Props { m: (typeof modulos)[number]; }
+const { m } = Astro.props;
+const area=areas.find(a=>a.slug===m.area)!;
+const entries=(await publicados()).filter(e=>e.data.area===m.area&&e.data.module===m.slug);
+---
+<Base title={m.title} description={m.description}><Breadcrumb items={[{label:area.title,href:`/areas/${area.slug}/`},{label:m.title}]}/><p class="eyebrow">MÓDULO {String(m.n).padStart(2,'0')}</p><h1>{m.title}</h1><p class="lead">{m.description}</p><section class="paper"><h2>Programa do módulo</h2><ol class="topic-preview">{m.topics.map(([n,t])=><li><span>{n}</span> {t}</li>)}</ol></section><section class="section"><h2>Conteúdos disponíveis</h2><div class="cards">{entries.map(e=><article class="card"><p class="eyebrow">{e.data.type}</p><h3>{e.data.title}</h3><p>{e.data.description}</p><a class="button" href={contentUrl(e)}>Abrir conteúdo →</a></article>)}</div>{entries.length===0&&<p>Conteúdo em preparação.</p>}</section><a href={`/areas/${m.area}/`}>← Todos os módulos</a></Base>

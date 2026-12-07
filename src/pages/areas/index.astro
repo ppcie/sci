@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';
+import AreaCard from '../../components/AreaCard.astro';
+import { areas } from '../../data/areas';
+---
+<Base title="Áreas do conhecimento"><h1>Áreas do conhecimento</h1><p class="lead">Fundamentos e aplicações de engenharia de segurança contra incêndio.</p><div class="cards">{areas.map(area=><AreaCard area={area}/>)}</div></Base>

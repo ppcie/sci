@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import AreaCard from '../components/AreaCard.astro';
+import { areas } from '../data/areas';
+import { modulos } from '../data/modulos';
+---
+<Base><section class="hero"><div><p class="eyebrow gold">PORTAL SCI</p><h1>Ciência, engenharia<br/> e proteção à vida.</h1><p>Fundamentos científicos e aplicações em Segurança Contra Incêndio. Aprenda com teoria, exercícios e ferramentas interativas.</p><a class="button" href="/areas/hidraulica/">Explorar hidráulica →</a></div><img src="/images/hero-sci.svg" alt="Esquema de reservatório, tubulação, bomba e instrumento de pressão" width="480" height="300"/></section><section class="section" id="areas"><h2>Áreas do conhecimento</h2><p class="muted">Explore os fundamentos e suas aplicações.</p><div class="cards">{areas.map(area=><AreaCard area={area}/>)}</div></section><section class="feature"><div><p class="eyebrow">EM DESTAQUE</p><h2>Fundamentos de hidráulica</h2><p>{modulos.length} módulos · {modulos.reduce((n,m)=>n+m.topics.length,0)} tópicos · Aplicações a hidrantes, chuveiros automáticos e bombeamento.</p></div><a class="button secondary" href="/areas/hidraulica/">Conhecer a trilha →</a></section></Base>

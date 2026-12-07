@@ -1,0 +1,7 @@
+---
+import Icon from './Icon.astro';
+import type { areas } from '../data/areas';
+interface Props { area: (typeof areas)[number]; }
+const { area } = Astro.props;
+---
+<article class="card area-card"><Icon name={area.icon}/><h3>{area.title}</h3><p>{area.description}</p>{area.available ? <a class="button" href={`/areas/${area.slug}/`}>Acessar área <span aria-hidden="true">→</span></a> : <span class="status">Planejado</span>}</article>

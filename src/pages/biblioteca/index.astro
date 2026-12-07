@@ -1,0 +1,7 @@
+---
+import Base from '../../layouts/Base.astro';
+import { publicados,contentUrl } from '../../lib/conteudos';
+import { modulos } from '../../data/modulos';
+const entries=(await publicados()).sort((a,b)=>(modulos.find(m=>m.slug===a.data.module&&m.area===a.data.area)?.n??0)-(modulos.find(m=>m.slug===b.data.module&&m.area===b.data.area)?.n??0)||a.data.order-b.data.order);
+---
+<Base title="Biblioteca"><h1>Biblioteca</h1><p class="lead">Aulas, artigos e exercícios disponíveis.</p><div class="cards">{entries.map(e=><article class="card"><p class="eyebrow">{e.data.type}</p><h2>{e.data.title}</h2><p>{e.data.description}</p><a class="button" href={contentUrl(e)}>Ler conteúdo →</a></article>)}</div></Base>
