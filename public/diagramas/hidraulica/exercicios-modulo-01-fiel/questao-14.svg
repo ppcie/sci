@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 580" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Sistema de bombeamento entre A e B</title>
+  <desc id="descricao">Bomba com entrada horizontal de água a 2 m/s e tubulação de recalque com dois cotovelos de 90 graus. A descarga livre B situa-se 8 m acima de A e alimenta um reservatório.</desc>
+  <defs>
+    <linearGradient id="metalHorizontal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#78848c"/><stop offset=".22" stop-color="#b7c0c6"/>
+      <stop offset=".47" stop-color="#d4dbe0"/><stop offset=".72" stop-color="#b6c0c7"/><stop offset="1" stop-color="#76828a"/>
+    </linearGradient>
+    <linearGradient id="metalVertical" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#78848c"/><stop offset=".22" stop-color="#b7c0c6"/>
+      <stop offset=".47" stop-color="#d4dbe0"/><stop offset=".72" stop-color="#b6c0c7"/><stop offset="1" stop-color="#76828a"/>
+    </linearGradient>
+    <radialGradient id="curvaInferior" gradientUnits="userSpaceOnUse" cx="312" cy="418" r="43">
+      <stop offset=".38" stop-color="#78848c"/><stop offset=".51" stop-color="#b7c0c6"/>
+      <stop offset=".70" stop-color="#d4dbe0"/><stop offset=".84" stop-color="#b6c0c7"/><stop offset="1" stop-color="#76828a"/>
+    </radialGradient>
+    <radialGradient id="curvaSuperior" gradientUnits="userSpaceOnUse" cx="368" cy="95" r="38">
+      <stop offset=".37" stop-color="#78848c"/><stop offset=".52" stop-color="#b7c0c6"/>
+      <stop offset=".70" stop-color="#d4dbe0"/><stop offset=".85" stop-color="#b6c0c7"/><stop offset="1" stop-color="#76828a"/>
+    </radialGradient>
+    <radialGradient id="bomba" cx=".37" cy=".38" r=".73">
+      <stop stop-color="#e2e7ea"/><stop offset=".62" stop-color="#b1bdc6"/><stop offset="1" stop-color="#74848e"/>
+    </radialGradient>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#78cbe4"/><stop offset=".32" stop-color="#50adcb"/><stop offset="1" stop-color="#2587ae"/>
+    </linearGradient>
+    <linearGradient id="jato" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#9bdfed"/><stop offset=".45" stop-color="#5bbbd7"/><stop offset="1" stop-color="#319abf"/>
+    </linearGradient>
+    <radialGradient id="sombra">
+      <stop stop-color="#51636f" stop-opacity=".15"/><stop offset="1" stop-color="#51636f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="entradaFade" maskUnits="userSpaceOnUse" x="127" y="435" width="30" height="30"><rect x="127" y="435" width="30" height="30" fill="url(#fade)"/></mask>
+    <marker id="cota" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L10 5L0 9L2 5Z" fill="#344957"/></marker>
+    <marker id="velocidade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 1L10 5L0 9L2 5Z" fill="#176d93"/></marker>
+  </defs>
+  <rect width="680" height="580" rx="8" fill="#fafbfc"/>
+  <!-- Apoio e sombra discreta -->
+  <ellipse cx="341" cy="510" rx="306" ry="30" fill="url(#sombra)"/>
+  <!-- Reservatório: vista parcial, sem parede direita fictícia -->
+  <path d="M380 130 Q393 132 404 130 T428 130 T452 130 T480 131 T510 130 T539 131
+           C551 196 541 270 536 337 C527 404 544 420 550 449
+           Q559 476 546 492 H380 Z" fill="url(#agua)"/>
+  <path d="M380 130 Q393 132 404 130 T428 130 T452 130 T480 131 T510 130 T539 131" stroke="#3389a8" stroke-width="1.4" fill="none"/>
+  <path d="M384 138Q448 140 523 146" stroke="#c0eaf4" stroke-width="1.3" opacity=".5" fill="none"/>
+  <path d="M369 102H380V492H546L542 500H369Z" fill="url(#metalVertical)" stroke="#3c4e59" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M372 105V496H543" stroke="#d1d9de" stroke-width="1.2" fill="none"/>
+  <!-- Recalque: mesma linha de centro, arcos tangentes de 90 graus -->
+  <path d="M260 448H312A30 30 0 0 0 342 418V95A26 26 0 0 1 368 69H414" fill="none" stroke="#364952" stroke-width="26" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="260" y="437" width="52.2" height="22" fill="url(#metalHorizontal)"/>
+  <path d="M312 448A30 30 0 0 0 342 418" fill="none" stroke="url(#curvaInferior)" stroke-width="22"/>
+  <rect x="331" y="94.8" width="22" height="323.4" fill="url(#metalVertical)"/>
+  <path d="M342 95A26 26 0 0 1 368 69" fill="none" stroke="url(#curvaSuperior)" stroke-width="22"/>
+  <rect x="367.8" y="58" width="46.2" height="22" fill="url(#metalHorizontal)"/>
+  <!-- Uniões do recalque -->
+  <g stroke="#40515b" stroke-width="1.5">
+    <rect x="298" y="434" width="10" height="28" rx="1.5" fill="url(#metalHorizontal)"/>
+    <path d="M302 435V461" stroke="#7a8790"/>
+    <rect x="328" y="405" width="28" height="9" rx="1.5" fill="url(#metalVertical)"/>
+    <path d="M329 409H355" stroke="#7a8790"/>
+    <rect x="328" y="98" width="28" height="9" rx="1.5" fill="url(#metalVertical)"/>
+    <path d="M329 102H355" stroke="#7a8790"/>
+    <rect x="376" y="55" width="9" height="28" rx="1.5" fill="url(#metalHorizontal)"/>
+    <path d="M380 56V82" stroke="#7a8790"/>
+  </g>
+  <!-- Descarga livre: jato sai de B e se curva pela gravidade -->
+  <path d="M414 58 C441 61 461 90 467 129 L445 136 C439 106 429 87 410 80 Q405 69 414 58Z" fill="url(#jato)" stroke="#4b9db7" stroke-width=".9"/>
+  <path d="M417 64C439 72 451 98 456 125M414 73C431 83 443 105 448 127" fill="none" stroke="#d5f3fa" stroke-width="1.5" opacity=".65"/>
+  <g fill="#a9e0ee" stroke="#6bb8cc" stroke-width=".8">
+    <path d="M422 130Q421 123 430 122Q439 120 444 130Q447 123 453 128Q459 120 467 129Q471 119 480 119Q490 119 490 126Q489 132 480 132Z"/>
+    <ellipse cx="480" cy="114" rx="5" ry="3" transform="rotate(-25 480 114)"/>
+    <ellipse cx="467" cy="132" rx="3" ry="2"/>
+  </g>
+  <!-- Bomba, pedestal, base e tubulação de sucção -->
+  <path d="M204 469H258V491H204Z" fill="url(#metalVertical)" stroke="#40515b" stroke-width="1.8"/>
+  <rect x="187" y="488" width="88" height="7" rx="1" fill="url(#metalHorizontal)" stroke="#40515b" stroke-width="1.5"/>
+  <rect x="179" y="495" width="104" height="5" rx="1" fill="url(#metalHorizontal)" stroke="#40515b" stroke-width="1.5"/>
+  <circle cx="231" cy="449" r="37" fill="url(#bomba)" stroke="#3d4f59" stroke-width="2.2"/>
+  <path d="M203 426A35 35 0 0 1 258 424" stroke="#e2e7ea" stroke-width="1.6" fill="none" opacity=".8"/>
+  <path d="M132 440H153V458H132Q136 449 132 440Z" fill="url(#agua)" mask="url(#entradaFade)"/>
+  <path d="M151 439H231A10 10 0 0 1 231 459H151L148 454L151 449L148 444Z" fill="url(#metalHorizontal)" stroke="#40515b" stroke-width="1.7" stroke-linejoin="round"/>
+  <rect x="179" y="437" width="8" height="24" rx="1.6" fill="url(#metalHorizontal)" stroke="#40515b" stroke-width="1.5"/>
+  <path d="M183 439V459" stroke="#84919a" stroke-width="1"/>
+  <!-- Linha de apoio -->
+  <path d="M30 500H651" stroke="#40515b" stroke-width="1.8" fill="none"/>
+  <!-- Cotas e pontos de referência: nível do eixo de A ao eixo de B -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#10263e">
+    <text x="232" y="405" font-size="28" font-style="italic" text-anchor="middle">A</text>
+    <text x="407" y="49" font-size="28" font-style="italic" text-anchor="middle">B</text>
+    <path d="M260 69H329M270 448H296" stroke="#50616c" stroke-width="1.1" fill="none"/>
+    <path d="M285 251V69M285 285V448" stroke="#344957" stroke-width="1.3" fill="none" marker-end="url(#cota)"/>
+    <text x="285" y="278" font-size="27" text-anchor="middle">8 m</text>
+    <path d="M62 427H155" stroke="#176d93" stroke-width="2.1" marker-end="url(#velocidade)"/>
+    <text x="103" y="406" font-size="27" text-anchor="middle">2 m/s</text>
+  </g>
+</svg>

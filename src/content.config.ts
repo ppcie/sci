@@ -22,6 +22,14 @@ const conteudos = defineCollection({
     type: z.enum(['aula', 'artigo', 'exercicio']),
     draft: z.boolean().default(false),
     tool: z.string().optional(),
+
+    references: z.array(
+      z.object({
+        author: z.string(),
+        title: z.string(),
+        publication: z.string().optional(),
+      })
+    ).optional(),
   }),
 });
 

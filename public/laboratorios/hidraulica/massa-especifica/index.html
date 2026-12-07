@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Laboratório 1.2 — Massa específica</title>
+  <link rel="stylesheet" href="./estilo.css" />
+</head>
+<body>
+  <main>
+    <div style="font-size:.9rem;letter-spacing:.1em;color:#536d80;font-weight:700;">EDRIOBRANCO · SCI</div>
+    <h1>Laboratório 1.2</h1>
+    <p class="topo">Massa específica, peso específico e densidade relativa</p>
+
+    <section class="painel">
+      <div class="visor">
+        <h2>Mesmo volume, massas diferentes</h2>
+        <div class="tanques">
+          <div>
+            <div class="tanque"><div id="fillA" class="fluido" style="height:72%;background:linear-gradient(180deg,#f0d897,#d39c2e)"></div></div>
+            <div class="leg">Óleo</div>
+          </div>
+          <div>
+            <div class="tanque"><div id="fillB" class="fluido" style="height:80%"></div></div>
+            <div class="leg">Água</div>
+          </div>
+          <div>
+            <div class="tanque"><div id="fillC" class="fluido" style="height:90%;background:linear-gradient(180deg,#c7ecd9,#56b397)"></div></div>
+            <div class="leg">Glicerina</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form">
+        <label for="fluido">Fluido</label>
+        <select id="fluido" class="campo">
+          <option value="agua">Água</option>
+          <option value="oleo">Óleo leve</option>
+          <option value="glicerina">Glicerina</option>
+          <option value="alcool">Álcool etílico</option>
+        </select>
+
+        <label for="volume">Volume</label>
+        <input id="volume" type="range" min="0" max="5" step="0.1" value="1.5" />
+        <div id="volumeLabel" class="valor-range">1,5 m³</div>
+
+        <label for="gravidade">Campo gravitacional</label>
+        <select id="gravidade" class="campo">
+          <option value="9.81">Terra — 9,81 m/s²</option>
+          <option value="10">Aproximação — 10 m/s²</option>
+          <option value="3.71">Marte — 3,71 m/s²</option>
+          <option value="1.62">Lua — 1,62 m/s²</option>
+        </select>
+
+        <div class="botoes"><button id="resetar" type="button">Reiniciar</button></div>
+      </div>
+    </section>
+
+    <section class="cards">
+      <div class="card"><div class="rot">Massa específica</div><div id="rho" class="val">—</div></div>
+      <div class="card"><div class="rot">Densidade relativa</div><div id="d" class="val">—</div></div>
+      <div class="card"><div class="rot">Massa</div><div id="massa" class="val">—</div></div>
+      <div class="card"><div class="rot">Peso específico</div><div id="gamma" class="val">—</div></div>
+      <div class="card"><div class="rot">Peso total</div><div id="peso" class="val">—</div></div>
+      <div class="card"><div class="rot">Volume</div><div id="volOut" class="val">—</div></div>
+      <div class="card"><div class="rot">Fluido</div><div id="nome" class="val" style="font-size:1rem">—</div></div>
+      <div class="card"><div class="rot">Referência</div><div id="ref" class="val" style="font-size:1rem">Água</div></div>
+    </section>
+
+    <div id="formula" class="formula">ρ = m/V · γ = ρg · d = ρ/ρref</div>
+    <p class="nota">Experimente manter o fluido constante e alterar apenas a gravidade. A massa específica e a densidade relativa permanecem as mesmas; o peso específico e o peso total mudam.</p>
+  </main>
+  <script type="module" src="./simulador.mjs"></script>
+</body>
+</html>

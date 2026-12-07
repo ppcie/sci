@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {calcular} from '../public/laboratorios/hidraulica/volume-vazao/calculo.mjs';
+const c=(x={})=>calcular({capacidade:10000,vazao:500,diametro:75,tempo:5,...x});
+const perto=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`);
+test('volume e tempo de enchimento',()=>{assert.equal(c().volume,2500);assert.equal(c().tempoEnchimento,20);assert.equal(c().fracao,.25);});
+test('conversão de vazão',()=>{perto(c().qSI,1/120);perto(c().qHora,30);});
+test('área e velocidade média',()=>{perto(c().area,Math.PI*.075**2/4);perto(c().velocidade,(1/120)/(Math.PI*.075**2/4));});
+test('vazão mássica',()=>perto(c().vazaoMassica,1000/120));
+test('diâmetro altera velocidade, não o enchimento',()=>{const a=c(),b=c({diametro:150});perto(a.velocidade,4*b.velocidade);assert.equal(a.tempoEnchimento,b.tempoEnchimento);});
+test('tanque cheio: interrupção do abastecimento',()=>{const r=c({tempo:30});assert.equal(r.volume,10000);assert.equal(r.vazaoAtual,0);assert.equal(r.cheio,true);});
+test('vazão zero e instante inicial',()=>{assert.equal(c({vazao:0}).tempoEnchimento,Infinity);assert.equal(c({vazao:0}).volume,0);assert.equal(c({tempo:0}).volume,0);});
+test('entradas inválidas',()=>{for(const x of [{diametro:0},{capacidade:0},{vazao:-1},{tempo:-1},{rho:NaN}])assert.throws(()=>c(x));});

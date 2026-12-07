@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { calcular } from '../public/laboratorios/hidraulica/trabalho-energia-potencia/calculo.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b)),`${a} != ${b}`);
+test("exemplo do texto",()=>near(calcular(600,20,75).util,1962));
+test("potência no eixo",()=>near(calcular(600,20,75).eixo,2616));
+test("perda na bomba",()=>near(calcular(600,20,75).perda,654));
+test("rendimento ideal",()=>near(calcular(600,20,100).perda,0));
+test("vazão zero",()=>near(calcular(0,20,75).eixo,0));
+test("elevação zero",()=>near(calcular(600,0,75).eixo,0));
+test('entrada inválida 1',()=>assert.throws(()=>calcular(-1,20,75)));
+test('entrada inválida 2',()=>assert.throws(()=>calcular(600,20,0)));
+test('entrada inválida 3',()=>assert.throws(()=>calcular(600,20,101)));

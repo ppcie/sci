@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { calcular } from '../public/laboratorios/hidraulica/unidades-sci/calculo.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b)),`${a} != ${b}`);
+test("bar",()=>near(calcular('Pressão','bar','kPa',4).resultado,400));
+test("mca",()=>near(calcular('Pressão','mca','kPa',1).resultado,9.80665));
+test("psi",()=>near(calcular('Pressão','psi','kPa',1).resultado,6.894757293168361));
+test("vazão",()=>near(calcular('Vazão','L/min','m³/h',600).resultado,36));
+test("cv",()=>near(calcular('Potência','cv','kW',10).resultado,7.3549875));
+test("hp",()=>near(calcular('Potência','hp mecânico','W',1).resultado,745.6998715822702));
+test("inversa",()=>near(calcular('Pressão','kPa','bar',100).resultado,1));
+test("zero",()=>near(calcular("Pressão","Pa","Pa",0).resultado,0));
+test('entrada inválida 1',()=>assert.throws(()=>calcular('Pressão','bar','cv',1)));
+test('entrada inválida 2',()=>assert.throws(()=>calcular('inexistente','bar','Pa',1)));
+test('entrada inválida 3',()=>assert.throws(()=>calcular('Pressão','bar','Pa',Infinity)));

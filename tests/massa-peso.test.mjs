@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { massaPeso } from '../public/laboratorios/hidraulica/massa-peso/calculo.mjs';
+const close = (a,b) => assert.ok(Math.abs(a-b) < 1e-8, `${a} != ${b}`);
+test('reservatório 15 m³',()=>{const r=massaPeso(15000,100,9.81);close(r.massaKg,15000);close(r.pesoKN,147.15)});
+test('tanque 60%',()=>close(massaPeso(5000,60,9.81).pesoKN,29.43));
+test('gravidade altera somente peso',()=>{const t=massaPeso(10000,100,9.81),l=massaPeso(10000,100,1.62);close(t.massaKg,l.massaKg);close(l.pesoKN,16.2)});
+test('vazio e zero gravidade',()=>{close(massaPeso(30000,0,9.81).pesoN,0);close(massaPeso(30000,100,0).massaKg,30000);close(massaPeso(30000,100,0).pesoN,0)});
+test('limite máximo',()=>close(massaPeso(30000,100,9.81).pesoKN,294.3));
+test('entradas inválidas',()=>{for(const args of [[-1,50,9.81],[5,101,9.81],[5,-1,9.81],[5,10,NaN],[5,10,-1],[5,10,9.81,0]])assert.throws(()=>massaPeso(...args),RangeError)});

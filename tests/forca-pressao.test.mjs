@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { calcular } from '../public/laboratorios/hidraulica/forca-pressao/calculo.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b)),`${a} != ${b}`);
+test("pressão conhecida",()=>near(calcular(2000,100).p,2000/(Math.PI*.1**2/4)));
+test("área circular",()=>near(calcular(0,200).a,Math.PI*.2**2/4));
+test("força zero",()=>near(calcular(0,100).p,0));
+test("diâmetro dobra",()=>near(calcular(100,100).p/calcular(100,200).p,4));
+test("força dobra",()=>near(calcular(200,100).p/calcular(100,100).p,2));
+test('entrada inválida 1',()=>assert.throws(()=>calcular(-1,100)));
+test('entrada inválida 2',()=>assert.throws(()=>calcular(1,0)));
+test('entrada inválida 3',()=>assert.throws(()=>calcular(NaN,50)));

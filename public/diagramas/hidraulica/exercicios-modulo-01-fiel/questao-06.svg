@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 490" role="img" aria-labelledby="title desc">
+  <title id="title">Eixo deslizante em mancal fixado à base</title>
+  <desc id="desc">Mancal com comprimento de 50 mm, fixado por duas porcas. Eixo horizontal com velocidade de 0,5 m/s e força P orientadas para a direita.</desc>
+  <defs>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#63717d"/><stop offset=".18" stop-color="#a6b2bc"/><stop offset=".52" stop-color="#c3ccd2"/><stop offset=".84" stop-color="#929fa9"/><stop offset="1" stop-color="#707f8a"/>
+    </linearGradient>
+    <linearGradient id="housing" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#8997a2"/><stop offset=".25" stop-color="#bfc8ce"/><stop offset=".55" stop-color="#a8b3bb"/><stop offset="1" stop-color="#75838f"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bbc5cd"/><stop offset="1" stop-color="#83929e"/></linearGradient>
+    <linearGradient id="nut" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#82919d"/><stop offset=".48" stop-color="#d6dde2"/><stop offset="1" stop-color="#8c9aa5"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#263b4d" stop-opacity=".18"/><stop offset="1" stop-color="#263b4d" stop-opacity="0"/></radialGradient>
+    <marker id="dim" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5 0 9Z" fill="#354550"/></marker>
+    <marker id="vel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5 0 10 2 5Z" fill="#176d93"/></marker>
+    <marker id="force" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5 0 10 2 5Z" fill="#10263e"/></marker>
+    <clipPath id="bodyClip"><path d="M249 420V145Q249 130 264 130H394Q409 130 409 145V420Z"/></clipPath>
+  </defs>
+  <rect width="740" height="490" rx="12" fill="#fafbfc"/>
+  <g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Helvetica, sans-serif" fill="#10263e">
+    <!-- Ground and soft contact shadow -->
+    <ellipse cx="330" cy="427" rx="312" ry="31" fill="url(#shadow)"/>
+    <!-- Single flanged base, integral to housing -->
+    <path d="M147 420V388Q147 374 161 374H497Q511 374 511 388V420Z" fill="url(#base)" stroke="#354550" stroke-width="2.2"/>
+    <path d="M151 390V388Q151 379 162 379H496Q507 379 507 390" fill="none" stroke="#e6ebee" stroke-width="2" opacity=".75"/>
+    <!-- Two faceted hexagonal nuts and thin washers -->
+    <g id="porca-esquerda" stroke="#354550" stroke-width="1.7">
+      <rect x="174" y="371" width="45" height="4" rx="1.3" fill="#74838f"/>
+      <path d="M178 371V360L185 355H207L214 360V371Z" fill="url(#nut)"/>
+      <path d="M185 355L190 360H203L207 355" fill="#d6dfe5"/>
+      <path d="M190 360V371M203 360V371" fill="none"/>
+      <path d="M181 360V368" stroke="#d7e0e6" stroke-width="1.3"/>
+    </g>
+    <use href="#porca-esquerda" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#porca-esquerda" transform="translate(265 0)"/>
+    <!-- Shaft with schematic broken ends -->
+    <path d="M58 220H581C607 220 612 251 596 272C580 293 578 307 586 308H65C44 308 40 284 51 268C64 250 78 235 58 220Z" fill="url(#shaft)" stroke="#354550" stroke-width="2.4"/>
+    <path d="M58 220C43 224 46 242 57 252C62 244 67 237 66 232C65 227 62 223 58 220Z" fill="#8b99a4" stroke="#354550" stroke-width="1.8"/>
+    <path d="M56 225C49 233 52 242 58 247" fill="none" stroke="#dbe3e8" stroke-width="1.4"/>
+    <path d="M596 272C604 283 607 304 586 308C577 302 582 289 596 272Z" fill="#83919c" stroke="#354550" stroke-width="1.8"/>
+    <path d="M595 280C600 291 599 301 589 304" fill="none" stroke="#dbe3e8" stroke-width="1.4"/>
+    <!-- Housing from the top edge down to ground; shaft visible through the bearing region -->
+    <path d="M249 420V145Q249 130 264 130H394Q409 130 409 145V420Z" fill="url(#housing)" stroke="#354550" stroke-width="2.4"/>
+    <g clip-path="url(#bodyClip)">
+      <rect x="249" y="220" width="160" height="88" fill="url(#shaft)"/>
+      <rect x="249" y="211" width="160" height="9" fill="#6c7f8d" opacity=".50"/>
+      <rect x="249" y="308" width="160" height="9" fill="#6c7f8d" opacity=".42"/>
+      <rect x="249" y="220" width="160" height="88" fill="#536674" opacity=".17"/>
+      <path d="M249 220H409M249 308H409" fill="none" stroke="#647784" stroke-width="1.2" opacity=".7"/>
+      <path d="M254 145Q254 135 266 135H390" fill="none" stroke="#e7edf0" stroke-width="2" opacity=".8"/>
+    </g>
+    <path d="M249 420V145Q249 130 264 130H394Q409 130 409 145V420" fill="none" stroke="#354550" stroke-width="2.4"/>
+    <path d="M29 420H645" stroke="#354550" stroke-width="2"/>
+    <!-- Dimension and direction arrows -->
+    <path d="M249 126V48M409 126V48" stroke="#354550" stroke-width="1.2" fill="none"/>
+    <path d="M250 66H408" stroke="#354550" stroke-width="1.3" fill="none" marker-start="url(#dim)" marker-end="url(#dim)"/>
+    <text x="329" y="53" text-anchor="middle" font-size="27">50 mm</text>
+    <path d="M477 204H582" stroke="#176d93" stroke-width="3" fill="none" marker-end="url(#vel)"/>
+    <text x="529" y="184" text-anchor="middle" font-size="26">0,5 m/s</text>
+    <path d="M604 264H727" stroke="#10263e" stroke-width="4" fill="none" marker-end="url(#force)"/>
+    <text x="682" y="249" text-anchor="middle" font-size="30" font-weight="700">P</text>
+  </g>
+</svg>

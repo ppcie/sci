@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="title desc">
+  <title id="title">Mesmo volume e massas diferentes</title>
+  <desc id="desc">Três recipientes de mesmo volume contendo óleo, água e glicerina, comparando massas diferentes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e2a47"/><stop offset="1" stop-color="#163b5a"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ad9ef"/><stop offset="1" stop-color="#3f95c4"/></linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d48a"/><stop offset="1" stop-color="#d39c2e"/></linearGradient>
+    <linearGradient id="gly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7e6d9"/><stop offset="1" stop-color="#56b397"/></linearGradient>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; }
+      .label { fill: #ecf2f8; font-size: 20px; font-weight: 700; }
+      .sub { fill: #bfd2e2; font-size: 15px; }
+      .value { fill: #ffd27a; font-size: 22px; font-weight: 700; }
+      .small { fill: #d8e4ee; font-size: 16px; }
+      .line { stroke: rgba(255,255,255,.18); stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="900" height="380" rx="16" fill="url(#bg)"/>
+  <text x="32" y="34" class="label">Mesmo volume, propriedades diferentes</text>
+  <text x="32" y="58" class="sub">Todos os recipientes contêm 1 m³ de fluido.</text>
+  <line x1="300" y1="80" x2="300" y2="354" class="line"/>
+  <line x1="600" y1="80" x2="600" y2="354" class="line"/>
+  
+  <g transform="translate(58,90)">
+    <text x="92" y="0" text-anchor="middle" class="label">Óleo</text>
+    <rect x="32" y="34" width="120" height="140" rx="10" fill="none" stroke="#cfe2ef" stroke-width="4"/>
+    <rect x="32" y="74" width="120" height="100" fill="url(#oil)"/>
+    <text x="92" y="210" text-anchor="middle" class="value">850 kg</text>
+    <text x="92" y="234" text-anchor="middle" class="small">ρ ≈ 850 kg/m³</text>
+    <text x="92" y="256" text-anchor="middle" class="small">d ≈ 0,85</text>
+  </g>
+
+  <g transform="translate(358,90)">
+    <text x="92" y="0" text-anchor="middle" class="label">Água</text>
+    <rect x="32" y="34" width="120" height="140" rx="10" fill="none" stroke="#cfe2ef" stroke-width="4"/>
+    <rect x="32" y="74" width="120" height="100" fill="url(#water)"/>
+    <text x="92" y="210" text-anchor="middle" class="value">1 000 kg</text>
+    <text x="92" y="234" text-anchor="middle" class="small">ρ ≈ 1 000 kg/m³</text>
+    <text x="92" y="256" text-anchor="middle" class="small">d = 1,00</text>
+  </g>
+
+  <g transform="translate(658,90)">
+    <text x="92" y="0" text-anchor="middle" class="label">Glicerina</text>
+    <rect x="32" y="34" width="120" height="140" rx="10" fill="none" stroke="#cfe2ef" stroke-width="4"/>
+    <rect x="32" y="74" width="120" height="100" fill="url(#gly)"/>
+    <text x="92" y="210" text-anchor="middle" class="value">1 260 kg</text>
+    <text x="92" y="234" text-anchor="middle" class="small">ρ ≈ 1 260 kg/m³</text>
+    <text x="92" y="256" text-anchor="middle" class="small">d ≈ 1,26</text>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 570" role="img" aria-labelledby="title desc">
+  <title id="title">Escoamento viscoso entre placas paralelas</title>
+  <desc id="desc">Placa superior móvel com velocidade V, placa inferior fixa, distância h e perfil linear de velocidade u(y). Os eixos cartesianos x e y são distintos da linha de origem das setas do perfil.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dbe2e7"/><stop offset=".45" stop-color="#a3b0ba"/><stop offset="1" stop-color="#718391"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8696a3"/><stop offset="1" stop-color="#d9e0e5"/>
+    </linearGradient>
+    <linearGradient id="fluid" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#e4f4f8"/><stop offset=".72" stop-color="#d9eff6"/><stop offset="1" stop-color="#fafbfc"/>
+    </linearGradient>
+    <marker id="axisArrow" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="8" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L12 5L0 10L3 5Z" fill="#344b5b"/>
+    </marker>
+    <marker id="velArrow" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="8" markerHeight="7" orient="auto">
+      <path d="M0 0L12 5L0 10L3 5Z" fill="#344b5b"/>
+    </marker>
+    <marker id="motionArrow" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="8" markerHeight="7" orient="auto">
+      <path d="M0 0L12 5L0 10L3 5Z" fill="#c52b78"/>
+    </marker>
+    <pattern id="dots" width="18" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="1" fill="#7cabbc" opacity=".5"/><circle cx="13" cy="14" r=".8" fill="#7cabbc" opacity=".45"/>
+    </pattern>
+  </defs>
+  <rect width="780" height="570" rx="12" fill="#fafbfc"/>
+  <!-- Fluido e superfícies sólidas -->
+  <rect x="35" y="159" width="550" height="321" fill="url(#fluid)"/>
+  <rect x="35" y="140" width="530" height="19" fill="url(#metal)" stroke="#344b5b" stroke-width="2"/>
+  <rect x="27" y="480" width="560" height="39" fill="url(#base)"/>
+  <path d="M27 480H587" stroke="#344b5b" stroke-width="2.2"/>
+  <!-- Coordenadas cartesianas independentes do perfil -->
+  <g fill="none" stroke="#344b5b" stroke-width="1.8">
+    <path d="M57 480V61" marker-end="url(#axisArrow)"/>
+    <path d="M57 480H650" marker-end="url(#axisArrow)"/>
+    <path d="M38 170V470"/>
+  </g>
+  <path d="M38 160L32.5 174H43.5Z M38 479L32.5 465H43.5Z" fill="#344b5b"/>
+  <!-- Linha de origem e setas de velocidade: comprimentos proporcionais a y -->
+  <g fill="none" stroke="#344b5b" stroke-width="2.1" stroke-linecap="round">
+    <path d="M211 480V159"/>
+    <path d="M211 428H249" marker-end="url(#velArrow)"/>
+    <path d="M211 376H287" marker-end="url(#velArrow)"/>
+    <path d="M211 324H325" marker-end="url(#velArrow)"/>
+    <path d="M211 272H363" marker-end="url(#velArrow)"/>
+    <path d="M211 220H401" marker-end="url(#velArrow)"/>
+    <path d="M211 159H446" marker-end="url(#velArrow)"/>
+  </g>
+  <path d="M211 480L446 159" fill="none" stroke="#c52b78" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Movimento da placa superior -->
+  <path d="M565 149.5H643" fill="none" stroke="#c52b78" stroke-width="3" marker-end="url(#motionArrow)"/>
+  <!-- Identificações preservadas da figura de referência -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#10263e">
+    <g font-style="italic">
+      <text x="57" y="46" text-anchor="middle">y</text>
+      <text x="666" y="488">x</text>
+      <text x="204" y="127" text-anchor="middle">u = V</text>
+      <text x="460" y="184">V</text>
+      <text x="343" y="345">u(y)</text>
+      <text x="228" y="550" text-anchor="middle">u = 0</text>
+      <rect x="22" y="305" width="30" height="32" fill="#fafbfc"/>
+      <text x="37" y="329" text-anchor="middle">h</text>
+    </g>
+    <text x="658" y="82" font-size="25">Placa</text>
+    <text x="658" y="112" font-size="25">móvel:</text>
+    <text x="658" y="153" font-size="28" font-style="italic">u = V</text>
+    <rect x="591" y="233" width="151" height="113" rx="16" fill="url(#dots)"/>
+    <rect x="600" y="252" width="133" height="76" rx="6" fill="#fafbfc"/>
+    <text x="666" y="281" text-anchor="middle" font-size="25">Fluido</text>
+    <text x="666" y="313" text-anchor="middle" font-size="25">viscoso</text>
+    <text x="610" y="526" font-size="25">Placa fixa</text>
+  </g>
+</svg>

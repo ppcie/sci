@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+<title id="t">Reservatório de incêndio</title><desc id="d">Reservatório com 15 metros cúbicos de água apoiado sobre uma estrutura, seta de peso vertical e cálculo de 147 quilonewtons.</desc>
+<defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#9ed8ec"/><stop offset="1" stop-color="#398dbb"/></linearGradient><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#f2b653"/></marker></defs>
+<rect width="640" height="360" rx="16" fill="#10263e"/>
+<g stroke="#9fb2c1" stroke-width="2"><path d="M34 240 276 240 342 202 100 202Z" fill="#bdc9d2"/><path d="M34 240H276V256H34Z" fill="#7c8fa0"/><path d="M276 240 342 202V218L276 256Z" fill="#687d8e"/><path d="M56 256H77V328H56ZM234 256H255V328H234Z" fill="#7c8fa0"/></g>
+<path d="M78 69 135 36H310V184L253 217H78Z" fill="#a5c5d6" opacity=".18"/>
+<path d="M78 114H253V217H78Z" fill="url(#w)"/><path d="M253 114 310 81V184L253 217Z" fill="#33789f"/><path d="M78 114 135 81H310L253 114Z" fill="#a8dcec"/>
+<path d="M78 69 135 36H310V184L253 217H78ZM78 69H253L310 36M253 69V217" fill="none" stroke="#c6dce9" stroke-width="2.4"/>
+<g font-family="system-ui,sans-serif" fill="#eff6fa"><text x="165" y="143" text-anchor="middle" font-size="22" fill="#10263e" font-weight="700">15 m³</text><circle cx="187" cy="152" r="4" fill="#f2b653"/><path d="M187 152V284" stroke="#f2b653" stroke-width="4" marker-end="url(#a)"/><text x="199" y="280" fill="#f2b653" font-size="22" font-weight="700">P</text><text x="373" y="83" font-size="17" fill="#bbd2df">ÁGUA ARMAZENADA</text><text x="373" y="120" font-size="23">m ≈ 15.000 kg</text><text x="373" y="157" font-size="20">P = ρ V g</text><text x="373" y="201" font-size="30" font-weight="700" fill="#f2d18e">P ≈ 147 kN</text><text x="373" y="235" font-size="15">Peso próprio excluído</text></g></svg>

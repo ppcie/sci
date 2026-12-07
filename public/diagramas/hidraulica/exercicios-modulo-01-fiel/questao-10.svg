@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Descarga de um duto retangular em um reservatório</title>
+  <desc id="descricao">Escoamento de 16 m/s em duto horizontal com abertura inclinada a 60 graus. A cota oblíqua é 50 mm e o detalhe da seção apresenta largura de 0,06 m e altura de (0,05 m) sen 60 graus.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d2d9df"/><stop offset=".18" stop-color="#a9b5bf"/><stop offset=".82" stop-color="#8796a1"/><stop offset="1" stop-color="#73828e"/>
+    </linearGradient>
+    <linearGradient id="parede" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8d9ca7"/><stop offset=".42" stop-color="#d7dfe5"/><stop offset="1" stop-color="#9baab5"/>
+    </linearGradient>
+    <linearGradient id="interior" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9aa9b4"/><stop offset=".55" stop-color="#d1dbe2"/><stop offset="1" stop-color="#b4c2cb"/>
+    </linearGradient>
+    <linearGradient id="liquido" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#62c4e4"/><stop offset=".45" stop-color="#2d9dc7"/><stop offset="1" stop-color="#167da8"/>
+    </linearGradient>
+    <linearGradient id="jato" x1="0" y1="0" x2="1" y2=".65">
+      <stop stop-color="#9de0f0"/><stop offset=".5" stop-color="#50b9de"/><stop offset="1" stop-color="#168cb9"/>
+    </linearGradient>
+    <linearGradient id="entrada" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#7dcbe3" stop-opacity="0"/><stop offset=".23" stop-color="#7dcbe3" stop-opacity=".8"/><stop offset="1" stop-color="#339ec5"/>
+    </linearGradient>
+    <radialGradient id="sombra"><stop stop-color="#243746" stop-opacity=".22"/><stop offset="1" stop-color="#243746" stop-opacity="0"/></radialGradient>
+    <marker id="cota" markerWidth="8" markerHeight="8" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse"><path d="M0 1L10 5 0 9Z" fill="#263c4b"/></marker>
+    <marker id="vel" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="9" refY="5" orient="auto"><path d="M0 1L10 5 0 9Z" fill="#176d93"/></marker>
+    <clipPath id="cavidade"><path d="M382 194L448 76H652V535H382Z"/></clipPath>
+    <clipPath id="clipJato"><path d="M423 119C456 132 490 178 506 241Q480 230 462 247C448 213 425 181 393 174Z"/></clipPath>
+  </defs>
+  <rect width="760" height="600" rx="12" fill="#fafbfc"/>
+  <g stroke-linejoin="round" stroke-linecap="round" font-family="Arial, Helvetica, sans-serif" fill="#10263e">
+    <!-- Piso e sombra de contato -->
+    <ellipse cx="519" cy="552" rx="217" ry="24" fill="url(#sombra)"/>
+    <path d="M310 548H722" stroke="#354b5b" stroke-width="1.8"/>
+    <!-- Parede inclinada e paredes externas do reservatório -->
+    <path d="M370 548V190L435 76H665V548Z" fill="url(#parede)" stroke="#354b5b" stroke-width="2"/>
+    <path d="M382 194L448 76H652V535H382Z" fill="url(#interior)" stroke="#435969" stroke-width="1.5"/>
+    <!-- Duto horizontal e escoamento a montante -->
+    <path d="M120 123Q108 133 121 145Q133 157 119 170H185V123Z" fill="url(#entrada)"/>
+    <g stroke="#c2eef6" stroke-width="1.4" opacity=".65"><path d="M132 134H178M146 145H182M130 159H175"/></g>
+    <path d="M185 119H410L379 174H185Z" fill="url(#metal)" stroke="#354b5b" stroke-width="1.8"/>
+    <!-- Água no interior e jato em queda -->
+    <g clip-path="url(#cavidade)">
+      <path d="M382 247H652V535H382Z" fill="url(#liquido)"/>
+      <path d="M423 119C456 132 490 178 506 241Q480 230 462 247C448 213 425 181 393 174Z" fill="url(#jato)" stroke="#459ebc" stroke-width=".8"/>
+      <g clip-path="url(#clipJato)" stroke="#c2edf7" stroke-width="2" fill="none" opacity=".65">
+        <path d="M419 130Q471 169 495 239M410 145Q455 181 480 238M403 159Q448 191 466 243"/>
+      </g>
+      <path d="M440 247Q461 236 473 242Q489 237 499 229Q509 218 515 222Q518 227 507 235Q531 229 537 239Q544 240 546 247Z" fill="#74c9e3"/>
+      <path d="M509 219q9 -8 15 -5q3 5 -8 8Z M532 224q9 -3 13 1q-3 4 -10 3Z M537 233q9 -1 10 3q-4 2 -10 0Z" fill="#459ebc"/>
+      <path d="M382 247H652" stroke="#429fbe" stroke-width="1.2"/>
+    </g>
+    <!-- Contorno interior, com abertura para passagem do líquido -->
+    <path d="M448 76H652V535H382V194L393 174M423 119L448 76" fill="none" stroke="#354b5b" stroke-width="1.6"/>
+    <!-- Seta de velocidade -->
+    <path d="M89 108H169" fill="none" stroke="#176d93" stroke-width="2.4" marker-end="url(#vel)"/>
+    <text x="129" y="91" text-anchor="middle" font-size="25">16 m/s</text>
+    <!-- Cota oblíqua da abertura -->
+    <g stroke="#263c4b" stroke-width="1.15" fill="none">
+      <path d="M410 119L289 49M382 168L259 97"/>
+      <path d="M302 56L273 105" marker-start="url(#cota)" marker-end="url(#cota)"/>
+    </g>
+    <text x="248" y="70" text-anchor="middle" font-size="25">50 mm</text>
+    <!-- Ângulo entre a abertura inclinada e a horizontal -->
+    <path d="M382 194H500" stroke="#263c4b" stroke-width="1.15" fill="none"/>
+    <path d="M427 116A90 90 0 0 1 472 194" stroke="#263c4b" stroke-width="1.35" fill="none" marker-start="url(#cota)" marker-end="url(#cota)"/>
+    <text x="477" y="148" text-anchor="middle" font-size="24">60°</text>
+    <!-- Detalhe tridimensional da seção normal ao escoamento -->
+    <g stroke="#435969" stroke-width="1.3">
+      <path d="M248 311Q242 302 253 294Q273 285 283 284L304 275L327 291L267 318Z" fill="#bac6ce"/>
+      <path d="M248 311L267 318V378L247 364Q241 351 246 337Q251 324 248 311Z" fill="#a1b0bb"/>
+      <path d="M267 318L327 291V351L267 378Z" fill="url(#metal)"/>
+      <path d="M267 318L327 351" fill="none" stroke="#526878" stroke-width="1.15"/>
+    </g>
+    <!-- Cotas do detalhe -->
+    <g stroke="#263c4b" stroke-width="1.1" fill="none">
+      <path d="M267 318V275M327 291V249"/>
+      <path d="M268 282L326 256" marker-start="url(#cota)" marker-end="url(#cota)"/>
+      <path d="M267 318L216 341M267 378L216 401"/>
+      <path d="M224 338V397" marker-start="url(#cota)" marker-end="url(#cota)"/>
+    </g>
+    <text x="257" y="263" text-anchor="middle" font-size="24">0,06 m</text>
+    <text x="211" y="374" text-anchor="end" font-size="22">(0,05 m) sen 60°</text>
+  </g>
+</svg>

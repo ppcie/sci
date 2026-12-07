@@ -1,18 +1,223 @@
+
 ---
 import Base from '../../../../layouts/Base.astro';
 import Breadcrumb from '../../../../components/Breadcrumb.astro';
 import Calculator from '../../../../components/Calculator.astro';
+
 import { areas } from '../../../../data/areas';
 import { modulos } from '../../../../data/modulos';
-import { publicados, contentUrl, moduleUrl, type Conteudo } from '../../../../lib/conteudos';
+
+import {
+  publicados,
+  contentUrl,
+  moduleUrl,
+  type Conteudo
+} from '../../../../lib/conteudos';
+
 import { render } from 'astro:content';
-export async function getStaticPaths(){ const entries=await publicados(); return entries.map(entry=>({params:{area:entry.data.area,modulo:entry.data.module,slug:entry.data.slug},props:{entry}})); }
-interface Props { entry: Conteudo; }
+
+export async function getStaticPaths() {
+  const entries = await publicados();
+
+  return entries.map(entry => ({
+    params: {
+      area: entry.data.area,
+      modulo: entry.data.module,
+      slug: entry.data.slug
+    },
+    props: { entry }
+  }));
+}
+
+interface Props {
+  entry: Conteudo;
+}
+
 const { entry } = Astro.props;
-const { Content, headings }=await render(entry);
-const m=modulos.find(m=>m.area===entry.data.area&&m.slug===entry.data.module)!;
-const area=areas.find(a=>a.slug===entry.data.area)!;
-const seq=(await publicados()).filter(e=>e.data.area===area.slug&&e.data.type==='aula').sort((a,b)=>(modulos.find(x=>x.slug===a.data.module&&x.area===area.slug)?.n??0)-(modulos.find(x=>x.slug===b.data.module&&x.area===area.slug)?.n??0)||a.data.order-b.data.order);
-const idx=seq.findIndex(e=>e.id===entry.id); const prev=idx>0?seq[idx-1]:undefined; const next=idx>=0?seq[idx+1]:undefined;
+const { Content, headings } = await render(entry);
+
+const m = modulos.find(
+  m => m.area === entry.data.area &&
+       m.slug === entry.data.module
+)!;
+
+const area = areas.find(
+  a => a.slug === entry.data.area
+)!;
+
+const references = entry.data.references ?? [];
+
+const seq = (await publicados())
+  .filter(e =>
+    e.data.area === area.slug &&
+    e.data.type === 'aula'
+  )
+  .sort((a, b) =>
+    (modulos.find(x =>
+      x.slug === a.data.module &&
+      x.area === area.slug
+    )?.n ?? 0)
+    -
+    (modulos.find(x =>
+      x.slug === b.data.module &&
+      x.area === area.slug
+    )?.n ?? 0)
+    ||
+    a.data.order - b.data.order
+  );
+
+const idx = seq.findIndex(e => e.id === entry.id);
+const prev = idx > 0 ? seq[idx - 1] : undefined;
+const next = idx >= 0 ? seq[idx + 1] : undefined;
 ---
-<Base title={entry.data.title} description={entry.data.description}><Breadcrumb items={[{label:area.title,href:`/areas/${area.slug}/`},{label:m.title,href:moduleUrl(m.area,m.slug)},{label:entry.data.title}]}/><div class="reading"><aside class="toc"><details open><summary>Nesta página</summary><nav aria-label="Sumário da aula"><ul>{headings.filter(h=>h.depth===2).map(h=><li><a href={`#${h.slug}`}>{h.text}</a></li>)}{entry.data.tool&&<li><a href="#ferramenta">Ferramenta interativa</a></li>}</ul></nav></details></aside><article class="paper lesson"><p class="eyebrow">MÓDULO {String(m.n).padStart(2,'0')} · {entry.data.type}</p><h1>{entry.data.title}</h1><p class="lead">{entry.data.description}</p><Content/>{entry.data.tool&&<Calculator id={entry.data.tool}/>}<div class="sequence">{prev?<a href={contentUrl(prev)}>← {prev.data.title}</a>:<span/>}{next?<a href={contentUrl(next)}>{next.data.title} →</a>:<a href={`/areas/${area.slug}/`}>Voltar à trilha →</a>}</div></article></div></Base>
+
+<Base
+  title={entry.data.title}
+  description={entry.data.description}
+>
+
+  <Breadcrumb
+    items={[
+      {
+        label: area.title,
+        href: `/areas/${area.slug}/`
+      },
+      {
+        label: m.title,
+        href: moduleUrl(m.area, m.slug)
+      },
+      {
+        label: entry.data.title
+      }
+    ]}
+  />
+
+  <div class="reading">
+
+    <!-- Sumário lateral -->
+    <aside class="toc">
+      <details open>
+        <summary>Nesta página</summary>
+
+        <nav aria-label="Sumário da aula">
+          <ul>
+
+            {headings
+              .filter(h => h.depth === 2)
+              .map(h => (
+                <li>
+                  <a href={`#${h.slug}`}>
+                    {h.text}
+                  </a>
+                </li>
+              ))
+            }
+
+            {entry.data.tool && (
+              <li>
+                <a href="#ferramenta">
+                  Ferramenta interativa
+                </a>
+              </li>
+            )}
+
+            {references.length > 0 && (
+              <li>
+                <a href="#bibliografia">
+                  Referências bibliográficas
+                </a>
+              </li>
+            )}
+
+          </ul>
+        </nav>
+      </details>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <article class="paper lesson">
+
+      <p class="eyebrow">
+        MÓDULO {String(m.n).padStart(2, '0')}
+        · {entry.data.type}
+      </p>
+
+      <h1>{entry.data.title}</h1>
+
+      <p class="lead">
+        {entry.data.description}
+      </p>
+
+      <!-- Conteúdo Markdown -->
+      <Content />
+
+      <!-- Ferramenta interativa -->
+      {entry.data.tool && (
+        <Calculator id={entry.data.tool} />
+      )}
+
+      <!-- Referências bibliográficas -->
+      {references.length > 0 && (
+        <section
+          class="bibliography"
+          aria-labelledby="bibliografia"
+        >
+          <h2 id="bibliografia">
+            Referências bibliográficas
+          </h2>
+
+          {references.map(ref => (
+            <p>
+              {ref.author}{' '}
+              <em>{ref.title}</em>.
+              {ref.publication && ` ${ref.publication}`}
+            </p>
+          ))}
+        </section>
+      )}
+
+      <!-- Navegação entre módulos -->
+      <div class="sequence">
+
+        {prev ? (
+          <a href={contentUrl(prev)}>
+            ← {prev.data.title}
+          </a>
+        ) : (
+          <span />
+        )}
+
+        {next ? (
+          <a href={contentUrl(next)}>
+            {next.data.title} →
+          </a>
+        ) : (
+          <a href={`/areas/${area.slug}/`}>
+            Voltar à trilha →
+          </a>
+        )}
+
+      </div>
+
+    </article>
+
+  </div>
+
+</Base>
+
+<style>
+    .bibliography {
+     margin-top: 0;
+     padding-top: 0;
+     border-top: none;
+    }
+
+  .bibliography p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  #bibliografia {
+    scroll-margin-top: 100px;
+  }
+</style>

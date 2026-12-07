@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" role="img" aria-labelledby="title desc">
+  <title id="title">Escoamento em tubo circular de 300 mm a 8 m/s</title>
+  <desc id="desc">Tubulação horizontal com extremidades interrompidas em curva, mostrando o fluido em ambos os lados. Uma seta horizontal indica a velocidade de 8 m/s; duas setas verticais indicam o diâmetro de 300 mm.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#768692"/><stop offset=".14" stop-color="#a3afb8"/><stop offset=".36" stop-color="#c0cbd2"/><stop offset=".55" stop-color="#abb8c2"/><stop offset=".83" stop-color="#84939f"/><stop offset="1" stop-color="#75838e"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#84cfe5"/><stop offset=".32" stop-color="#63bad7"/><stop offset=".65" stop-color="#3f9fbe"/><stop offset="1" stop-color="#2789ad"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#4b6475" stop-opacity=".52"/><stop offset="1" stop-color="#b5d9e5" stop-opacity=".38"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff" stop-opacity="0"/><stop offset=".065" stop-color="#fff"/><stop offset=".935" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="flowClip"><path d="M48 138H732 C749 150 726 160 738 174 S733 199 737 211 S727 235 745 251 H48 C66 237 46 225 56 212 S48 187 57 174 S46 151 48 138Z"/></clipPath>
+    <marker id="arrow" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 1L12 5 0 9 2.5 5Z" fill="#176d93"/></marker>
+    <marker id="dim" viewBox="0 0 9 7" refX="8" refY="3.5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L9 3.5 0 7 2 3.5Z" fill="#31495a"/></marker>
+  </defs>
+  <rect width="780" height="330" rx="9" fill="#fafbfc"/>
+  <!-- The exposed liquid is a continuation of the flow, not a pair of end caps. -->
+  <g clip-path="url(#flowClip)">
+    <rect x="46" y="137" width="700" height="116" fill="url(#water)"/>
+    <g stroke="#e3f7fc" fill="none" stroke-width="1.45" stroke-linecap="round" opacity=".73">
+      <path d="M59 153q13 -4 26 0t25 0 M120 150q14 -3 33 0 M632 153q15 -4 30 0t32 0 M702 150q9 -2 23 1"/>
+      <path d="M58 168q10 -3 20 0t19 0 M104 166q18 2 40 -1 M638 167q13 4 28 0 M675 166q16 3 43 0"/>
+      <path d="M69 182q16 2 30 0 M111 181q13 -3 29 0 M638 180q15 -3 29 0t28 0 M704 181l21 -1"/>
+      <path d="M57 205q14 -4 27 0t29 0 M126 204l24 -1 M635 205q16 3 31 0 M677 203q15 -3 35 1"/>
+      <path d="M63 222q16 4 32 0t32 0 M135 219l17 1 M637 221q15 -3 32 0t28 0 M704 220l19 0"/>
+      <path d="M57 239q19 -4 36 0 M101 240q16 -2 33 0 M637 240q18 3 34 0t29 0 M708 238l17 0"/>
+    </g>
+    <rect x="46" y="137" width="700" height="116" fill="#fafbfc" opacity=".08"/>
+    <!-- edge fade rendered as opaque background gradients for broad SVG compatibility -->
+    <rect x="46" y="137" width="700" height="116" fill="url(#edge)"/>
+  </g>
+  <defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fafbfc"/><stop offset=".055" stop-color="#fafbfc" stop-opacity="0"/><stop offset=".945" stop-color="#fafbfc" stop-opacity="0"/><stop offset="1" stop-color="#fafbfc"/></linearGradient></defs>
+  <!-- Rear curved edges, visible through the exposed flow -->
+  <path d="M164 176 C148 198 145 232 164 259 M625 176 C645 199 651 235 625 259" fill="none" stroke="#375367" stroke-width="1.4" opacity=".7"/>
+  <path d="M164 176 C148 198 145 232 164 259 C184 248 179 210 164 176Z M625 176 C645 199 651 235 625 259 C610 245 612 208 625 176Z" fill="url(#rim)" opacity=".55"/>
+  <!-- Cylindrical wall, with conventional curved break lines -->
+  <path d="M164 130 H625 C650 151 616 192 617 219 C617 239 620 251 625 259 H164 C188 238 173 205 165 181 C158 160 151 143 164 130Z" fill="url(#metal)" stroke="#354b5b" stroke-width="2.15" stroke-linejoin="round"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#10263e">
+    <text x="113" y="90" text-anchor="middle" font-size="25">8 m/s</text>
+    <path d="M68 111H154" stroke="#176d93" stroke-width="2.7" fill="none" marker-end="url(#arrow)"/>
+    <text x="396" y="67" font-size="26" text-anchor="middle">300 mm</text>
+    <path d="M396 78V127 M396 310V262" stroke="#31495a" stroke-width="1.4" fill="none" marker-end="url(#dim)"/>
+  </g>
+</svg>

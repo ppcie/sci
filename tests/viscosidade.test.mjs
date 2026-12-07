@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { cisalhamento } from '../public/laboratorios/hidraulica/viscosidade/calculo.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(b)),`${a} != ${b}`);
+test('exemplo da água',()=>{const r=cisalhamento();near(r.gradiente,200);near(r.tau,.2);near(r.forca,.02);});
+test('viscosidade cinemática',()=>near(cisalhamento().nu,.001/998));
+test('reduzir espessura à metade duplica tensão',()=>near(cisalhamento({espessuraMM:.5}).tau,2*cisalhamento().tau));
+test('dobrar velocidade duplica tensão',()=>near(cisalhamento({velocidade:.4}).tau,2*cisalhamento().tau));
+test('trocar água por glicerina aumenta tensão 1500 vezes',()=>near(cisalhamento({fluido:'glicerina'}).tau,1500*cisalhamento().tau));
+test('placa parada',()=>{const r=cisalhamento({velocidade:0});assert.equal(r.tau,0);assert.equal(r.forca,0);});
+test('entradas inválidas',()=>{for(const x of [{espessuraMM:0},{velocidade:-1},{area:0},{fluido:'toString'},{fluido:'x'},{velocidade:NaN}]) assert.throws(()=>cisalhamento(x));});

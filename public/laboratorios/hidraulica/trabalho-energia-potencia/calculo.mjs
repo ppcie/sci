@@ -1,0 +1,1 @@
+export function calcular(q,h,eta){if(![q,h,eta].every(Number.isFinite)||q<0||h<0||eta<=0||eta>100)throw new RangeError('Dados inválidos');const util=1000*9.81*(q/60000)*h;const eixo=util/(eta/100);return {util,eixo,perda:eixo-util};}

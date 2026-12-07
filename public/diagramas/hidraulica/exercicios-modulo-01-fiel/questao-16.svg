@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 270" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Correia móvel sobre filme de óleo — questão 16</title>
+  <desc id="descricao">Correia de largura b, com dois roletes circulares separados pela distância L. O trecho superior move-se para a esquerda com velocidade V e o inferior para a direita, tangente à superfície horizontal do óleo de profundidade h. No lado esquerdo o movimento é descendente e no direito, ascendente.</desc>
+  <defs>
+    <linearGradient id="oleo" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f6e5b9"/>
+      <stop offset="1" stop-color="#e7c781"/>
+    </linearGradient>
+    <marker id="seta-cota" viewBox="0 0 12 8" refX="11" refY="4" markerWidth="21" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L12 4L0 8Z" fill="#344553"/>
+    </marker>
+    <marker id="seta-lateral" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="18" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 5L0 10Z" fill="#344553"/>
+    </marker>
+    <marker id="seta-correia" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="32" markerHeight="25" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 5L0 10Z" fill="#df2085"/>
+    </marker>
+  </defs>
+  <!-- Fundo neutro: figura esquemática, sem escala. -->
+  <rect width="1080" height="270" rx="9" fill="#fafbfc"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#10263e">
+    <!-- Tanque aberto e superfície livre horizontal. O trecho inferior da correia tangencia o óleo. -->
+    <rect x="22" y="177" width="1036" height="65" fill="url(#oleo)"/>
+    <path d="M22 159V242H1058V159" stroke="#40515d" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <!-- Cota L medida entre os centros dos dois roletes. -->
+    <g stroke="#344553" stroke-width="2.5" fill="none">
+      <path d="M113 32V70 M927 32V70"/>
+      <path d="M507 51H119 M573 51H921" marker-end="url(#seta-cota)"/>
+    </g>
+    <text x="540" y="60" font-size="31" font-style="italic" text-anchor="middle">L</text>
+    <!-- Roletes esquemáticos: círculos iguais, sem eixos ou preenchimentos acrescentados. -->
+    <g stroke="#df2085" stroke-width="5.5" fill="none">
+      <circle cx="113" cy="139" r="36"/>
+      <circle cx="927" cy="139" r="36"/>
+      <!-- Ramos retos tangentes aos roletes. Interrupção superior apenas para o símbolo V. -->
+      <path d="M113 103H370 M427 103H927 M113 175H927"/>
+      <!-- Setas de deslocamento integradas aos ramos da correia. -->
+      <path d="M553 103H425 M294 175H454" marker-end="url(#seta-correia)"/>
+    </g>
+    <text x="398" y="112" font-size="31" text-anchor="middle" font-style="italic">V</text>
+    <!-- Movimento nos trechos curvos: esquerda para baixo; direita para cima. -->
+    <g fill="none" stroke="#344553" stroke-width="3.5" marker-end="url(#seta-lateral)">
+      <path d="M55 108V165"/>
+      <path d="M986 165V108"/>
+    </g>
+    <!-- Rótulos da referência original. -->
+    <text x="500" y="148" font-size="29">Correia móvel, largura <tspan font-style="italic">b</tspan></text>
+    <text x="175" y="220" font-size="29">Óleo, profundidade <tspan font-style="italic">h</tspan></text>
+  </g>
+</svg>

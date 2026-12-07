@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { calcular } from '../public/laboratorios/hidraulica/sistemas-unidades/calculo.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b)),`${a} != ${b}`);
+test("milímetros para metros",()=>near(calcular('Comprimento','mm','m',75).resultado,0.075));
+test("área",()=>near(calcular('Área','cm²','m²',250).resultado,.025));
+test("litros",()=>near(calcular('Volume','L','m³',18000).resultado,18));
+test("massa",()=>near(calcular('Massa','t','kg',2).resultado,2000));
+test("tempo",()=>near(calcular('Tempo','h','s',2.5).resultado,9000));
+test("polegada",()=>near(calcular('Comprimento','in','mm',1).resultado,25.4));
+test("zero",()=>near(calcular("Comprimento","m","m",0).resultado,0));
+test('entrada inválida 1',()=>assert.throws(()=>calcular('Pressão','m','s',1)));
+test('entrada inválida 2',()=>assert.throws(()=>calcular('inexistente','m','s',1)));
+test('entrada inválida 3',()=>assert.throws(()=>calcular('Comprimento','m','m',NaN)));
