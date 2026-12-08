@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 772" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 09 — Reservatório e tubulação B</title>
+  <desc id="descricao">Reservatório aberto contendo petróleo bruto, ligado por um tubo de diâmetro constante com três cotovelos a uma seção circular de tubulação B contendo água. A interface horizontal entre os líquidos está no ramo descendente. Cotas verticais de 1,5 m, 0,6 m, 0,4 m e 0,5 m. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="petroleo" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#e8bf6d"/><stop offset=".52" stop-color="#e4b35c"/><stop offset="1" stop-color="#bc8536"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2=".3">
+      <stop stop-color="#8799a5"/><stop offset=".48" stop-color="#d4dce0"/><stop offset="1" stop-color="#8d9da7"/>
+    </linearGradient>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a2d8e8"/><stop offset="1" stop-color="#58a5c2"/>
+    </linearGradient>
+    <linearGradient id="apoio" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b9c4cc" stop-opacity=".85"/><stop offset="1" stop-color="#b9c4cc" stop-opacity=".12"/>
+    </linearGradient>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;font-size:29px;fill:#10263e;}
+      .ponto{font-size:35px;font-style:italic;}
+      .aux{fill:none;stroke:#687985;stroke-width:1.5;}
+      .dim{fill:none;stroke:#405461;stroke-width:1.8;}
+      .seta{fill:#405461;}
+    </style>
+  </defs>
+  <rect width="986" height="772" rx="14" fill="#f7f9fa"/>
+  <!-- Apoio elevado: sem apoio sob a seção B. -->
+  <path d="M92 559H616V672Q567 683 500 656L385 635Q230 622 131 596Q103 588 92 559Z" fill="url(#apoio)"/>
+  <path d="M92 559H616V672" fill="none" stroke="#536673" stroke-width="2.5"/>
+  <!-- Reservatório aberto, superfície livre e paredes de espessura definida. -->
+  <path d="M177 98 Q185 95 194 98 T211 98 T228 98 T245 98 T262 98 T279 98 T296 98 T313 98 T330 98 T347 98 T364 98 T381 98 T398 98 T415 98 T432 98 T449 98 T466 98 T483 98 T500 98 T517 98 T534 98 T551 98 T568 98 T585 98 V550H177Z" fill="url(#petroleo)"/>
+  <path d="M165 40H177V550H585V40H597V559H165Z" fill="url(#metal)" stroke="#475964" stroke-width="2"/>
+  <!-- Seção circular B, com parede anular e fluido visível. -->
+  <circle cx="764" cy="682" r="65" fill="url(#metal)" stroke="#475964" stroke-width="2.2"/>
+  <circle cx="764" cy="682" r="54" fill="url(#agua)" stroke="#536673" stroke-width="1.7"/>
+  <!-- Tubo de seção uniforme: três cotovelos tangentes de raio 26. -->
+  <g fill="none" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M586 404H658A26 26 0 0 0 684 378V309A26 26 0 0 1 710 283H738A26 26 0 0 1 764 309V630" stroke="#475964" stroke-width="26"/>
+    <path d="M586 404H658A26 26 0 0 0 684 378V309A26 26 0 0 1 710 283H738A26 26 0 0 1 764 309V630" stroke="#aebdc6" stroke-width="22"/>
+    <path d="M581 404H658A26 26 0 0 0 684 378V309A26 26 0 0 1 710 283H738A26 26 0 0 1 764 309V444" stroke="#d6a34e" stroke-width="13"/>
+    <path d="M764 444V632" stroke="#78bed6" stroke-width="13"/>
+  </g>
+  <!-- Luva na passagem pela parede, sem bloquear o caminho do fluido. -->
+  <path d="M597 390H604V398H597ZM597 410H604V418H597Z" fill="url(#metal)" stroke="#475964" stroke-width="1.5"/>
+  <path d="M757.5 444H770.5" stroke="#536673" stroke-width="1.6"/>
+  <!-- Identificação do centro da seção B. -->
+  <circle cx="764" cy="682" r="4.3" fill="#334b5c"/>
+  <text class="ponto" x="777" y="704">B</text>
+  <!-- Linhas auxiliares: nível livre, fundo interno, eixo do topo, interface e centro B. -->
+  <g class="aux">
+    <path d="M79 98H155M79 550H155"/>
+    <path d="M789 283H925M789 444H925M605 550H741M789 550H925M839 682H925"/>
+  </g>
+  <g class="dim">
+    <path d="M99 98V298M99 339V550"/>
+    <path d="M900 283V345M900 383V444M900 444V478M900 517V550M900 550V596M900 636V682"/>
+  </g>
+  <!-- Setas explícitas para renderização consistente. -->
+  <g class="seta">
+    <path d="M99 98L94.5 111H103.5Z M99 550L94.5 537H103.5Z"/>
+    <path d="M900 283L895.5 296H904.5Z M900 444L895.5 431H904.5Z"/>
+    <path d="M900 444L895.5 457H904.5Z M900 550L895.5 537H904.5Z"/>
+    <path d="M900 550L895.5 563H904.5Z M900 682L895.5 669H904.5Z"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="99" y="329">1,5 m</text>
+    <text x="900" y="374">0,6 m</text>
+    <text x="900" y="508">0,4 m</text>
+    <text x="900" y="627">0,5 m</text>
+  </g>
+</svg>

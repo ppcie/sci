@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 478" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Reservatório com óleo, água e ar — questão 05</title>
+  <desc id="descricao">Reservatório aberto à esquerda com óleo sobre água, compartimento fechado de ar à direita e extensão inferior. A está próximo ao fundo, B na interface ar-água e C na parte superior da extensão. Cotas esquemáticas à esquerda de 1,25 m e 1,25 m; à direita de 1 m, 1,25 m e 0,25 m.</desc>
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a3d8e8"/>
+      <stop offset="1" stop-color="#65a8c1"/>
+    </linearGradient>
+    <linearGradient id="oleo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5d98f"/>
+      <stop offset="1" stop-color="#ddb365"/>
+    </linearGradient>
+    <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f6f8"/>
+      <stop offset="1" stop-color="#dce5e9"/>
+    </linearGradient>
+    <linearGradient id="parede" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#aebac2"/>
+      <stop offset="0.5" stop-color="#d0d8dd"/>
+      <stop offset="1" stop-color="#a5b1bb"/>
+    </linearGradient>
+    <linearGradient id="solo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b0b9c0" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#b0b9c0" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#10263e}
+      .cota{font-size:19px;text-anchor:middle;dominant-baseline:middle}
+      .aux{stroke:#677985;stroke-width:1.2;fill:none}
+      .dim{stroke:#405461;stroke-width:1.35;fill:none}
+      .fluido{font-size:23px;text-anchor:middle;dominant-baseline:middle}
+      .ponto{font-size:23px;font-style:italic;text-anchor:middle;dominant-baseline:middle}
+    </style>
+  </defs>
+  <rect width="620" height="478" rx="10" fill="#f7f9fa"/>
+  <!-- Apoio: linha de base, sem sombra tridimensional pesada. -->
+  <path d="M23 430H597Q578 453 310 456Q42 453 23 430Z" fill="url(#solo)"/>
+  <!-- Fluidos em repouso. Os níveis de referência seguem as cotas da figura. -->
+  <path d="M148 228H283V190H391V380H487V418H148Z" fill="url(#agua)"/>
+  <path d="M148 38H272V228H148Z" fill="url(#oleo)"/>
+  <path d="M283 38H391V190H283Z" fill="url(#ar)"/>
+  <path d="M148 38H272M148 228H272M283 190H391" stroke="#536c78" stroke-width="1.25" fill="none"/>
+  <!-- Parede de espessura uniforme: divisória suspensa, tampa e degrau lateral. -->
+  <path d="M136 26H148V418H487V380H391V38H283V228H272V26H403V368H499V430H136Z" fill="url(#parede)" stroke="#475964" stroke-width="1.8" stroke-linejoin="miter"/>
+  <path d="M140 30V426H495" fill="none" stroke="#e7edf0" stroke-width="1.2"/>
+  <path d="M23 430H597" stroke="#526577" stroke-width="1.7"/>
+  <!-- Rótulos dos fluidos e pontos de pressão. -->
+  <text class="fluido" x="210" y="132">Óleo</text>
+  <text class="fluido" x="337" y="102">Ar</text>
+  <text class="fluido" x="280" y="302">Água</text>
+  <g fill="#344b5b">
+    <circle cx="231" cy="414" r="4"/>
+    <circle cx="323" cy="190" r="4"/>
+    <circle cx="447" cy="380" r="4"/>
+  </g>
+  <g fill="#f7f9fa" fill-opacity=".64">
+    <circle cx="218" cy="395" r="15"/>
+    <circle cx="336" cy="208" r="15"/>
+    <circle cx="447" cy="400" r="15"/>
+  </g>
+  <text class="ponto" x="218" y="396">A</text>
+  <text class="ponto" x="336" y="209">B</text>
+  <text class="ponto" x="447" y="401">C</text>
+  <!-- Cotas: extremos coincidem com as superfícies e interfaces internas. -->
+  <g class="aux">
+    <path d="M65 38H130M65 228H130M65 418H130"/>
+    <path d="M410 38H570M410 190H570M505 380H570M505 418H570"/>
+  </g>
+  <g class="dim">
+    <path d="M89 39V227"/>
+    <path d="M89 229V417"/>
+    <path d="M554 39V189"/>
+    <path d="M554 191V379"/>
+    <path d="M554 381V417"/>
+  </g>
+  <g fill="#405461">
+    <path d="M89 38l-3.3 7h6.6Z M89 228l-3.3 -7h6.6Z"/>
+    <path d="M89 228l-3.3 7h6.6Z M89 418l-3.3 -7h6.6Z"/>
+    <path d="M554 38l-3.3 7h6.6Z M554 190l-3.3 -7h6.6Z"/>
+    <path d="M554 190l-3.3 7h6.6Z M554 380l-3.3 -7h6.6Z"/>
+    <path d="M554 380l-3.3 7h6.6Z M554 418l-3.3 -7h6.6Z"/>
+  </g>
+  <g fill="#f7f9fa">
+    <rect x="49" y="120" width="80" height="26"/>
+    <rect x="49" y="310" width="80" height="26"/>
+    <rect x="524" y="101" width="60" height="26"/>
+    <rect x="514" y="272" width="80" height="26"/>
+    <rect x="513" y="388" width="82" height="22"/>
+  </g>
+  <g class="cota">
+    <text x="89" y="133">1,25 m</text>
+    <text x="89" y="323">1,25 m</text>
+    <text x="554" y="114">1 m</text>
+    <text x="554" y="285">1,25 m</text>
+    <text x="554" y="399">0,25 m</text>
+  </g>
+</svg>

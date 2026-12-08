@@ -1,0 +1,12 @@
+import {calcular,padrao} from './calculo.mjs';
+const fmt=n=>Number(n).toLocaleString('pt-BR',{maximumFractionDigits:3});
+const txt=(x,y,s,size=13)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="system-ui, sans-serif" font-size="${size}" fill="#f3f7fa">${s}</text>`;
+const rect=(x,y,w,h,fill)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
+const arrow=(x,y,X,Y)=>`<path d="M${x} ${y}L${X} ${Y}" fill="none" stroke="#f5cb72" stroke-width="2" marker-end="url(#sci-arrow)"/>`;
+export function desenho(v){const r=calcular(v);return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 265" role="img" aria-labelledby="titulo descricao"><title id="titulo">Princípio de Pascal</title><desc id="descricao">Esquema didático sem escala, com parâmetros de pressão e propriedades do fluido conforme os controles.</desc><defs><marker id="sci-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#f5cb72"/></marker></defs><rect width="330" height="265" rx="10" fill="#10263e"/>${txt(165,22,'Prensa ideal · pistões na mesma cota')}<path d="M80 105V186H241V105" fill="none" stroke="#399cc4" stroke-width="25" stroke-linejoin="round"/>${[{'x':80,'w':Math.sqrt(v.a1)*7},{'x':241,'w':Math.sqrt(v.a2)*7}].map(q=>`<path d="M${q.x-q.w/2-3} 73V151H${q.x+q.w/2+3}V73" fill="none" stroke="#b9d2e2" stroke-width="3"/>${rect(q.x-q.w/2,105,q.w,46,'#399cc4')}${rect(q.x-q.w/2,94,q.w,11,'#c5d6e0')}`).join('')}${v.f>0?arrow(80,43,80,90)+arrow(241,90,241,43):''}${txt(80,36,fmt(v.f)+' N')}${txt(241,36,fmt(r.f2)+' N')}${txt(165,235,'Áreas: '+fmt(v.a1)+' / '+fmt(v.a2)+' cm²')}${txt(165,253,'Curso de saída: '+fmt(r.s2)+' cm',11)}</svg>`;}
+if(typeof document!=='undefined'){
+ const el=id=>document.getElementById(id), units={"p": "kPa", "f2": "N", "s2": "cm"};
+ function atualizar(){const v=Object.fromEntries(Object.keys(padrao).map(k=>[k,el(k).valueAsNumber]));for(const k in v)el('out-'+k).textContent=fmt(v[k]);try{const r=calcular(v);el('figura').innerHTML=desenho(v);for(const k in units)el('res-'+k).textContent=fmt(r[k])+' '+units[k];el('erro').textContent='';}catch(e){el('figura').replaceChildren();for(const k in units)el('res-'+k).textContent='—';el('erro').textContent=e.message;}}
+ for(const k in padrao)el(k).addEventListener('input',atualizar);el('reset').addEventListener('click',()=>{for(const k in padrao)el(k).value=padrao[k];atualizar()});atualizar();
+ import('../../ajustar-altura.mjs').then(m=>m.ajustarAltura()).catch(()=>{});
+}

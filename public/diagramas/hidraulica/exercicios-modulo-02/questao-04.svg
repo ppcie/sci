@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 480" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 04 — Reservatórios interligados por coluna de óleo</title>
+  <desc id="descricao">Dois reservatórios fechados com água em cotas diferentes, unidos por tubo invertido contendo óleo entre as interfaces C e D. A está três metros abaixo do topo do tanque superior, que está um metro abaixo de C. O topo do tubo está meio metro acima de C. B está quatro metros e meio abaixo de D. O desnível entre C e D é h.</desc>
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a9deec"/><stop offset="1" stop-color="#4d9ebd"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#657986"/><stop offset=".48" stop-color="#dbe3e8"/><stop offset="1" stop-color="#8295a0"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d7dde1"/><stop offset="1" stop-color="#acb9c2"/>
+    </linearGradient>
+    <radialGradient id="sombra">
+      <stop stop-color="#10263e" stop-opacity=".14"/><stop offset="1" stop-color="#10263e" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="seta" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L8 4L0 8Z" fill="#526577"/>
+    </marker>
+    <g id="registro">
+      <path d="M-30 0H-10M10 0H27" stroke="#42586a" stroke-width="11" fill="none"/>
+      <path d="M-30 0H-10M10 0H27" stroke="#b9c7d0" stroke-width="8" fill="none"/>
+      <ellipse rx="12" ry="9" fill="url(#metal)" stroke="#42586a" stroke-width="1.7"/>
+      <rect x="-3" y="-19" width="6" height="11" rx="1" fill="url(#metal)" stroke="#42586a" stroke-width="1.4"/>
+      <path d="M-8 -18H8" stroke="#42586a" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="-8" cy="-18" rx="3.6" ry="2.6" fill="#c1cdd5" stroke="#42586a"/>
+      <ellipse cx="8" cy="-18" rx="3.6" ry="2.6" fill="#c1cdd5" stroke="#42586a"/>
+    </g>
+    <style>
+      .cota{stroke:#526577;stroke-width:1.3;fill:none;marker-start:url(#seta);marker-end:url(#seta)}
+      .aux{stroke:#8999a6;stroke-width:1;fill:none}
+      .rotulo{font-family:Arial,sans-serif;font-size:18px;fill:#10263e}
+      .ponto{font-family:Arial,sans-serif;font-size:19px;font-style:italic;fill:#10263e}
+    </style>
+  </defs>
+  <rect width="550" height="480" rx="12" fill="#f8fafb"/>
+  <!-- Apoio e piso -->
+  <ellipse cx="288" cy="443" rx="213" ry="19" fill="url(#sombra)"/>
+  <path d="M145 438V258H302V438" fill="url(#base)" stroke="#8796a0" stroke-width="1.8"/>
+  <path d="M92 438H502" stroke="#526577" stroke-width="2"/>
+  <!-- Tubulação de seção uniforme, óleo entre C e D; água nos ramos inferiores -->
+  <path d="M224 145V85Q224 66 243 66H371Q390 66 390 85V291" fill="none" stroke="#42586a" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M224 145V85Q224 66 243 66H371Q390 66 390 85V291" fill="none" stroke="#d2dce2" stroke-width="11"/>
+  <path d="M224 91V85Q224 66 243 66H371Q390 66 390 85V254" fill="none" stroke="#e9b958" stroke-width="7"/>
+  <path d="M224 91V145M390 254V291" fill="none" stroke="#76c5e4" stroke-width="7"/>
+  <!-- Reservatórios fechados, preenchidos de água -->
+  <g stroke="#42586a" stroke-width="2">
+    <rect x="170" y="145" width="108" height="113" fill="url(#metal)"/>
+    <rect x="174" y="149" width="100" height="105" fill="url(#agua)" stroke-width="1"/>
+    <rect x="336" y="291" width="108" height="147" fill="url(#metal)"/>
+    <rect x="340" y="295" width="100" height="139" fill="url(#agua)" stroke-width="1"/>
+  </g>
+  <!-- Válvulas fechadas; nenhuma indicação de escoamento -->
+  <g transform="translate(146 241)">
+    <use href="#registro"/>
+    <path d="M-22 0Q-35 0-35 12V15" fill="none" stroke="#42586a" stroke-width="10"/>
+    <path d="M-22 0Q-35 0-35 12V15" fill="none" stroke="url(#metal)" stroke-width="7"/>
+  </g>
+  <g transform="translate(473 424)"><use href="#registro"/></g>
+  <!-- Identificações presentes no original -->
+  <g class="rotulo" text-anchor="middle">
+    <text x="224" y="203">Água</text>
+    <text x="390" y="369">Água</text>
+    <text x="355" y="40">Óleo</text>
+  </g>
+  <path d="M345 45Q337 50 335 61" stroke="#526577" fill="none" stroke-width="1.2"/>
+  <g class="ponto">
+    <text x="158" y="216" text-anchor="middle">A</text>
+    <text x="456" y="398" text-anchor="middle">B</text>
+    <text x="211" y="110" text-anchor="end">C</text>
+    <text x="402" y="245">D</text>
+  </g>
+  <!-- Cotas: o desenho é esquemático, as dimensões são as da referência -->
+  <path class="aux" d="M74 66H220M74 91H218M74 145H165M74 241H119M237 91H366M369 254H383M398 254H516M498 424H516"/>
+  <path class="cota" d="M89 68V89M89 94V142M89 148V239"/>
+  <g class="rotulo" text-anchor="end">
+    <text x="77" y="84">0,5 m</text>
+    <text x="77" y="124">1 m</text>
+    <text x="77" y="200">3 m</text>
+  </g>
+  <path d="M356 157V92M356 184V253" stroke="#526577" stroke-width="1.3" fill="none" marker-end="url(#seta)"/>
+  <text x="356" y="178" class="ponto" text-anchor="middle">h</text>
+  <path d="M507 326V255M507 352V423" stroke="#526577" stroke-width="1.3" fill="none" marker-end="url(#seta)"/>
+  <text x="507" y="345" class="rotulo" text-anchor="middle">4,5 m</text>
+</svg>

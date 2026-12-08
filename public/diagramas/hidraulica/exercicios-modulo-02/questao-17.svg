@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 750" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 17 — Mercúrio em tubo em U</title>
+  <desc id="descricao">Tubo em U simétrico, com os dois ramos verticais abertos. O mercúrio ocupa o fundo e parte dos dois ramos, com superfícies livres horizontais à mesma altura. As duas cotas verticais de 10 cm têm como referência o fundo externo do tubo; a cota horizontal de 10 cm mede a largura externa. Esquema conforme a referência do exercício, sem escala métrica.</desc>
+  <defs>
+    <!-- Tom metálico suave, contínuo em todo o volume de mercúrio. -->
+    <linearGradient id="mercurio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d1d8dd"/>
+      <stop offset="0.55" stop-color="#b1bdc5"/>
+      <stop offset="1" stop-color="#a1afb9"/>
+    </linearGradient>
+  </defs>
+  <rect width="660" height="750" rx="12" fill="#f7f9fa"/>
+  <g transform="translate(25 10)">
+    <!-- Curvas concêntricas: raio externo de 56, interno de 18; seção constante de 38. -->
+    <!-- Níveis livres em y=287; não há meniscos ou tampas na referência. -->
+    <path id="volume-mercurio" d="M155 287 V530 A56 56 0 0 0 211 586 H398 A56 56 0 0 0 454 530 V287 H416 V530 A18 18 0 0 1 398 548 H211 A18 18 0 0 1 193 530 V287 Z" fill="url(#mercurio)"/>
+    <!-- Contornos abertos: os dois extremos superiores não são fechados. -->
+    <g id="tubo" fill="none" stroke="#334b5c" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round">
+      <path id="contorno-externo" d="M155 37 V530 A56 56 0 0 0 211 586 H398 A56 56 0 0 0 454 530 V37"/>
+      <path id="contorno-interno" d="M193 37 V530 A18 18 0 0 0 211 548 H398 A18 18 0 0 0 416 530 V37"/>
+    </g>
+    <!-- Referências verticais no nível livre e na face inferior externa. -->
+    <g id="linhas-de-cota" fill="none" stroke="#526879" stroke-width="2" stroke-linecap="butt">
+      <path d="M38 287 H130 M38 586 H130 M473 287 H565 M473 586 H565"/>
+      <path d="M59 299 V409 M59 464 V574 M543 299 V409 M543 464 V574"/>
+      <!-- A largura é medida entre as faces externas, não entre eixos. -->
+      <path d="M155 602 V695 M454 602 V695 M167 674 H237 M372 674 H442"/>
+    </g>
+    <!-- Pontas desenhadas explicitamente para manter a orientação em qualquer renderizador. -->
+    <g id="setas" fill="#526879">
+      <path d="M59 287 L52 309 L59 305 L66 309 Z M59 586 L52 564 L59 568 L66 564 Z"/>
+      <path d="M543 287 L536 309 L543 305 L550 309 Z M543 586 L536 564 L543 568 L550 564 Z"/>
+      <path d="M155 674 L177 667 L173 674 L177 681 Z M454 674 L432 667 L436 674 L432 681 Z"/>
+    </g>
+    <!-- Chamada oblíqua para o mercúrio no ramo esquerdo. -->
+    <path id="chamada-mercurio" d="M180 349 L233 296" fill="none" stroke="#334b5c" stroke-width="2.5"/>
+    <g id="rotulos" font-family="Arial, Helvetica, sans-serif" fill="#10263e" font-size="36">
+      <text x="242" y="309">Mercúrio</text>
+      <g text-anchor="middle">
+        <text x="59" y="450">10 cm</text>
+        <text x="543" y="450">10 cm</text>
+        <text x="304.5" y="686">10 cm</text>
+      </g>
+    </g>
+  </g>
+</svg>

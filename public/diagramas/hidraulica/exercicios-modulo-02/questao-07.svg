@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 565" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Tubo em U com ramo inclinado — questão 07</title>
+  <desc id="descricao">Tubo aberto nos pontos A e C, com mercúrio de A a B e água de B a C. O ramo direito tem inclinação de 30 graus, trecho de referência de 0,5 m, e cotas verticais de 0,1 m e 0,3 m. A distância horizontal entre os ramos é 0,4 m. A altura desconhecida h vai do eixo do fundo à superfície em C. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7dfef"/>
+      <stop offset="1" stop-color="#5ca9c5"/>
+    </linearGradient>
+    <linearGradient id="mercurio" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9c4cc"/>
+      <stop offset="1" stop-color="#85929c"/>
+    </linearGradient>
+    <clipPath id="abaixo-a" clipPathUnits="userSpaceOnUse">
+      <path d="M300 124H660V320H300Z"/>
+    </clipPath>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#10263e;font-size:24px;}
+      .aux{fill:none;stroke:#687985;stroke-width:1.25;}
+      .dim{fill:none;stroke:#405461;stroke-width:1.5;}
+      .seta{fill:#405461;}
+      .ponto{font-style:italic;font-size:26px;}
+    </style>
+  </defs>
+  <rect width="680" height="565" rx="10" fill="#f7f9fa"/>
+  <!-- Linha de centro única. Curvas circulares tangentes e seção constante. -->
+  <g fill="none" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M117 65V441A24 24 0 0 0 141 465H306A24 24 0 0 0 330 441V282.558A46 46 0 0 1 353 242.721L631 82.218" stroke="#475964" stroke-width="32"/>
+    <path d="M117 65V441A24 24 0 0 0 141 465H306A24 24 0 0 0 330 441V282.558A46 46 0 0 1 353 242.721L631 82.218" stroke="#c3cdd3" stroke-width="28.5"/>
+    <path d="M117 65V441A24 24 0 0 0 141 465H306A24 24 0 0 0 330 441V282.558A46 46 0 0 1 353 242.721L631 82.218" stroke="#edf2f5" stroke-width="20"/>
+    <!-- Água de C a B, contínua ao longo do fundo. -->
+    <path d="M117 122V441A24 24 0 0 0 141 465H306A24 24 0 0 0 330 441V308" stroke="url(#agua)" stroke-width="20"/>
+    <!-- Mercúrio de B até a superfície livre horizontal em A. -->
+    <path d="M330 308V282.558A46 46 0 0 1 353 242.721L631 82.218" stroke="url(#mercurio)" stroke-width="20" clip-path="url(#abaixo-a)"/>
+    <!-- Realce sutil das paredes translúcidas, sem mudar o diâmetro. -->
+    <path d="M117 67V441A24 24 0 0 0 141 465H306A24 24 0 0 0 330 441V282.558A46 46 0 0 1 353 242.721L629 83.373" stroke="#ffffff" stroke-width="2.3" opacity=".20"/>
+  </g>
+  <!-- Interfaces A, B e C. A e C comunicam com a atmosfera. -->
+  <path d="M107 122Q117 126 127 122" fill="none" stroke="#4e859b" stroke-width="1.25"/>
+  <path d="M320 308H340" stroke="#536c7c" stroke-width="1.35"/>
+  <path d="M538.65 124H578.65" stroke="#61717c" stroke-width="1.35"/>
+  <!-- Bocais abertos: apenas a espessura das paredes nas extremidades. -->
+  <path d="M101 65H107M127 65H133M623 68.362L626 73.558M636 90.878L639 96.074" stroke="#475964" stroke-width="1.5" fill="none"/>
+  <text class="ponto" x="143" y="133">C</text>
+  <text class="ponto" x="282" y="318">B</text>
+  <text class="ponto" x="582" y="158">A</text>
+  <!-- Cotas verticais e horizontal, referidas aos eixos e níveis originais. -->
+  <g class="aux">
+    <path d="M47 122H97M47 465H97"/>
+    <path d="M117 485V548M330 485V548"/>
+    <path d="M350 308H426M350 465H426M368 256H550"/>
+    <!-- Cota inclinada paralela ao ramo de 30 graus. -->
+    <path d="M321 240.412L280 169.398M550 108.4L509 37.386"/>
+  </g>
+  <g class="dim">
+    <path d="M65 122V264M65 300V465"/>
+    <path d="M117 520H179M270 520H330"/>
+    <path d="M403 256V308M403 308V365M403 407V465"/>
+    <path d="M290 186.718L366 142.839M444 97.806L519 54.503"/>
+    <path d="M514 256A154 154 0 0 0 493.368 179"/>
+  </g>
+  <g class="seta">
+    <path d="M65 122L61 133H69Z M65 465L61 454H69Z"/>
+    <path d="M117 520L128 516V524Z M330 520L319 516V524Z"/>
+    <path d="M403 256L399 267H407Z M403 308L399 297H407Z M403 308L399 319H407Z M403 465L399 454H407Z"/>
+    <path d="M290 186.718L301.526 184.682L297.526 177.754Z M519 54.503L507.474 56.539L511.474 63.467Z"/>
+    <path d="M514 256L509.8 245H517.8Z M493.368 179L495.4 190.5L502.3 186.5Z"/>
+  </g>
+  <text x="65" y="291" text-anchor="middle" font-style="italic">h</text>
+  <text x="223.5" y="528" text-anchor="middle">0,4 m</text>
+  <text x="413" y="290">0,1 m</text>
+  <text x="403" y="394" text-anchor="middle">0,3 m</text>
+  <text x="405" y="128" text-anchor="middle">0,5 m</text>
+  <text x="523" y="222">30°</text>
+</svg>

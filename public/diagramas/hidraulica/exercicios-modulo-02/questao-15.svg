@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 650" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 15 — Equilíbrio hidrostático de três líquidos</title>
+  <desc id="descricao">Reservatório aberto dividido por uma parede vertical que não alcança o fundo. Água à esquerda e gasolina à direita, com superfícies livres na mesma cota. O líquido inferior, de densidade relativa 1,60, comunica-se por baixo da divisória. A camada de água mede 1,5 m e a camada inferior à esquerda mede 1 m. A altura da camada inferior à direita é h. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7dce9"/>
+      <stop offset="1" stop-color="#76c5e4"/>
+    </linearGradient>
+    <linearGradient id="gasolina" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4d995"/>
+      <stop offset="1" stop-color="#e9b958"/>
+    </linearGradient>
+    <linearGradient id="liquido-denso" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7dda9"/>
+      <stop offset="1" stop-color="#a6c98e"/>
+    </linearGradient>
+    <!-- Símbolo convencional de superfície livre, conforme a referência. -->
+    <g id="superficie-livre" fill="none" stroke="#334b5c" stroke-width="2.1" stroke-linejoin="miter">
+      <path d="M-16 -29 H16 L0 -1 Z"/>
+      <path d="M-24 10 H24 M-15 20 H15 M-6 30 H6"/>
+    </g>
+  </defs>
+  <rect width="1040" height="650" rx="12" fill="#f7f9fa"/>
+  <!-- Superfícies livres: y=92. Interfaces: y=404 à esquerda; y=325 à direita. -->
+  <g id="fluidos">
+    <path id="volume-agua" d="M132 92 H490 V404 H132 Z" fill="url(#agua)"/>
+    <path id="volume-gasolina" d="M490 92 H920 V325 H490 Z" fill="url(#gasolina)"/>
+    <!-- Região única e contínua sob a divisória. -->
+    <path id="volume-denso" d="M132 404 H490 V325 H920 V612 H132 Z" fill="url(#liquido-denso)"/>
+  </g>
+  <!-- Contornos distintos das interfaces dos líquidos. -->
+  <g id="recipiente" fill="none" stroke="#334b5c" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M132 44 V612" stroke-width="2.4"/>
+    <path d="M132 612 H920 V44" stroke-width="4"/>
+    <path id="divisoria" d="M490 44 V500" stroke-width="2.4"/>
+  </g>
+  <g id="simbolos-nivel">
+    <use href="#superficie-livre" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#superficie-livre" transform="translate(311 92)"/>
+    <use href="#superficie-livre" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#superficie-livre" transform="translate(705 92)"/>
+  </g>
+  <!-- Linhas de referência e cotas interrompidas para os rótulos. -->
+  <g id="cotas" fill="none" stroke="#526879" stroke-width="1.7" stroke-linecap="butt">
+    <path d="M47 92 H120 M47 404 H120 M47 612 H120 M934 325 H1013 M934 612 H1013"/>
+    <path d="M67 100 V220 M67 275 V396 M67 412 V481 M67 533 V604 M985 333 V443 M985 493 V604"/>
+  </g>
+  <!-- Pontas explícitas: mesma orientação em diferentes renderizadores. -->
+  <g id="setas" fill="#526879">
+    <path d="M67 92 L61 109 L67 105 L73 109 Z M67 404 L61 387 L67 391 L73 387 Z"/>
+    <path d="M67 404 L61 421 L67 417 L73 421 Z M67 612 L61 595 L67 599 L73 595 Z"/>
+    <path d="M985 325 L979 342 L985 338 L991 342 Z M985 612 L979 595 L985 599 L991 595 Z"/>
+  </g>
+  <g id="rotulos" font-family="Arial, Helvetica, sans-serif" fill="#10263e" text-anchor="middle">
+    <g font-size="31">
+      <text x="311" y="259">Água</text>
+      <text x="705" y="220">Gasolina</text>
+      <g text-anchor="start" aria-label="Líquido com d = 1,60">
+        <text x="345" y="558">Líquido com</text>
+        <text x="523" y="558" font-style="italic">d</text>
+        <text x="549" y="558">= 1,60</text>
+      </g>
+    </g>
+    <g font-size="29">
+      <text x="67" y="257">1,5 m</text>
+      <text x="67" y="518">1 m</text>
+      <text x="985" y="478" font-style="italic">h</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 720" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 16 — Pressões em reservatório com ar, óleo e água</title>
+  <desc id="descricao">Reservatório fechado contendo camadas de ar, óleo e água. Três instrumentos de pressão A, B e C estão conectados lateralmente a cada camada. A indicação de A é 103,42 kPa absolutos. As alturas indicadas são 0,6 m de ar, duas parcelas de 0,3 m de óleo e 0,6 m de água. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f4f6"/>
+      <stop offset="1" stop-color="#e8edf1"/>
+    </linearGradient>
+    <linearGradient id="oleo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4d995"/>
+      <stop offset="1" stop-color="#e9b958"/>
+    </linearGradient>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7dce9"/>
+      <stop offset="1" stop-color="#76c5e4"/>
+    </linearGradient>
+    <clipPath id="instrumento-a"><circle cx="433" cy="150" r="31"/></clipPath>
+    <clipPath id="instrumento-b"><circle cx="433" cy="400" r="31"/></clipPath>
+    <clipPath id="instrumento-c"><circle cx="433" cy="650" r="31"/></clipPath>
+    <!-- Símbolo de nível reproduzido nas duas interfaces da referência. -->
+    <g id="nivel" stroke="#334b5c" stroke-width="2.2" fill="none" stroke-linejoin="miter">
+      <path d="M-17 -33 H17 L0 -2 Z"/>
+      <path d="M-25 10 H25 M-16 21 H16 M-7 32 H7"/>
+    </g>
+    <!-- Seta diagonal atravessando o instrumento, conforme o desenho original. -->
+    <g id="seta-instrumento" fill="#334b5c" stroke="#334b5c" stroke-width="2.1">
+      <path d="M-47 47 L44 -44" fill="none"/>
+      <path d="M47 -47 L31 -40 L36 -36 L40 -31 Z" stroke="none"/>
+    </g>
+  </defs>
+  <rect width="560" height="720" rx="12" fill="#f7f9fa"/>
+  <!-- Camadas de igual altura total; tomada B no meio da camada de óleo. -->
+  <g id="camadas">
+    <rect x="46" y="118" width="308" height="188" fill="url(#ar)"/>
+    <rect x="46" y="306" width="308" height="188" fill="url(#oleo)"/>
+    <rect x="46" y="494" width="308" height="188" fill="url(#agua)"/>
+  </g>
+  <!-- Os instrumentos e as tomadas formam uma geometria contínua com o tanque. -->
+  <g id="instrumentos">
+    <g id="instrumento-A">
+      <circle cx="433" cy="150" r="31" fill="#fff"/>
+      <path d="M390 107 H476 L390 193 Z" fill="#e8edf1" clip-path="url(#instrumento-a)"/>
+      <path d="M353 142 H407 V158 H353 Z" fill="#eef2f4"/>
+    </g>
+    <g id="instrumento-B">
+      <circle cx="433" cy="400" r="31" fill="#fff"/>
+      <path d="M390 357 H476 L390 443 Z" fill="#edc676" clip-path="url(#instrumento-b)"/>
+      <path d="M353 392 H407 V408 H353 Z" fill="#edc676"/>
+    </g>
+    <g id="instrumento-C">
+      <circle cx="433" cy="650" r="31" fill="#fff"/>
+      <path d="M390 607 H476 L390 693 Z" fill="#7fc9e4" clip-path="url(#instrumento-c)"/>
+      <path d="M353 642 H407 V658 H353 Z" fill="#7fc9e4"/>
+    </g>
+  </g>
+  <!-- Contorno único, sem paredes fictícias fechando as tomadas. -->
+  <path id="contorno" d="M46 118 H354 V142 H403.05 A31 31 0 1 1 403.05 158 H354 V392 H403.05 A31 31 0 1 1 403.05 408 H354 V642 H403.05 A31 31 0 1 1 403.05 658 H354 V682 H46 Z" fill="none" stroke="#334b5c" stroke-width="2.4" stroke-linejoin="miter"/>
+  <g id="simbolos-de-nivel">
+    <use href="#nivel" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#nivel" transform="translate(200 306)"/>
+    <use href="#nivel" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#nivel" transform="translate(200 494)"/>
+  </g>
+  <g id="setas-de-pressao">
+    <use href="#seta-instrumento" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#seta-instrumento" transform="translate(433 150)"/>
+    <use href="#seta-instrumento" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#seta-instrumento" transform="translate(433 400)"/>
+    <use href="#seta-instrumento" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#seta-instrumento" transform="translate(433 650)"/>
+  </g>
+  <!-- Linha de referência da tomada intermediária; não há setas de cota internas no original. -->
+  <path id="referencia-B" d="M280 400 H341" fill="none" stroke="#526879" stroke-width="1.8"/>
+  <g id="rotulos" font-family="Arial, Helvetica, sans-serif" fill="#10263e" font-size="31">
+    <text x="66" y="220">Ar</text>
+    <text x="66" y="410">Óleo</text>
+    <text x="66" y="600">Água</text>
+    <g text-anchor="end" font-size="29">
+      <text x="328" y="220">0,6 m</text>
+      <text x="328" y="358">0,3 m</text>
+      <text x="328" y="464">0,3 m</text>
+      <text x="328" y="600">0,6 m</text>
+    </g>
+    <g font-style="italic" font-size="31">
+      <text x="481" y="160">A</text>
+      <text x="481" y="410">B</text>
+      <text x="481" y="660">C</text>
+    </g>
+    <text x="420" y="86" text-anchor="middle" font-size="29">103,42 kPa abs</text>
+  </g>
+</svg>

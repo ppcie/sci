@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 490" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Reservatório de água e manômetro em U — questão 06</title>
+  <desc id="descricao">Reservatório aberto ligado lateralmente a um manômetro em U aberto à esquerda. A superfície livre da água fica 2 m acima da superfície livre do mercúrio e 3 m acima do fundo interno do tanque. O desnível h é medido entre a superfície do mercúrio no ramo esquerdo e a interface mercúrio-água no ramo direito. Desenho esquemático sem escala.</desc>
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a3d8e8"/>
+      <stop offset="1" stop-color="#65a8c1"/>
+    </linearGradient>
+    <linearGradient id="parede" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a6b3bd"/>
+      <stop offset=".5" stop-color="#dce3e7"/>
+      <stop offset="1" stop-color="#a0aeb8"/>
+    </linearGradient>
+    <linearGradient id="solo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#aeb8bf" stop-opacity=".60"/>
+      <stop offset="1" stop-color="#aeb8bf" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="textura-solo" width="43" height="22" patternUnits="userSpaceOnUse">
+      <g fill="#fff" opacity=".75">
+        <circle cx="4" cy="6" r=".9"/><circle cx="14" cy="17" r=".7"/>
+        <circle cx="25" cy="4" r=".75"/><circle cx="37" cy="12" r="1"/>
+        <circle cx="6" cy="20" r=".55"/><circle cx="30" cy="20" r=".6"/>
+      </g>
+    </pattern>
+    <mask id="esmaecer-solo" maskUnits="userSpaceOnUse" x="110" y="431" width="520" height="30">
+      <linearGradient id="opacidade-solo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="white"/><stop offset="1" stop-color="black"/></linearGradient>
+      <rect x="110" y="431" width="520" height="30" fill="url(#opacidade-solo)"/>
+    </mask>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #10263e; }
+      .cota { font-size: 24px; text-anchor: middle; }
+      .aux { stroke: #677985; stroke-width: 1.3; fill: none; }
+      .dim { stroke: #405461; stroke-width: 1.5; fill: none; }
+      .seta { fill: #405461; }
+    </style>
+  </defs>
+  <rect width="680" height="490" rx="10" fill="#f7f9fa"/>
+
+  <!-- Superfície de apoio, com textura vetorial discreta. -->
+  <path d="M112 431H628Q622 460 370 461Q120 460 112 431Z" fill="url(#solo)"/>
+  <path d="M112 431H628Q622 460 370 461Q120 460 112 431Z" fill="url(#textura-solo)" mask="url(#esmaecer-solo)"/>
+
+  <!-- Água do tanque: superfície livre horizontal, com ondulação apenas gráfica. -->
+  <path d="M244 56 q8 3 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 H506V423H244Z" fill="url(#agua)"/>
+  <path d="M244 56 q8 3 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 H506" fill="none" stroke="#54889d" stroke-width="1.25"/>
+
+  <!-- Tanque aberto; a abertura lateral mantém comunicação hidráulica real. -->
+  <path d="M235 28H244V255H235Z M235 273H244V423H506V28H515V432H235Z" fill="url(#parede)" stroke="#475964" stroke-width="1.65"/>
+  <path d="M238 31V252M238 276V429H512V31" fill="none" stroke="#eef3f5" stroke-width="1"/>
+
+  <!-- Tubo: mesma linha de centro, diâmetro uniforme e curvas tangentes. -->
+  <g fill="none" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M97 195V341A21 21 0 0 0 118 362H159A21 21 0 0 0 180 341V284A20 20 0 0 1 200 264H244" stroke="#475964" stroke-width="19"/>
+    <path d="M97 195V341A21 21 0 0 0 118 362H159A21 21 0 0 0 180 341V284A20 20 0 0 1 200 264H244" stroke="#c1cdd4" stroke-width="15.6"/>
+    <!-- Lúmen vazio no ramo aberto, acima do menisco. -->
+    <path d="M97 195V222" stroke="#eef3f6" stroke-width="11"/>
+    <!-- Mercúrio: coluna contínua do menisco esquerdo à interface direita. -->
+    <path d="M97 222V341A21 21 0 0 0 118 362H159A21 21 0 0 0 180 341V300" stroke="#8d9ba5" stroke-width="11"/>
+    <path d="M97 222V341A21 21 0 0 0 118 362H159A21 21 0 0 0 180 341V300" stroke="#c4ccd1" stroke-width="4" opacity=".72"/>
+    <!-- Água na conexão e no ramo direito, até a interface. -->
+    <path d="M180 300V284A20 20 0 0 1 200 264H244" stroke="#83c0d4" stroke-width="11"/>
+  </g>
+  <!-- Interfaces internas, horizontais; a boca superior fica aberta. -->
+  <path d="M91.5 222H102.5M174.5 300H185.5" stroke="#4e6775" stroke-width="1.2"/>
+  <path d="M87.5 195H91.5M102.5 195H106.5" stroke="#475964" stroke-width="1.5"/>
+  <!-- Luva de união no bocal lateral, sem obstruir o lúmen. -->
+  <path d="M229 253H235V259H229Z M229 269H235V275H229Z" fill="url(#parede)" stroke="#475964" stroke-width="1.25"/>
+  <path d="M244 258.5V269.5" stroke="#83c0d4" stroke-width="1.5"/>
+  <path d="M112 432H628" stroke="#526577" stroke-width="1.8"/>
+
+  <!-- Cotas: os três níveis horizontais correspondem à referência original. -->
+  <g class="aux">
+    <path d="M125 56H230M520 56H646"/>
+    <path d="M35 222H83M111 222H156"/>
+    <path d="M35 300H83M111 300H166"/>
+    <path d="M520 423H646"/>
+  </g>
+  <g class="dim">
+    <path d="M142 56V121M142 157V222"/>
+    <path d="M52 222V244M52 278V300"/>
+    <path d="M628 56V220M628 256V423"/>
+  </g>
+  <!-- Setas explícitas evitam diferenças de orientação entre renderizadores. -->
+  <g class="seta">
+    <path d="M142 56L138 67H146Z M142 222L138 211H146Z"/>
+    <path d="M52 222L48 233H56Z M52 300L48 289H56Z"/>
+    <path d="M628 56L624 67H632Z M628 423L624 412H632Z"/>
+  </g>
+  <text class="cota" x="142" y="147">2 m</text>
+  <text class="cota" x="52" y="270" font-style="italic">h</text>
+  <text class="cota" x="628" y="247">3 m</text>
+</svg>
