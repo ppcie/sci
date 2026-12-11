@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 365" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 16 — Bomba alimentando um jato de água</title>
+  <desc id="descricao">Reservatório aberto à esquerda, sucção horizontal de 10 cm, bomba centrífuga e recalque tangencial com bocal inclinado de 5 cm. Cota de 15 m entre a superfície livre e o eixo de sucção; cota de 2 m entre o eixo do recalque horizontal e a saída do bocal; jato parabólico com elevação máxima de 25 m acima da saída. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b7dfea"/>
+      <stop offset="1" stop-color="#83bfd4"/>
+    </linearGradient>
+    <linearGradient id="recalque" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8d7e5"/>
+      <stop offset=".55" stop-color="#c6e5ef"/>
+      <stop offset="1" stop-color="#80bad0"/>
+    </linearGradient>
+    <radialGradient id="metal" cx=".36" cy=".3" r=".85">
+      <stop offset="0" stop-color="#e4eaee"/>
+      <stop offset="1" stop-color="#a2b1bb"/>
+    </radialGradient>
+    <marker id="cota" viewBox="0 0 10 8" markerWidth="11" markerHeight="9" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 4L0 8Z" fill="#405666"/>
+    </marker>
+    <marker id="fluxo" viewBox="0 0 10 8" markerWidth="20" markerHeight="13" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 4L0 8Z" fill="#176b86"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="932" height="357" rx="16" fill="#f4f7fa"/>
+
+  <!-- Reservatório aberto; sucção integrada ao mesmo domínio líquido. -->
+  <path d="M26 116H248V230H340V282H248V321H26Z" fill="url(#agua)"/>
+  <g fill="none" stroke="#405666" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M26 321H248V282H340M248 116V230H340"/>
+  </g>
+  <path d="M26 116H248" stroke="#3989a4" stroke-width="1.5"/>
+
+  <!-- Símbolo da superfície livre, com o vértice no nível da água. -->
+  <path d="M55 88H85L70 116Z" fill="#f4f7fa" stroke="#405666" stroke-width="1.7"/>
+  <path d="M48 125H92M55 134H85M64 143H76" stroke="#405666" stroke-width="1.6" fill="none"/>
+
+  <!-- Recalque: contorno externo contínuo, com redução suave no bocal.
+       O eixo horizontal está em y=290; o centro da boca em (498,226). -->
+  <path d="M407 271H441Q448 271 454 263L491 220L505 232L473 283Q456 309 443 309H407Z" fill="url(#recalque)"/>
+  <path d="M407 271H441Q448 271 454 263L491 220M505 232L473 283Q456 309 443 309H407" fill="none" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Carcaça da bomba: arco circular e prolongamento tangencial inferior.
+       A sucção e o recalque terminam na carcaça, sem folgas ou sobreposições. -->
+  <path d="M340 309A53 53 0 1 1 390.83 271H410V309Z" fill="url(#metal)" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="340" cy="256" r="13" fill="#a9b7bf" stroke="#405666" stroke-width="1.8"/>
+  <g fill="#405666">
+    <circle cx="340" cy="221" r="4"/>
+    <circle cx="364.75" cy="231.25" r="4"/>
+    <circle cx="375" cy="256" r="4"/>
+    <circle cx="364.75" cy="280.75" r="4"/>
+    <circle cx="340" cy="291" r="4"/>
+    <circle cx="315.25" cy="280.75" r="4"/>
+    <circle cx="305" cy="256" r="4"/>
+    <circle cx="315.25" cy="231.25" r="4"/>
+  </g>
+
+  <!-- Jato: uma única parábola, com vértice em (810,40).
+       A tangente inicial coincide aproximadamente com o eixo do bocal. -->
+  <path d="M498 226Q705 -20.808 912 59.879" stroke="#80c3d8" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M851 43.212Q881.5 47.991 912 59.879" stroke="#176b86" stroke-width="2.6" fill="none" stroke-linecap="round" marker-end="url(#fluxo)"/>
+
+  <!-- Cotas: manter os três pontos de referência distintos da figura original. -->
+  <g stroke="#405666" stroke-width="1.5" fill="none">
+    <!-- 15 m: superfície livre até o eixo de sucção. -->
+    <path d="M183 116V169" marker-start="url(#cota)"/>
+    <path d="M183 199V256" marker-end="url(#cota)"/>
+    <path d="M166 256H221"/>
+    <!-- 25 m: saída até o ponto mais alto do jato. -->
+    <path d="M810 46V116" marker-start="url(#cota)"/>
+    <path d="M810 145V226" marker-end="url(#cota)"/>
+    <!-- 2 m: nível da saída até o eixo do recalque. -->
+    <path d="M810 226V290" marker-start="url(#cota)" marker-end="url(#cota)"/>
+    <path d="M530 226H825M522 290H825"/>
+    <!-- Chamadas dos diâmetros, sem acrescentar dados. -->
+    <path d="M280 197L269 239M458 165L487 216"/>
+  </g>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="26" fill="#10263e">
+    <text x="183" y="193" text-anchor="middle">15 m</text>
+    <text x="257" y="190"><tspan font-style="italic">D</tspan> = 10 cm</text>
+    <text x="443" y="157" text-anchor="middle"><tspan font-style="italic">D</tspan><tspan baseline-shift="sub" font-size="17">e</tspan> = 5 cm</text>
+    <text x="340" y="340" text-anchor="middle">Bomba</text>
+    <text x="590" y="65">Jato</text>
+    <text x="810" y="139" text-anchor="middle">25 m</text>
+    <text x="824" y="266">2 m</text>
+  </g>
+</svg>

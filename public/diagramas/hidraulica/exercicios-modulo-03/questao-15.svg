@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Bombeamento entre dois reservatórios — Questão 15</title>
+  <desc id="descricao">Dois reservatórios abertos ligados por tubulação de 150 mm e uma bomba. A água escoa do reservatório inferior, à direita, com nível z1 de 15 m, para o superior, à esquerda, com nível z2 de 46 m. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b7dfea"/>
+      <stop offset="1" stop-color="#83bfd4"/>
+    </linearGradient>
+    <linearGradient id="tubo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ccddd"/>
+      <stop offset=".5" stop-color="#d0eaf2"/>
+      <stop offset="1" stop-color="#91c4d6"/>
+    </linearGradient>
+    <radialGradient id="metal" cx=".35" cy=".3" r=".85">
+      <stop offset="0" stop-color="#e4eaee"/>
+      <stop offset="1" stop-color="#a2b1bb"/>
+    </radialGradient>
+    <marker id="fluxo" viewBox="0 0 10 8" markerWidth="13" markerHeight="10" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 4L0 8Z" fill="#176b86"/>
+    </marker>
+  </defs>
+  <rect x="3" y="3" width="494" height="344" rx="12" fill="#f4f7fa"/>
+  <!-- Reservatórios abertos; as interrupções nas paredes correspondem às conexões hidráulicas. -->
+  <path d="M30 42H140V214H30Z" fill="url(#agua)"/>
+  <path d="M365 159H469V319H365Z" fill="url(#agua)"/>
+  <!-- Recalque inclinado e sucção horizontal, com a mesma largura esquemática. -->
+  <path d="M139 119L270 272L260 292L139 149Z" fill="url(#tubo)"/>
+  <path d="M139 119L270 272M139 149L260 292" stroke="#405666" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+  <path d="M321 251H366V271H321Z" fill="url(#tubo)"/>
+  <path d="M321 251H366M321 271H366" stroke="#405666" stroke-width="1.7" fill="none"/>
+  <!-- Contornos dos tanques: abertos no topo e nos pontos de conexão. -->
+  <g stroke="#405666" stroke-width="1.7" fill="none" stroke-linejoin="round">
+    <path d="M30 31V214H140V149M140 119V31"/>
+    <path d="M365 135V251M365 271V319H469V135"/>
+  </g>
+  <g stroke="#3989a4" stroke-width="1" fill="none">
+    <path d="M30 42H140M365 159H469"/>
+  </g>
+  <!-- Símbolos convencionais de superfície livre. -->
+  <g fill="#f4f7fa" stroke="#405666" stroke-width="1.4" stroke-linejoin="round">
+    <path d="M73 23H95L84 42Z"/>
+    <path d="M406 140H428L417 159Z"/>
+  </g>
+  <g stroke="#405666" stroke-width="1.4" fill="none">
+    <path d="M67 49H101M74 55H94M80 61H88"/>
+    <path d="M400 166H434M407 172H427M413 178H421"/>
+  </g>
+  <!-- Bomba, centrada na conexão entre sucção e recalque. -->
+  <circle cx="289" cy="261" r="43" fill="url(#metal)" stroke="#405666" stroke-width="1.8"/>
+  <circle cx="289" cy="261" r="10.5" fill="#a8b7c0" stroke="#405666" stroke-width="1.5"/>
+  <g fill="#405666">
+    <circle cx="289" cy="233" r="3.4"/>
+    <circle cx="308.8" cy="241.2" r="3.4"/>
+    <circle cx="317" cy="261" r="3.4"/>
+    <circle cx="308.8" cy="280.8" r="3.4"/>
+    <circle cx="289" cy="289" r="3.4"/>
+    <circle cx="269.2" cy="280.8" r="3.4"/>
+    <circle cx="261" cy="261" r="3.4"/>
+    <circle cx="269.2" cy="241.2" r="3.4"/>
+  </g>
+  <!-- Setas do escoamento: da direita para a esquerda e para cima no recalque. -->
+  <g fill="none" stroke="#176b86" stroke-width="2.6" marker-end="url(#fluxo)">
+    <path d="M411 261H357"/>
+    <path d="M144 139L111 101"/>
+  </g>
+  <!-- Identificação do diâmetro comum e das duas cotas de nível. -->
+  <g stroke="#405666" stroke-width="1.25" fill="none">
+    <path d="M246 199L224 216"/>
+    <path d="M326 200L354 251"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="20" fill="#10263e">
+    <text x="150" y="49"><tspan font-style="italic">z</tspan><tspan baseline-shift="sub" font-size="13">2</tspan> = 46 m</text>
+    <text x="358" y="163" text-anchor="end"><tspan font-style="italic">z</tspan><tspan baseline-shift="sub" font-size="13">1</tspan> = 15 m</text>
+    <text x="286" y="194" text-anchor="middle"><tspan font-style="italic">D</tspan> = 150 mm</text>
+    <text x="289" y="325" text-anchor="middle">Bomba</text>
+  </g>
+</svg>

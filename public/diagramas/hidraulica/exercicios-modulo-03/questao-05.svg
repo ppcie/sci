@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" role="img" aria-labelledby="title desc">
+  <title id="title">Perfil de velocidade axial em uma tubulação circular</title>
+  <desc id="desc">Tubulação horizontal de raio interno de 0,2 m, com escoamento da esquerda para a direita. No trecho central aberto, o perfil parabólico v = V₀(1 − 25r²) m/s apresenta velocidade máxima no eixo e nula nas paredes.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8f9da7"/>
+      <stop offset=".23" stop-color="#d5dde2"/>
+      <stop offset=".45" stop-color="#c4cdd3"/>
+      <stop offset="1" stop-color="#85939d"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9d7e5"/>
+      <stop offset=".5" stop-color="#72b9d0"/>
+      <stop offset="1" stop-color="#9bcbdc"/>
+    </linearGradient>
+    <linearGradient id="inlet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#91c9dc" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#91c9dc" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#75adc3"/>
+    </linearGradient>
+    <linearGradient id="outlet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#75adc3"/>
+      <stop offset=".45" stop-color="#91c9dc" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#91c9dc" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="flow-arrow" viewBox="0 0 10 8" markerWidth="12" markerHeight="10" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 4L0 8Z" fill="#176b86"/>
+    </marker>
+    <marker id="profile-arrow" viewBox="0 0 8 6" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 3L0 6" fill="none" stroke="#173f54" stroke-width="1.2" stroke-linejoin="round"/>
+    </marker>
+    <marker id="dimension-arrow" viewBox="0 0 8 6" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 3L0 6Z" fill="#405666"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="792" height="302" rx="16" fill="#f4f7fa"/>
+
+  <!-- Trechos de fluido nas extremidades interrompidas; mesmo raio interno. -->
+  <path d="M42 100H190V220H42Z" fill="url(#inlet)"/>
+  <path d="M610 100H758V220H610Z" fill="url(#outlet)"/>
+  <g fill="none" stroke="#e5f3f7" stroke-width="1.4" opacity=".6">
+    <path d="M67 119H179 M78 133H179 M55 146H179 M78 174H179 M65 190H179 M81 204H179"/>
+    <path d="M625 119H730 M625 133H741 M625 146H721 M625 174H741 M625 190H728 M625 204H738"/>
+  </g>
+
+  <!-- Trecho de observação do perfil, entre as interrupções da parede. -->
+  <rect x="320" y="100" width="166" height="120" fill="url(#water)"/>
+  <path d="M320 100H486 M320 220H486" stroke="#405666" stroke-width="2.5" fill="none"/>
+  <path d="M321 96H486V100H321Z M321 220H486V224H321Z" fill="#aab8c1" stroke="#405666" stroke-width="1.2"/>
+
+  <!-- Tubulação metálica: contornos fechados, superfícies contínuas e cortes curvos. -->
+  <path d="M172 96 H337 C347 119 328 137 337 160 C346 184 328 204 337 224 H172 C149 215 154 188 165 160 C176 132 153 113 172 96Z" fill="url(#metal)" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M476 96 H630 C650 116 635 140 630 160 C625 182 649 207 630 224 H476 C466 202 486 184 476 160 C466 137 486 116 476 96Z" fill="url(#metal)" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Bordas da superfície de interrupção do tubo. -->
+  <path d="M172 224 C184 209 183 187 165 160 C154 188 149 215 172 224Z" fill="#72848f" stroke="#405666" stroke-width="1.4"/>
+  <path d="M630 224 C616 206 617 184 630 160 C649 193 647 213 630 224Z" fill="#72848f" stroke="#405666" stroke-width="1.4"/>
+  <path d="M173 101H328 M485 101H628" stroke="#eaf0f3" stroke-width="1.5" fill="none" opacity=".75"/>
+
+  <!-- Linha de centro. -->
+  <path d="M182 160H618" stroke="#405666" stroke-width="1.05" stroke-dasharray="12 5 2 5" fill="none" opacity=".8"/>
+
+  <!-- Perfil matemático exato: parábola com extremos nas paredes e máximo no eixo. -->
+  <path d="M390 100V220" stroke="#405666" stroke-width="1.5" fill="none"/>
+  <g id="profile-vectors" fill="none" stroke="#173f54" stroke-width="1.55" stroke-linecap="round">
+      <path d="M 390 110 H 409.556" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 120 H 425.556" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 130 H 438.000" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 140 H 446.889" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 150 H 452.222" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 160 H 454.000" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 170 H 452.222" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 180 H 446.889" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 190 H 438.000" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 200 H 425.556" marker-end="url(#profile-arrow)"/>
+      <path d="M 390 210 H 409.556" marker-end="url(#profile-arrow)"/>
+  </g>
+  <path d="M390 100 Q518 160 390 220" stroke="#173f54" stroke-width="2.2" fill="none"/>
+  <circle cx="390" cy="100" r="2" fill="#173f54"/>
+  <circle cx="390" cy="220" r="2" fill="#173f54"/>
+
+  <!-- Sentido do escoamento. -->
+  <g stroke="#176b86" stroke-width="2.8" fill="none" marker-end="url(#flow-arrow)">
+    <path d="M28 160H98"/>
+    <path d="M702 160H772"/>
+  </g>
+
+  <!-- Cota radial: da parede interna superior ao eixo. -->
+  <g stroke="#405666" stroke-width="1.25" fill="none">
+    <path d="M113 100H160 M113 160H151"/>
+    <path d="M127 100V160" marker-start="url(#dimension-arrow)" marker-end="url(#dimension-arrow)"/>
+    <path d="M88 76Q88 117 122 132"/>
+  </g>
+  <g font-family="system-ui, Arial, sans-serif" fill="#10263e" font-size="25">
+    <text x="57" y="67">0,2 m</text>
+    <text x="390" y="59" text-anchor="middle" font-style="italic">r</text>
+    <text x="470" y="57" text-anchor="middle" font-style="italic">V<tspan baseline-shift="sub" font-size="16">0</tspan></text>
+    <text x="405" y="280"><tspan font-style="italic">v</tspan> = <tspan font-style="italic">V</tspan><tspan baseline-shift="sub" font-size="16">0</tspan> (1 − 25<tspan font-style="italic">r</tspan><tspan baseline-shift="super" font-size="16">2</tspan>) m/s</text>
+  </g>
+  <g stroke="#405666" stroke-width="1.25" fill="none">
+    <path d="M390 66V96"/>
+    <path d="M470 65 C473 100 473 132 455 157"/>
+    <path d="M415 207 Q446 226 462 250"/>
+  </g>
+</svg>

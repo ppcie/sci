@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 812" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 10 — Diâmetro da aorta</title>
+  <desc id="descricao">Vista anterior esquemática externa do coração e dos grandes vasos. Duas setas de cota delimitam a aorta ascendente e indicam seu diâmetro de 25 mm, conforme a referência do exercício.</desc>
+  <defs>
+    <radialGradient id="miocardio" cx="37%" cy="40%" r="76%">
+      <stop offset="0" stop-color="#b4bdc2"/>
+      <stop offset=".48" stop-color="#929da4"/>
+      <stop offset="1" stop-color="#77858e"/>
+    </radialGradient>
+    <radialGradient id="atrio" cx="36%" cy="31%" r="78%">
+      <stop offset="0" stop-color="#b2bdc4"/>
+      <stop offset=".65" stop-color="#929ea5"/>
+      <stop offset="1" stop-color="#7d8990"/>
+    </radialGradient>
+    <linearGradient id="vaso" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#77858e"/>
+      <stop offset=".48" stop-color="#aeb9c0"/>
+      <stop offset="1" stop-color="#839098"/>
+    </linearGradient>
+    <radialGradient id="arco" cx="38%" cy="43%" r="69%">
+      <stop offset="0" stop-color="#b0bac1"/>
+      <stop offset=".62" stop-color="#929da4"/>
+      <stop offset="1" stop-color="#7c8991"/>
+    </radialGradient>
+    <radialGradient id="tronco" cx="40%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#adb8bf"/>
+      <stop offset=".63" stop-color="#919da4"/>
+      <stop offset="1" stop-color="#79878e"/>
+    </radialGradient>
+    <marker id="cota" viewBox="0 0 12 8" refX="11" refY="4" markerWidth="15" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 4L0 8Z" fill="#405666" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="768" height="804" rx="18" fill="#f4f7fa"/>
+  <g stroke="#485960" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Vasos posteriores: três perfis à esquerda e dois ramos à direita. -->
+    <g fill="url(#vaso)">
+      <path d="M249 208L226 200Q216 197 211 210L207 229Q205 238 213 241L249 254Z"/>
+      <path d="M165 301L246 298L246 337L165 337Q156 333 159 317Q159 305 165 301Z"/>
+      <path d="M160 357L221 355L222 391L160 393Q151 389 154 374Q154 361 160 357Z"/>
+      <path d="M612 335Q646 336 688 322Q698 319 700 328Q703 336 685 345Q698 346 704 352Q708 360 702 367Q698 371 690 367L625 351Z"/>
+      <path d="M646 407Q674 403 704 392Q713 389 717 397Q722 406 702 416Q720 419 723 428Q724 436 718 439Q711 441 704 437L655 422Z"/>
+    </g>
+    <g fill="#798990" stroke-width="2">
+      <ellipse cx="165" cy="319" rx="7.5" ry="16.5"/>
+      <ellipse cx="160" cy="375" rx="7" ry="16"/>
+    </g>
+    <g fill="#51636d" stroke="none">
+      <ellipse cx="165" cy="319" rx="4.1" ry="12.2"/>
+      <ellipse cx="160" cy="375" rx="4" ry="12"/>
+    </g>
+    <!-- Vaso vertical posterior, com abertura elíptica na extremidade. -->
+    <path d="M253 120 C250 166 248 222 246 266 C245 291 235 313 220 332 L297 350 L334 317 C325 289 322 261 326 229 L330 120Z" fill="url(#vaso)"/>
+    <ellipse cx="291.5" cy="120" rx="38.5" ry="11" fill="#aab5bc"/>
+    <ellipse cx="291.5" cy="119" rx="31" ry="6.6" fill="#687983" stroke-width="2"/>
+    <path d="M258 134C258 182 257 221 255 254" fill="none" stroke="#d1d9dd" stroke-width="2" opacity=".53"/>
+    <!-- Aorta: arco e três ramos superiores, unidos em uma silhueta. -->
+    <path id="aorta" d="M344 412 C326 389 320 359 317 326 C312 281 314 235 324 196 C331 168 344 145 362 126
+      C362 111 355 93 345 77 Q338 66 351 57 Q370 43 382 52 L404 88 Q411 98 415 97 L424 91
+      L423 38 Q423 31 435 30 Q451 27 460 32 Q464 34 463 44 L466 87 L481 89 L494 54 Q497 46 509 48 Q525 50 532 58 Q535 62 531 76 L523 112
+      C553 143 566 189 562 238 L550 283 L493 302 L484 239
+      C490 217 478 196 468 193 C454 188 440 202 433 222 C426 244 425 265 432 285 C439 302 449 312 442 321
+      C417 345 385 369 363 395 Q350 412 344 412Z" fill="url(#arco)"/>
+    <ellipse cx="363" cy="63" rx="19" ry="8.8" transform="rotate(-29 363 63)" fill="#829199" stroke-width="2.3"/>
+    <ellipse cx="363" cy="63" rx="13.8" ry="5.2" transform="rotate(-29 363 63)" fill="#52636d" stroke="none"/>
+    <!-- Contorno esquerdo do coração; sem faixas artificiais nem cortes. -->
+    <path id="atrio-direito" d="M246 319 C270 313 285 325 300 320 C316 315 331 316 337 334 C344 354 329 386 342 407
+      C326 448 304 489 285 530 C260 583 242 629 264 683 Q258 701 243 687 C218 661 194 620 178 581
+      C166 554 169 519 171 484 C174 429 185 377 213 342 Q226 325 246 319Z" fill="url(#atrio)"/>
+    <!-- Face anterior e tronco pulmonar: o mesmo contorno externo prossegue
+         para o ápice; não há divisória clara entre vaso e ventrículo. -->
+    <path id="face-anterior" d="M343 406 C356 389 376 367 401 347 C418 333 445 325 444 314 C443 307 433 299 431 282
+      C426 260 428 233 438 217 C475 222 506 240 552 238 C602 238 655 227 695 216 Q707 211 713 226 Q720 242 709 248
+      Q687 255 686 262 Q687 266 711 276 Q725 284 719 299 Q715 313 706 308 C668 295 640 288 608 290
+      C621 304 623 330 635 347 C642 357 649 367 651 375 C675 409 691 452 698 494
+      C709 545 700 618 688 672 C677 727 653 765 617 780 C574 799 509 784 461 768 C431 758 415 754 393 752
+      C344 745 299 727 268 698 C241 673 231 643 241 607 C250 564 269 514 290 480 C309 448 327 423 343 406Z" fill="url(#miocardio)"/>
+    <!-- Sombreado contínuo do tronco pulmonar, sem contorno adicional
+         sobre o miocárdio: o gradiente se dissipa no próprio tecido. -->
+    <path d="M343 406 C362 382 387 358 408 341 C426 328 445 322 444 314 C443 307 433 299 431 282 C426 260 428 233 438 217
+      C475 222 506 240 552 238 C602 238 655 227 695 216 Q707 211 713 226 Q720 242 709 248 Q687 255 686 262 Q687 266 711 276
+      Q725 284 719 299 Q715 313 706 308 C668 295 640 288 608 290 C567 290 531 315 516 359
+      C507 393 533 419 519 453 C495 483 446 502 401 489 C376 480 349 459 343 406Z" fill="url(#tronco)" stroke="none" opacity=".34"/>
+    <!-- Apêndice atrial à direita, situado abaixo do tronco pulmonar. -->
+    <path d="M516 360 C527 324 555 300 585 292 Q596 289 608 290 C621 305 623 330 635 347 Q644 361 651 373
+      C638 396 617 407 589 403 C558 400 533 382 516 360Z" fill="url(#atrio)"/>
+    <path d="M516 360 C507 395 534 418 520 453" fill="none" stroke="#485960" stroke-width="2.8"/>
+    <!-- Sulcos e ramificações superficiais, discretos como na referência. -->
+    <g fill="none" stroke="#65757e" opacity=".65">
+      <path d="M345 408 C337 430 345 451 360 466 Q379 479 410 481 M357 466Q370 477 368 499" stroke-width="3.4"/>
+      <path d="M302 438 C276 476 250 534 240 585 C231 626 233 660 252 682" stroke="#53636c" stroke-width="3.1"/>
+      <path d="M300 472 C284 504 277 534 289 554 C301 575 326 582 342 608 M264 563C270 604 287 639 302 666" stroke-width="3.5"/>
+      <path d="M523 378 C538 410 552 438 550 469 C545 500 521 531 519 567 C515 602 533 627 555 645" stroke-width="5"/>
+      <path d="M548 466 C572 469 590 492 599 529 C606 553 617 576 633 585 M551 643 C576 654 603 665 623 688 M552 645 C557 672 542 711 528 735" stroke-width="3.6"/>
+      <path d="M630 404 C648 419 659 443 658 476 C655 506 675 515 681 537 Q686 548 681 559" stroke-width="4"/>
+    </g>
+    <!-- Reforço dos limites externos do tronco sobre o arco. -->
+    <path d="M343 406 C356 389 376 367 401 347 C418 333 445 325 444 314 C443 307 433 299 431 282 C426 260 428 233 438 217 C475 222 506 240 552 238 C602 238 655 227 695 216" fill="none" stroke="#485960" stroke-width="2.5"/>
+  </g>
+  <!-- Cota: as pontas se referem às faces opostas da aorta ascendente,
+       não ao vaso posterior nem ao diâmetro do arco inteiro. -->
+  <g fill="none" stroke="#405666" stroke-width="1.9" stroke-linecap="round" marker-end="url(#cota)">
+    <path d="M188 198L320 209"/>
+    <path d="M526 226L432 219"/>
+  </g>
+  <text x="45" y="207" font-family="system-ui, Arial, sans-serif" font-size="37" fill="#10263e">25 mm</text>
+</svg>

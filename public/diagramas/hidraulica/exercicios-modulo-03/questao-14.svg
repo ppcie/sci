@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Bomba de barco anti-incêndio — captação de água do mar</title>
+  <desc id="descricao">Bomba com tubo de sucção vertical de 150 mm, submerso 1,8 m abaixo da superfície livre, e bocal horizontal de 50 mm, situado 3,0 m acima da superfície, com velocidade de saída de 36,6 m/s. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8b7c0"/>
+      <stop offset=".46" stop-color="#e4ebee"/>
+      <stop offset="1" stop-color="#a0aeb8"/>
+    </linearGradient>
+    <radialGradient id="carcaca" cx=".39" cy=".32" r=".85">
+      <stop offset="0" stop-color="#e5eaed"/>
+      <stop offset="1" stop-color="#9aaab4"/>
+    </radialGradient>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9e0ec"/>
+      <stop offset="1" stop-color="#91c9dc"/>
+    </linearGradient>
+    <linearGradient id="sucao" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a1d0e0"/>
+      <stop offset=".5" stop-color="#d2edf4"/>
+      <stop offset="1" stop-color="#a1d0e0"/>
+    </linearGradient>
+    <marker id="fluxo" viewBox="0 0 10 8" markerWidth="17" markerHeight="13" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 4L0 8Z" fill="#176b86"/></marker>
+    <marker id="cota" viewBox="0 0 10 8" markerWidth="11" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L10 4L0 8Z" fill="#405666"/></marker>
+  </defs>
+  <rect x="4" y="4" width="692" height="532" rx="15" fill="#f4f7fa"/>
+  <!-- Mar e superfície livre. -->
+  <path d="M22 356H514V509H22Z" fill="url(#agua)"/>
+  <path d="M22 356H514" fill="none" stroke="#176b86" stroke-width="1.4"/>
+  <!-- Tubo vertical aberto na extremidade inferior: água contínua com o mar. -->
+  <path d="M199 196H271V462H199Z" fill="url(#sucao)"/>
+  <path d="M199 462V196H271V462" fill="none" stroke="#405666" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M235 373V300" fill="none" stroke="#176b86" stroke-width="3" marker-end="url(#fluxo)"/>
+  <!-- Carcaça e descarga tangencial, com contorno único e contínuo. -->
+  <path d="M235 208A70 70 0 1 1 299.55 165.08L335 165V208Z" fill="url(#carcaca)" stroke="#405666" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="235" cy="138" r="17" fill="url(#metal)" stroke="#405666" stroke-width="1.8"/>
+  <g fill="#405666">
+    <circle cx="283.00" cy="138.00" r="5.1"/>
+    <circle cx="268.94" cy="171.94" r="5.1"/>
+    <circle cx="235.00" cy="186.00" r="5.1"/>
+    <circle cx="201.06" cy="171.94" r="5.1"/>
+    <circle cx="187.00" cy="138.00" r="5.1"/>
+    <circle cx="201.06" cy="104.06" r="5.1"/>
+    <circle cx="235.00" cy="90.00" r="5.1"/>
+    <circle cx="268.94" cy="104.06" r="5.1"/>
+  </g>
+  <!-- Bocal convergente. A abertura à direita permanece livre. -->
+  <path d="M335 165H435L489 173V200L435 208H335Z" fill="url(#sucao)"/>
+  <path d="M335 165H435L489 173M335 208H435L489 200M335 165V208" fill="none" stroke="#405666" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M341 186.5H477" stroke="#526577" stroke-width="1.2" stroke-dasharray="11 7" fill="none"/>
+  <circle cx="489" cy="173" r="4.3" fill="#176b86"/>
+  <circle cx="489" cy="200" r="4.3" fill="#176b86"/>
+  <path d="M475 186.5H544" stroke="#176b86" stroke-width="3" fill="none" marker-end="url(#fluxo)"/>
+  <!-- Símbolo de nível livre. -->
+  <g stroke="#405666" stroke-width="1.7" fill="none" stroke-linejoin="round">
+    <path d="M138 328H170L154 356Z"/>
+    <path d="M131 366H177M138 375H170M147 384H161"/>
+  </g>
+  <!-- Cotas: 1,8 m da superfície à boca de sucção; 3,0 m ao eixo do bocal. -->
+  <g stroke="#405666" stroke-width="1.4" fill="none">
+    <path d="M93 356V390" marker-start="url(#cota)"/>
+    <path d="M93 425V462" marker-end="url(#cota)"/>
+    <path d="M78 462H150"/>
+    <path d="M352 186.5V251" marker-start="url(#cota)"/>
+    <path d="M352 296V356" marker-end="url(#cota)"/>
+    <path d="M489 119V167M489 206V248"/>
+    <path d="M271 438V462H324"/>
+  </g>
+  <g font-family="system-ui, Arial, sans-serif" font-size="25" fill="#10263e">
+    <text x="235" y="46" text-anchor="middle">Bomba</text>
+    <text x="489" y="110" text-anchor="middle"><tspan font-style="italic">D</tspan> = 50 mm</text>
+    <text x="554" y="195">36,6 m/s</text>
+    <text x="352" y="283" text-anchor="middle">3,0 m</text>
+    <text x="93" y="417" text-anchor="middle">1,8 m</text>
+    <text x="332" y="470"><tspan font-style="italic">D</tspan> = 150 mm</text>
+  </g>
+</svg>

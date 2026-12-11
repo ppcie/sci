@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 650" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 09 — Balanço de vazões em tanque retangular</title>
+  <desc id="descricao">Tanque aberto com base de 3 m por 2 m e profundidade variável y. Óleo entra pela tubulação lateral A, de 50 mm de diâmetro, a 4 m/s e sai pela tubulação de fundo B, de 20 mm de diâmetro, a 2 m/s. Esquema em perspectiva, sem escala.</desc>
+  <defs>
+    <linearGradient id="metalA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8797a1"/><stop offset=".36" stop-color="#dce4e8"/><stop offset=".62" stop-color="#bcc9d0"/><stop offset="1" stop-color="#82939f"/>
+    </linearGradient>
+    <linearGradient id="metalB" gradientUnits="userSpaceOnUse" x1="-10" y1="-12" x2="10" y2="12">
+      <stop offset="0" stop-color="#8797a1"/><stop offset=".45" stop-color="#dce4e8"/><stop offset="1" stop-color="#82939f"/>
+    </linearGradient>
+    <linearGradient id="metalVertical"><stop offset="0" stop-color="#8a9da8"/><stop offset=".48" stop-color="#dde5e9"/><stop offset="1" stop-color="#8698a4"/></linearGradient>
+    <linearGradient id="oleoFrente" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5bf73" stop-opacity=".51"/><stop offset="1" stop-color="#b9873d" stop-opacity=".49"/>
+    </linearGradient>
+    <linearGradient id="oleoLado" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4ab64" stop-opacity=".78"/><stop offset="1" stop-color="#a87737" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="oleoSuperficie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8cc92"/><stop offset="1" stop-color="#d8b36f"/>
+    </linearGradient>
+    <linearGradient id="fluxoA"><stop offset="0" stop-color="#c5a15f" stop-opacity="0"/><stop offset=".75" stop-color="#c5a15f" stop-opacity=".82"/><stop offset="1" stop-color="#b58b46"/></linearGradient>
+    <linearGradient id="fluxoB" gradientUnits="userSpaceOnUse" x1="326" y1="534" x2="254" y2="595"><stop offset="0" stop-color="#b58b46"/><stop offset=".58" stop-color="#c5a15f" stop-opacity=".75"/><stop offset="1" stop-color="#c5a15f" stop-opacity="0"/></linearGradient>
+    <radialGradient id="sombra"><stop offset="0" stop-color="#81929f" stop-opacity=".22"/><stop offset="1" stop-color="#81929f" stop-opacity="0"/></radialGradient>
+    <clipPath id="superficie"><path d="M275 248L387 158H641L529 248Z"/></clipPath>
+    <marker id="cota" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#526577"/></marker>
+    <marker id="seta" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="17" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#225c85"/></marker>
+  </defs>
+  <rect x="4" y="4" width="772" height="642" rx="16" fill="#f4f7fa"/>
+  <ellipse cx="434" cy="390" rx="334" ry="111" fill="url(#sombra)"/>
+
+  <!-- Geometria do tanque: mesma projeção em todas as faces e na superfície livre. -->
+  <path d="M387 108H641V326H387Z" fill="#c2d0d9" fill-opacity=".24" stroke="#667b89" stroke-width="1.7"/>
+  <path d="M275 198L387 108V326L275 416Z" fill="#c2d0d9" fill-opacity=".17" stroke="#667b89" stroke-width="1.7"/>
+  <path d="M275 416H529L641 326H387Z" fill="#b4c2cc" fill-opacity=".26" stroke="#667b89" stroke-width="1.5"/>
+  <path d="M529 248L641 158V326L529 416Z" fill="url(#oleoLado)"/>
+
+  <!-- Tubulação de descarga B: curva tangente e trecho de saída contínuo. -->
+  <path d="M327 537L248 603" stroke="url(#fluxoB)" stroke-width="29" fill="none"/>
+  <path d="M327 537L430 451Q449 435 449 412V379" stroke="#405666" stroke-width="35" fill="none" stroke-linejoin="round"/>
+  <path d="M327 537L430 451Q449 435 449 412V379" stroke="#a5b4be" stroke-width="32" fill="none" stroke-linejoin="round"/>
+  <path d="M323 532L426 446Q443 432 443 412V379" stroke="#e5edf0" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".78"/>
+  <ellipse cx="449" cy="379" rx="16" ry="6.4" fill="#9dabb3" stroke="#405666" stroke-width="1.5"/>
+  <g transform="translate(327 537) rotate(-39.8)">
+    <ellipse cx="0" cy="0" rx="6" ry="17.5" fill="#8b9fa9" stroke="#405666" stroke-width="1.5"/>
+    <ellipse cx="-2" cy="0" rx="3.5" ry="15" fill="#b59b69" stroke="#526577" stroke-width="1.1"/>
+    <path d="M5 -15Q12 0 5 15" stroke="#526577" fill="none" stroke-width="1.1"/>
+  </g>
+  <g stroke="#e9d1a2" stroke-width="1.2" opacity=".55" fill="none"><path d="M316 541L271 579M323 548L281 583M308 534L262 573"/></g>
+
+  <!-- Alimentação A pela parede esquerda: a boca circular fica dentro do tanque. -->
+  <path d="M126 277H214V355H126Z" fill="url(#fluxoA)"/>
+  <g stroke="#e8d4ac" opacity=".54" stroke-width="1.4" fill="none"><path d="M145 287H208M135 299H208M143 315H208M135 330H208M152 345H208"/></g>
+  <path d="M211 277H339V355H211C199 350 220 337 218 324C216 307 189 293 211 277Z" fill="url(#metalA)" stroke="#405666" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="339" cy="316" rx="16" ry="39" fill="#a4b5bd" stroke="#405666" stroke-width="1.6"/>
+
+  <!-- Face frontal translúcida e superfície horizontal do óleo. -->
+  <path d="M275 248H529V416H275Z" fill="url(#oleoFrente)"/>
+  <path d="M275 248L387 158H641L529 248Z" fill="url(#oleoSuperficie)" stroke="#af8c50" stroke-width="1.4"/>
+  <g clip-path="url(#superficie)" fill="none" stroke-linecap="round">
+    <g stroke="#f6e8c6" stroke-width="2" opacity=".75">
+      <path d="M344 168q16 -5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+      <path d="M316 190q16 -5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+      <path d="M288 211q16 -5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+      <path d="M260 233q16 -5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+    </g>
+    <g stroke="#9f7b3d" stroke-width="1.3" opacity=".35">
+      <path d="M334 180q18 5 36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0"/>
+      <path d="M306 201q18 5 36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0"/>
+      <path d="M278 222q18 5 36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0"/>
+      <path d="M250 243q18 5 36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#405666" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M275 198L387 108H641L529 198H275V416H529L641 326V108"/>
+    <path d="M387 108V158"/>
+    <path d="M529 198V416" stroke="#f3f6f8" stroke-width="2.5"/>
+  </g>
+
+  <!-- Cotas do tanque: largura, profundidade e nível variável. -->
+  <g stroke="#526577" stroke-width="1.3" fill="none">
+    <path d="M387 43V101M641 43V101"/>
+    <path d="M387 65H472" marker-start="url(#cota)"/><path d="M556 65H641" marker-end="url(#cota)"/>
+    <path d="M536 416H658M648 326H749M648 158H749"/>
+    <path d="M621 416L654 389" marker-start="url(#cota)"/><path d="M703 350L733 326" marker-end="url(#cota)"/>
+    <path d="M733 158V219" marker-start="url(#cota)"/><path d="M733 265V326" marker-end="url(#cota)"/>
+    <!-- Diâmetro A: setas apontam para as paredes superior e inferior. -->
+    <path d="M177 242V277" marker-end="url(#cota)"/><path d="M177 388V355" marker-end="url(#cota)"/>
+    <!-- Diâmetro B: setas normais ao eixo oblíquo, nas bordas da seção. -->
+    <path d="M289 492L316 524" marker-end="url(#cota)"/><path d="M365 582L338 550" marker-end="url(#cota)"/>
+  </g>
+  <g stroke="#225c85" stroke-width="2.7" fill="none" marker-end="url(#seta)">
+    <path d="M25 316H137"/><path d="M263 585L207 632"/>
+  </g>
+  <g fill="#10263e" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="27">
+    <text x="514" y="73" text-anchor="middle">3 m</text>
+    <text x="677" y="380" text-anchor="middle">2 m</text>
+    <text x="733" y="250" text-anchor="middle" font-style="italic">y</text>
+    <text x="166" y="229">50 mm</text>
+    <text x="347" y="613">20 mm</text>
+    <text x="12" y="355">4 m/s</text>
+    <text x="135" y="606">2 m/s</text>
+    <text x="361" y="325" font-style="italic">A</text>
+    <text x="405" y="388" font-style="italic">B</text>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420"
+     role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 01 — Posição de uma partícula no plano cartesiano</title>
+  <desc id="descricao">Partícula em uma região de fluido, sobre uma curva ascendente, localizada a 2 metros do eixo y e 6 metros do eixo x. As cotas partem da origem dos eixos.</desc>
+  <defs>
+    <radialGradient id="fluido" cx="52%" cy="45%" r="54%">
+      <stop offset="0" stop-color="#a1b4c0" stop-opacity="0.83"/>
+      <stop offset="0.62" stop-color="#a9b9c3" stop-opacity="0.63"/>
+      <stop offset="1" stop-color="#c4d0d7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="particula" cx="32%" cy="27%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.46" stop-color="#d1dbe1"/>
+      <stop offset="1" stop-color="#8295a1"/>
+    </radialGradient>
+    <marker id="seta-cota" viewBox="0 0 8 8" refX="7.5" refY="4"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L8 4L0 8L2.1 4Z" fill="#435b6c"/>
+    </marker>
+  </defs>
+
+  <rect width="320" height="420" rx="12" fill="#f4f7fa"/>
+
+  <!-- Região de fluido: representação esquemática, sem limites físicos definidos. -->
+  <path d="M106 82 C112 55 142 42 171 37 C203 29 238 33 256 48
+           C270 60 278 75 268 92 C258 110 235 129 216 146
+           C190 165 153 175 127 158 C105 145 97 108 106 82Z"
+        fill="url(#fluido)"/>
+
+  <!-- Origem (100,350); escala geométrica comum de 42 unidades SVG por metro. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Linhas de projeção até o centro da partícula (184,98). -->
+    <path d="M100 98H184 M184 98V350" stroke="#708797" stroke-width="1.2"/>
+
+    <!-- Eixos cartesianos. -->
+    <path d="M100 54V350H286" stroke="#10263e" stroke-width="2"/>
+
+    <!-- Curva local passando pelo centro da partícula; sem seta de direção inferida. -->
+    <path d="M124 129 Q155 116 184 98 Q207 85 230 65"
+          stroke="#435b6c" stroke-width="1.65"/>
+
+    <!-- Linhas auxiliares das cotas. -->
+    <path d="M28 98H92 M28 350H92 M100 357V401 M184 357V401"
+          stroke="#8194a6" stroke-width="1.1"/>
+
+    <!-- Cota vertical: 6 m. A interrupção acomoda o texto sem sobreposição. -->
+    <path d="M48 207V98" stroke="#435b6c" stroke-width="1.25" marker-end="url(#seta-cota)"/>
+    <path d="M48 242V350" stroke="#435b6c" stroke-width="1.25" marker-end="url(#seta-cota)"/>
+
+    <!-- Cota horizontal: 2 m. -->
+    <path d="M119 383H100 M165 383H184" stroke="#435b6c" stroke-width="1.25"
+          marker-end="url(#seta-cota)"/>
+  </g>
+
+  <!-- Partícula: círculo nativo, centralizado na interseção das projeções. -->
+  <circle cx="184" cy="98" r="10" fill="url(#particula)" stroke="#435b6c" stroke-width="1.4"/>
+
+  <!-- Notação da referência; sem rótulos ou valores adicionais. -->
+  <g font-family="Arial, sans-serif" fill="#10263e" font-size="19" text-anchor="middle">
+    <text x="48" y="225" dominant-baseline="middle">6 m</text>
+    <text x="142" y="383" dominant-baseline="middle">2 m</text>
+    <g font-style="italic" font-size="21">
+      <text x="100" y="43">y</text>
+      <text x="299" y="357">x</text>
+    </g>
+  </g>
+</svg>

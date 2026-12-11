@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 650" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 08 — Junção de tubulações em Y</title>
+  <desc id="descricao">Vista esquemática externa de uma conexão em Y. A água entra por B, no ramal superior de 30 mm, a 2 m/s, e por A, no ramal inferior de 40 mm, a 1,5 m/s. Sai por C, à direita, a 7 m/s, pelo tubo de diâmetro desconhecido d. Geometria ilustrativa sem escala.</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8998a2"/>
+      <stop offset=".23" stop-color="#b9c5cc"/>
+      <stop offset=".46" stop-color="#dce3e7"/>
+      <stop offset=".72" stop-color="#b7c2c9"/>
+      <stop offset="1" stop-color="#8e9da7"/>
+    </linearGradient>
+    <linearGradient id="metal-anel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#82939e"/>
+      <stop offset=".45" stop-color="#d3dce1"/>
+      <stop offset="1" stop-color="#8e9da7"/>
+    </linearGradient>
+    <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#79afc2"/>
+      <stop offset=".44" stop-color="#b1dbe7"/>
+      <stop offset="1" stop-color="#6d9fb5"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="black"/>
+      <stop offset=".39" stop-color="black"/>
+      <stop offset=".68" stop-color="#b0b0b0"/>
+      <stop offset=".86" stop-color="white"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="blend" maskUnits="userSpaceOnUse" x="-35" y="-62" width="190" height="124">
+      <rect x="-35" y="-62" width="190" height="124" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="corpo-clip"><path d="M260.121 195.062 L209.983 254.814 L272.326 307.126 L204.198 364.292 L265.906 437.832 L350.320 367.000 L419.000 367.000 L419.000 259.000 L336.319 259.000Z"/></clipPath>
+    <marker id="vel" viewBox="0 0 10 8" markerWidth="15" markerHeight="12" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 4L0 8Z" fill="#176b86"/>
+    </marker>
+    <marker id="cota" viewBox="0 0 10 8" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 4L0 8Z" fill="#405666"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="712" height="642" rx="16" fill="#f4f7fa"/>
+  <!-- Trechos de água visíveis além das interrupções da parede. -->
+  <g transform="translate(340 313) rotate(220)">
+    <path d="M198 -30H280 Q270 -14.40 277 0 T280 30 H198Z" fill="url(#agua)"/>
+    <g stroke="#e3f3f7" stroke-width="1.4" opacity=".55" fill="none" stroke-linecap="round">
+      <path d="M212 -21.60H265"/>
+      <path d="M212 -11.70H258"/>
+      <path d="M212 -1.80H251"/>
+      <path d="M212 8.40H265"/>
+      <path d="M212 19.50H258"/>
+    </g>
+  </g>
+  <g transform="translate(340 313) rotate(140)">
+    <path d="M218 -40H300 Q290 -19.20 297 0 T300 40 H218Z" fill="url(#agua)"/>
+    <g stroke="#e3f3f7" stroke-width="1.4" opacity=".55" fill="none" stroke-linecap="round">
+      <path d="M232 -28.80H285"/>
+      <path d="M232 -15.60H278"/>
+      <path d="M232 -2.40H271"/>
+      <path d="M232 11.20H285"/>
+      <path d="M232 26.00H278"/>
+    </g>
+  </g>
+  <g transform="translate(340 313) rotate(0)">
+    <path d="M201 -47H313 Q303 -22.56 310 0 T313 47 H201Z" fill="url(#agua)"/>
+    <g stroke="#e3f3f7" stroke-width="1.4" opacity=".55" fill="none" stroke-linecap="round">
+      <path d="M215 -33.84H298"/>
+      <path d="M215 -18.33H291"/>
+      <path d="M215 -2.82H284"/>
+      <path d="M215 13.16H298"/>
+      <path d="M215 30.55H291"/>
+    </g>
+  </g>
+  <!-- Corpo único: união geométrica dos três ramais, sem linhas internas falsas. -->
+  <path d="M260.121 195.062 L209.983 254.814 L272.326 307.126 L204.198 364.292 L265.906 437.832 L350.320 367.000 L419.000 367.000 L419.000 259.000 L336.319 259.000Z" fill="url(#metal)"/>
+  <g clip-path="url(#corpo-clip)">
+    <g transform="translate(340 313) rotate(220)" mask="url(#blend)">
+      <rect x="-30" y="-39" width="185" height="78" fill="url(#metal)"/>
+    </g>
+    <g transform="translate(340 313) rotate(140)" mask="url(#blend)">
+      <rect x="-30" y="-48" width="185" height="96" fill="url(#metal)"/>
+    </g>
+  </g>
+  <path d="M260.121 195.062 L209.983 254.814 L272.326 307.126 L204.198 364.292 L265.906 437.832 L350.320 367.000 L419.000 367.000 L419.000 259.000 L336.319 259.000Z" fill="none" stroke="#405666" stroke-width="2.1" stroke-linejoin="round"/>
+  <!-- Tubos, roscas e luvas coaxiais. O corte ondulado representa continuação. -->
+  <g id="ramal-b" transform="translate(340 313) rotate(220)">
+    <path d="M129 -33H215 C231 -33 226 -15.18 215 0 C203 15.18 201 33 215 33 H129Z" fill="url(#metal)" stroke="#405666" stroke-width="2.1" stroke-linejoin="round"/>
+    <g stroke="#576b78" stroke-width="1.25" fill="none">
+      <path d="M141 -33L152 33 M145 -33L156 33 M149 -33L160 33"/>
+    </g>
+    <rect x="125" y="-44" width="22" height="88" rx="4" fill="url(#metal-anel)" stroke="#405666" stroke-width="1.8"/>
+    <path d="M129 -40V40" stroke="#e2e9ed" opacity=".7" stroke-width="1.3"/>
+  </g>
+  <g id="ramal-a" transform="translate(340 313) rotate(140)">
+    <path d="M129 -43H235 C251 -43 246 -19.78 235 0 C223 19.78 221 43 235 43 H129Z" fill="url(#metal)" stroke="#405666" stroke-width="2.1" stroke-linejoin="round"/>
+    <g stroke="#576b78" stroke-width="1.25" fill="none">
+      <path d="M141 -43L152 43 M145 -43L156 43 M149 -43L160 43"/>
+    </g>
+    <rect x="125" y="-53" width="22" height="106" rx="4" fill="url(#metal-anel)" stroke="#405666" stroke-width="1.8"/>
+    <path d="M129 -49V49" stroke="#e2e9ed" opacity=".7" stroke-width="1.3"/>
+  </g>
+  <g id="ramal-c" transform="translate(340 313) rotate(0)">
+    <path d="M71 -50H218 C234 -50 229 -23.00 218 0 C206 23.00 204 50 218 50 H71Z" fill="url(#metal)" stroke="#405666" stroke-width="2.1" stroke-linejoin="round"/>
+    <g stroke="#576b78" stroke-width="1.25" fill="none">
+      <path d="M83 -50L94 50 M87 -50L98 50 M91 -50L102 50"/>
+    </g>
+    <rect x="67" y="-59" width="22" height="118" rx="4" fill="url(#metal-anel)" stroke="#405666" stroke-width="1.8"/>
+    <path d="M71 -55V55" stroke="#e2e9ed" opacity=".7" stroke-width="1.3"/>
+  </g>
+  <!-- Cotas: setas normais ao eixo de cada ramal, nas paredes externas representadas. -->
+  <g fill="none" stroke="#405666" stroke-width="1.4" marker-end="url(#cota)">
+    <g transform="translate(340 313) rotate(220)">
+      <path d="M180.0 -68V-33"/>
+      <path d="M180.0 68V33"/>
+    </g>
+    <g transform="translate(340 313) rotate(140)">
+      <path d="M190.0 -78V-43"/>
+      <path d="M190.0 78V43"/>
+    </g>
+    <g transform="translate(340 313) rotate(0)">
+      <path d="M152.5 -85V-50"/>
+      <path d="M152.5 85V50"/>
+    </g>
+  </g>
+  <!-- Velocidades: A e B entram; C sai. -->
+  <g fill="none" stroke="#176b86" stroke-width="2.7" marker-end="url(#vel)" stroke-linecap="round">
+    <path d="M65 64L127 116"/>
+    <path d="M28 583L91 530"/>
+    <path d="M586 245H684"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif" fill="#10263e" font-size="28">
+    <text x="65" y="47">2 m/s</text>
+    <text x="35" y="621">1,5 m/s</text>
+    <text x="584" y="226">7 m/s</text>
+    <text x="92" y="283">30 mm</text>
+    <text x="62" y="372">40 mm</text>
+    <g font-style="italic" font-size="29">
+      <text x="300" y="191">B</text>
+      <text x="302" y="463">A</text>
+      <text x="447" y="237">C</text>
+      <text x="492.5" y="432" text-anchor="middle">d</text>
+    </g>
+  </g>
+</svg>

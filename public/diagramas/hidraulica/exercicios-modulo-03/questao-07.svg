@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 620" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 07 — Enchimento de reservatório retangular</title>
+  <desc id="descricao">Reservatório aberto em perspectiva com base de 3 m por 2 m, líquido de altura variável y e tubulação de alimentação pelo fundo. Na seção A, a velocidade de entrada é de 4 m/s. Esquema sem escala.</desc>
+  <defs>
+    <linearGradient id="metal" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="23" y2="27">
+      <stop offset="0" stop-color="#8496a2"/><stop offset=".28" stop-color="#dbe4e9"/><stop offset=".55" stop-color="#bac9d1"/><stop offset="1" stop-color="#778c9a"/>
+    </linearGradient>
+    <linearGradient id="metal-vertical"><stop offset="0" stop-color="#8597a3"/><stop offset=".45" stop-color="#e1e8ec"/><stop offset="1" stop-color="#8b9eaa"/></linearGradient>
+    <linearGradient id="liquido-frente" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bd3e2" stop-opacity=".75"/><stop offset="1" stop-color="#4b9eb9" stop-opacity=".82"/>
+    </linearGradient>
+    <linearGradient id="liquido-lateral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#77b8cd" stop-opacity=".92"/><stop offset="1" stop-color="#387e99" stop-opacity=".94"/>
+    </linearGradient>
+    <linearGradient id="liquido-superficie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9d8e5"/><stop offset="1" stop-color="#83c2d6"/>
+    </linearGradient>
+    <linearGradient id="entrada" gradientUnits="userSpaceOnUse" x1="125" y1="555" x2="216" y2="480">
+      <stop offset="0" stop-color="#7eafc2" stop-opacity="0"/><stop offset="1" stop-color="#71b5cc" stop-opacity=".9"/>
+    </linearGradient>
+    <radialGradient id="sombra"><stop offset="0" stop-color="#8796a1" stop-opacity=".24"/><stop offset="1" stop-color="#8796a1" stop-opacity="0"/></radialGradient>
+    <clipPath id="superficie"><path d="M161 226L275 136H531L417 226Z"/></clipPath>
+    <marker id="cota" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 4L0 8Z" fill="#526577"/></marker>
+    <marker id="fluxo" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="15" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 5L0 10Z" fill="#225c85"/></marker>
+  </defs>
+  <rect x="4" y="4" width="682" height="612" rx="16" fill="#f4f7fa"/>
+  <!-- Projeção oblíqua: arestas paralelas, seção horizontal constante. -->
+  <ellipse cx="345" cy="365" rx="302" ry="102" fill="url(#sombra)"/>
+  <!-- Paredes traseira e lateral esquerda, vistas através da abertura. -->
+  <path d="M275 86H531V306H275Z" fill="#c4d1da" fill-opacity=".24" stroke="#526577" stroke-width="1.7"/>
+  <path d="M161 176L275 86V306L161 396Z" fill="#c4d1da" fill-opacity=".18" stroke="#526577" stroke-width="1.7"/>
+  <path d="M161 396H417L531 306H275Z" fill="#b8cad4" fill-opacity=".34" stroke="#526577" stroke-width="1.5"/>
+  <!-- Líquido: plano livre paralelo ao fundo. -->
+  <path d="M417 226L531 136V306L417 396Z" fill="url(#liquido-lateral)"/>
+  <!-- Tubo contínuo de alimentação: trecho reto oblíquo e cotovelo para cima.
+       Traçado de centro comum para as bordas, com junção tangente. -->
+  <path d="M128 553L215 484" stroke="url(#entrada)" stroke-width="32" fill="none"/>
+  <path d="M215 484L326 396Q336 388 336 371V355" fill="none" stroke="#405666" stroke-width="36" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M215 484L326 396Q336 388 336 371V355" fill="none" stroke="#aabac4" stroke-width="33" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M211 479L322 391Q330 384 330 371V355" fill="none" stroke="#e4edf1" stroke-width="12" stroke-linecap="butt" stroke-linejoin="round" opacity=".72"/>
+  <!-- Boca interna e união da seção A. -->
+  <ellipse cx="336" cy="355" rx="16.5" ry="6.8" fill="#8eaab8" stroke="#405666" stroke-width="1.5"/>
+  <g transform="translate(215 484) rotate(-38.29)">
+    <ellipse cx="0" cy="0" rx="5.6" ry="18" fill="#8ca0ac" stroke="#405666" stroke-width="1.8"/>
+    <ellipse cx="-3" cy="0" rx="3.8" ry="15.5" fill="#81b6c9" stroke="#526577" stroke-width="1.2"/>
+    <path d="M4 -16Q15 0 4 16" fill="none" stroke="#526577" stroke-width="1.1"/>
+  </g>
+  <!-- Face frontal translúcida, que preserva a visão da boca submersa. -->
+  <path d="M161 226H417V396H161Z" fill="url(#liquido-frente)"/>
+  <path d="M161 226L275 136H531L417 226Z" fill="url(#liquido-superficie)" stroke="#629eb4" stroke-width="1.3"/>
+  <g clip-path="url(#superficie)" fill="none" stroke-linecap="round">
+    <g stroke="#e5f5f8" stroke-width="2" opacity=".72">
+      <path d="M207 145q15 -5 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0"/>
+      <path d="M190 166q15 -5 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0"/>
+      <path d="M165 188q15 -5 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0"/>
+      <path d="M145 210q15 -5 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0"/>
+    </g>
+    <g stroke="#568fa4" stroke-width="1.3" opacity=".34">
+      <path d="M225 155q16 5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+      <path d="M191 177q16 5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+      <path d="M153 199q16 5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+      <path d="M151 220q16 5 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0"/>
+    </g>
+  </g>
+  <!-- Contornos do tanque aberto, desenhados depois do líquido. -->
+  <g fill="none" stroke="#405666" stroke-width="2.3" stroke-linejoin="round">
+    <path d="M161 176L275 86H531L417 176H161V396H417L531 306V86"/>
+    <path d="M275 86V136"/>
+    <path d="M417 176V396" stroke="#e6f1f5" stroke-width="2.5"/>
+  </g>
+  <!-- Cotas: 3 m na largura, 2 m na profundidade, y entre fundo e superfície livre. -->
+  <g stroke="#526577" stroke-width="1.25" fill="none">
+    <path d="M275 31V79M531 31V79"/>
+    <path d="M275 49H370" marker-start="url(#cota)"/>
+    <path d="M436 49H531" marker-end="url(#cota)"/>
+    <path d="M423 396H546M537 306H655"/>
+    <path d="M523 396L558 368" marker-start="url(#cota)"/>
+    <path d="M600 335L637 306" marker-end="url(#cota)"/>
+    <path d="M537 136H655"/>
+    <path d="M637 136V201" marker-start="url(#cota)"/>
+    <path d="M637 244V306" marker-end="url(#cota)"/>
+  </g>
+  <g fill="#10263e" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="27" text-anchor="middle">
+    <text x="403" y="57">3 m</text>
+    <text x="578" y="359">2 m</text>
+    <text x="637" y="232" font-style="italic">y</text>
+    <text x="256" y="510" font-style="italic">A</text>
+    <text x="76" y="566">4 m/s</text>
+  </g>
+  <path d="M96 592L161 540" fill="none" stroke="#225c85" stroke-width="2.8" marker-end="url(#fluxo)"/>
+</svg>

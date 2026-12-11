@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratório 3.1 — Conceito de escoamento</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <small>EDRIOBRANCO · SCI</small>
+  <h1>Laboratório 3.1</h1>
+  <p>Conceito de escoamento</p>
+  <div id="figura"></div>
+  <label for="u">Componente horizontal (u): <output id="out-u" for="u">3</output> m/s
+    <input id="u" type="range" min="0" max="5" step="0.5" value="3">
+  </label>
+  <label for="v">Componente vertical (v): <output id="out-v" for="v">4</output> m/s
+    <input id="v" type="range" min="0" max="5" step="0.5" value="4">
+  </label>
+  <label for="t">Tempo: <output id="out-t" for="t">2</output> s
+    <input id="t" type="range" min="0" max="4" step="0.05" value="2">
+  </label>
+  <label class="check" for="projecoes"><input id="projecoes" type="checkbox" checked> Exibir projeções da posição</label>
+  <div class="actions" aria-label="Controles da animação">
+    <button type="button" id="play">▶ Reproduzir</button>
+    <button type="button" id="pause" disabled>Ⅱ Pausar</button>
+    <button type="button" id="reset">↺ Reiniciar</button>
+    <button type="button" id="defaults">Restaurar padrão</button>
+  </div>
+  <p id="estado" role="status">Animação parada.</p>
+  <div class="results" aria-label="Resultados instantâneos">
+    <div class="result"><span>Rapidez</span><strong id="res-vel">—</strong></div>
+    <div class="result"><span>Posição x</span><strong id="res-x">—</strong></div>
+    <div class="result"><span>Posição y</span><strong id="res-y">—</strong></div>
+  </div>
+  <p id="erro" role="alert" hidden></p>
+  <small>Campo uniforme, permanente e bidimensional. A malha representa posições em metros; os vetores usam escala gráfica própria. Alterar u ou v redefine o campo e recalcula a trajetória desde a origem. A reprodução é interrompida durante ajustes manuais.</small>
+</main>
+<script type="module" src="simulador.mjs"></script>
+</body>
+</html>

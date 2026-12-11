@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 510" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 02 — Linha de corrente</title>
+  <desc id="descricao">Eixos cartesianos x e y, com uma partícula sobre uma linha de corrente em uma região de fluido. A partícula está a 2 m do eixo y e a 3 m do eixo x.</desc>
+  <defs>
+    <radialGradient id="fluido" cx="52%" cy="46%" r="54%">
+      <stop offset="0" stop-color="#a1b4c0" stop-opacity="0.83"/>
+      <stop offset="0.66" stop-color="#a9b9c3" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#c4d0d7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="particula" cx="32%" cy="27%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.46" stop-color="#d1dbe1"/>
+      <stop offset="1" stop-color="#8295a1"/>
+    </radialGradient>
+    <marker id="seta-cota" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L8 4L0 8L2 4Z" fill="#435b6c"/>
+    </marker>
+  </defs>
+  <rect width="440" height="510" rx="12" fill="#f4f7fa"/>
+  <!-- Região esquemática de fluido, alongada no sentido da referência. -->
+  <path d="M123 213 C113 170 138 127 181 94 C213 70 245 47 273 25 C305 0 340 9 374 28 C414 45 417 75 414 116 C411 157 400 205 389 239 C375 283 352 315 310 334 C279 351 258 363 227 347 C201 334 159 322 145 291 C136 272 133 240 123 213Z" fill="url(#fluido)"/>
+  <!-- Origem (100,420), ponto (280,150), escala comum 90 unidades por metro. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 150H280 M280 150V411" stroke="#708797" stroke-width="1.15"/>
+    <path d="M100 45V420H398" stroke="#10263e" stroke-width="2"/>
+    <!-- Curva local coerente com o campo de velocidades; sem seta adicional. -->
+    <path d="M239.5000 268.9249 C244.0000 256.3485 248.5000 243.4215 253.0000 230.2930 C257.5000 217.1645 262.0000 203.8341 266.5000 190.4181 C271.0000 177.0021 275.5000 163.5000 280.0000 150.0000 C284.5000 136.5000 289.0000 123.0017 293.5000 109.5705 C298.0000 96.1393 302.5000 82.7747 307.0000 69.5242 C308.5000 65.1074 310.0000 60.7031 311.5000 56.3127" stroke="#435b6c" stroke-width="1.6"/>
+    <!-- Linhas auxiliares e cotas, interrompidas para acomodar os textos. -->
+    <path d="M27 150H91 M27 420H91 M100 427V484 M280 427V484" stroke="#8194a6" stroke-width="1.1"/>
+    <path d="M55 263V150 M55 307V420 M158 460H100 M222 460H280" stroke="#435b6c" stroke-width="1.35" marker-end="url(#seta-cota)"/>
+  </g>
+  <circle cx="280" cy="150" r="12" fill="url(#particula)" stroke="#435b6c" stroke-width="1.35"/>
+  <g font-family="Arial, sans-serif" fill="#10263e" font-size="24" text-anchor="middle">
+    <text x="55" y="285" dominant-baseline="middle">3 m</text>
+    <text x="190" y="460" dominant-baseline="middle">2 m</text>
+    <g font-size="25" font-style="italic">
+      <text x="100" y="34">y</text>
+      <text x="414" y="428">x</text>
+    </g>
+  </g>
+</svg>

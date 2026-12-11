@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 650" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 03 — Tubulação com derivação</title>
+  <desc id="descricao">Tubulação vertical com dois cotovelos de 90 graus voltados para a direita e uma derivação inclinada para cima e para a esquerda. Em A, na extremidade inferior, o fluido entra a 4 metros por segundo; em B, na derivação, sai a 2 metros por segundo; em C, na extremidade superior, sai a 1,5 metro por segundo.</desc>
+  <defs>
+    <!-- Gradientes metálicos transversais aos trechos retos. -->
+    <linearGradient id="metal-v" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8797a2"/>
+      <stop offset="0.47" stop-color="#dce3e7"/>
+      <stop offset="1" stop-color="#a4b1ba"/>
+    </linearGradient>
+    <linearGradient id="metal-h" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a4b1ba"/>
+      <stop offset="0.46" stop-color="#e2e8eb"/>
+      <stop offset="1" stop-color="#8797a2"/>
+    </linearGradient>
+    <linearGradient id="metal-b" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#a0aeb7"/>
+      <stop offset="0.5" stop-color="#dbe3e8"/>
+      <stop offset="1" stop-color="#8797a2"/>
+    </linearGradient>
+    <!-- Luz discreta nos cotovelos, sem alterar a geometria externa. -->
+    <radialGradient id="metal-curva" cx="50%" cy="50%" r="75%">
+      <stop offset="0" stop-color="#e0e7eb"/>
+      <stop offset="1" stop-color="#8e9faa"/>
+    </radialGradient>
+    <linearGradient id="jato">
+      <stop offset="0" stop-color="#69abc1" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#69abc1" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="seta" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 4L0 8Z" fill="#225c85"/>
+    </marker>
+  </defs>
+  <rect width="560" height="650" rx="12" fill="#f4f7fa"/>
+
+  <!-- Jatos visíveis nas três extremidades, antes do desenho das conexões. -->
+  <g fill="url(#jato)">
+    <path d="M322 57H410V93H322Z"/>
+    <path d="M322 557H410V593H322Z"/>
+    <g transform="translate(152 253) rotate(-135)">
+      <path d="M0 -20H77V20H0Z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#5b9eb6" stroke-width="1.1" opacity="0.58">
+    <path d="M330 64H389 M330 72H400 M330 83H391 M330 89H379"/>
+    <path d="M330 564H389 M330 572H400 M330 583H391 M330 589H379"/>
+    <g transform="translate(152 253) rotate(-135)">
+      <path d="M5 -13H58 M4 -5H68 M4 6H63 M5 13H52"/>
+    </g>
+  </g>
+
+  <!-- Tubo principal: diâmetro uniforme; conexões ocultam as emendas. -->
+  <rect x="201" y="130" width="38" height="390" fill="url(#metal-v)" stroke="#435b6c" stroke-width="1.8"/>
+  <!-- Pontas horizontais A e C, de mesma seção do trecho vertical. -->
+  <path d="M269 56H322Q330 56 330 65Q330 70 326 76Q333 84 327 94H269Z" fill="url(#metal-h)" stroke="#435b6c" stroke-width="1.7"/>
+  <path d="M269 556H322Q330 556 330 565Q330 570 326 576Q333 584 327 594H269Z" fill="url(#metal-h)" stroke="#435b6c" stroke-width="1.7"/>
+  <path d="M326 76Q333 84 327 94Q320 91 322 84Z M326 576Q333 584 327 594Q320 591 322 584Z" fill="#697c88" stroke="#435b6c" stroke-width="1"/>
+
+  <!-- Cotovelos de 90 graus: arcos concêntricos, R externo 78 e interno 24. -->
+  <path d="M192 132V126A78 78 0 0 1 270 48H276V102H270A24 24 0 0 0 246 126V132Z" fill="url(#metal-curva)" stroke="#435b6c" stroke-width="1.9" stroke-linejoin="round"/>
+  <path d="M192 518V524A78 78 0 0 0 270 602H276V548H270A24 24 0 0 1 246 524V518Z" fill="url(#metal-curva)" stroke="#435b6c" stroke-width="1.9" stroke-linejoin="round"/>
+  <!-- Linhas de união roscada nos quatro extremos do conjunto. -->
+  <g stroke="#657b89" stroke-width="1.15" fill="none">
+    <path d="M202 136L238 132 M202 141L238 137 M202 146L238 142"/>
+    <path d="M202 507L238 503 M202 512L238 508 M202 517L238 513"/>
+    <path d="M279 57L283 93 M284 57L288 93 M289 57L293 93"/>
+    <path d="M279 557L283 593 M284 557L288 593 M289 557L293 593"/>
+  </g>
+
+  <!-- Derivação B inclinada 45 graus para cima e à esquerda. A união é
+       construída como uma silhueta única para evitar paredes atravessando o tubo. -->
+  <path d="M193 238H247V354H193V324L137 268L167 238L193 264Z" fill="url(#metal-v)" stroke="#435b6c" stroke-width="1.9" stroke-linejoin="round"/>
+  <path d="M193 264L167 238L137 268L193 324Z" fill="url(#metal-b)"/>
+  <!-- Arestas da boca da derivação e detalhes de união no tubo vertical. -->
+  <path d="M137 268L167 238" fill="none" stroke="#435b6c" stroke-width="1.8"/>
+  <g stroke="#657b89" stroke-width="1.15" fill="none">
+    <path d="M202 226L238 222 M202 231L238 227 M202 236L238 232"/>
+    <path d="M202 359L238 355 M202 364L238 360 M202 369L238 365"/>
+  </g>
+
+  <!-- Setas representam o sentido físico da velocidade, sem indicar normais. -->
+  <g stroke="#225c85" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#seta)">
+    <path d="M350 75H422"/>
+    <path d="M422 575H350"/>
+    <path d="M126 227L82 183"/>
+  </g>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="22" fill="#10263e">
+    <text x="433" y="82">1,5 m/s</text>
+    <text x="433" y="582">4 m/s</text>
+    <text x="43" y="172">2 m/s</text>
+  </g>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="22" font-style="italic" fill="#10263e">
+    <text x="320" y="44" text-anchor="middle">C</text>
+    <text x="320" y="624" text-anchor="middle">A</text>
+    <text x="127" y="291" text-anchor="end">B</text>
+  </g>
+</svg>

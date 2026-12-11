@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Questão 06 — Escoamento em uma junção em T</title>
+  <desc id="descricao">A seção A, vertical, recebe fluido a 6 m/s para baixo. A seção B, à direita, descarrega a 2 m/s para a direita. A seção C, à esquerda, descarrega com velocidade desconhecida para a esquerda.</desc>
+  <defs>
+    <linearGradient id="metal-h" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b9aa4"/><stop offset=".3" stop-color="#dce3e7"/><stop offset=".58" stop-color="#c4cdd3"/><stop offset="1" stop-color="#8a9aa4"/>
+    </linearGradient>
+    <linearGradient id="metal-v" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8999a4"/><stop offset=".43" stop-color="#e0e7eb"/><stop offset="1" stop-color="#9aa9b3"/>
+    </linearGradient>
+    <linearGradient id="fluido" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#83bbce" stop-opacity="0"/><stop offset=".45" stop-color="#83bbce" stop-opacity=".65"/><stop offset="1" stop-color="#71a9bf"/>
+    </linearGradient>
+    <marker id="seta" viewBox="0 0 10 8" markerWidth="14" markerHeight="12" refX="10" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 4L0 8Z" fill="#176b86"/></marker>
+  </defs>
+  <rect x="4" y="4" width="632" height="412" rx="16" fill="#f4f7fa"/>
+  <!-- Continuação esquemática do fluido nas extremidades interrompidas. -->
+  <path d="M48 257H143V324H48Z" fill="url(#fluido)"/>
+  <path d="M48 257H143V324H48Z" transform="translate(640 0) scale(-1 1)" fill="url(#fluido)"/>
+  <path d="M0 0H86V54H0Z" transform="translate(347 94) rotate(90)" fill="url(#fluido)"/>
+  <g stroke="#e5f3f7" stroke-width="1.2" opacity=".6" fill="none">
+    <path d="M67 265H132 M58 279H132 M73 295H132 M61 312H132 M508 265H573 M508 279H582 M508 295H567 M508 312H579"/>
+    <path d="M302 111V169 M315 102V169 M329 115V169 M340 108V169"/>
+  </g>
+  <!-- Ramo vertical: mesmo eixo da junção; união inferior oculta a emenda. -->
+  <path d="M290 164 C305 149 330 183 350 164 V254 H290Z" fill="url(#metal-v)" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Corpo contínuo da conexão, sem paredes internas espúrias. -->
+  <path d="M248 250H280Q290 250 290 240V235H350V240Q350 250 360 250H392V328H248Z" fill="url(#metal-h)" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M130 254H250V325H130C151 305 121 281 130 254Z" fill="url(#metal-h)" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M390 254H510C531 274 492 305 510 325H390Z" fill="url(#metal-h)" stroke="#405666" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Luvas nas três conexões. -->
+  <rect x="283" y="230" width="74" height="15" rx="3" fill="url(#metal-v)" stroke="#405666" stroke-width="1.8"/>
+  <rect x="242" y="246" width="17" height="87" rx="3" fill="url(#metal-h)" stroke="#405666" stroke-width="1.8"/>
+  <rect x="382" y="246" width="17" height="87" rx="3" fill="url(#metal-h)" stroke="#405666" stroke-width="1.8"/>
+  <!-- Sentidos das velocidades conforme a referência original. -->
+  <g stroke="#176b86" stroke-width="2.5" fill="none" marker-end="url(#seta)">
+    <path d="M320 32V91"/>
+    <path d="M132 349H46"/>
+    <path d="M510 349H594"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="27" fill="#10263e">
+    <text x="333" y="65">6 m/s</text>
+    <text x="552" y="386" text-anchor="middle">2 m/s</text>
+    <text x="89" y="386" text-anchor="middle" font-style="italic">V<tspan baseline-shift="sub" font-size="19">C</tspan></text>
+  </g>
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="27" font-style="italic" fill="#10263e">
+    <text x="365" y="195">A</text>
+    <text x="421" y="356">B</text>
+    <text x="172" y="356">C</text>
+  </g>
+</svg>

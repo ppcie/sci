@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {calcular,padrao,limites} from '../public/laboratorios/hidraulica/numero-reynolds/calculo.mjs';
+import {desenho} from '../public/laboratorios/hidraulica/numero-reynolds/simulador.mjs';
+test('3.10 caso nominal',()=>{const r=calcular(padrao);assert.ok(Math.abs(r.V-1.5067923606333287)<1e-6*Math.max(1,Math.abs(1.5067923606333287)),"V: "+r.V);assert.ok(Math.abs(r.Re-97941.50344116637)<1e-6*Math.max(1,Math.abs(97941.50344116637)),"Re: "+r.Re);assert.equal(r.regime,"Turbulento");assert.ok(Math.abs(r.Q2300-7.045021525675112)<1e-6*Math.max(1,Math.abs(7.045021525675112)),"Q2300: "+r.Q2300);assert.ok(Math.abs(r.Q4000-12.252211349000193)<1e-6*Math.max(1,Math.abs(12.252211349000193)),"Q4000: "+r.Q4000);});
+test('3.10 limites inferiores e superiores',()=>{for(const idx of [0,1]){const v=Object.fromEntries(Object.entries(limites).map(([k,l])=>[k,l[idx]]));assert.ok(Object.values(calcular(v)).every(x=>typeof x==='string'||Number.isFinite(x)));assert.ok(!/NaN|Infinity/.test(desenho(v)));}});
+test('3.10 entradas inválidas',()=>{for(const k of Object.keys(padrao))for(const invalido of [NaN,Infinity,undefined,'2',limites[k][0]-1,limites[k][1]+1])assert.throws(()=>calcular({...padrao,[k]:invalido}));});
+test('3.10 relação física',()=>{assert.equal(calcular({...padrao,Q:0}).regime,"Sem escoamento");assert.ok(Math.abs(calcular({...padrao,mu:2}).Re-calcular(padrao).Re/2)<1e-8);});
+test('3.10 diagrama vetorial',()=>{const s=desenho(padrao);assert.match(s,/^<svg /);assert.match(s,/<title /);assert.doesNotMatch(s,/<image|NaN|Infinity/);});
