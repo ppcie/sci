@@ -1,0 +1,7 @@
+# v0.17.11 — Automatização das bombas
+
+Após a seleção da jockey, apresenta-se manômetro didático, com pressão imposta pelo usuário, não um simulador hidráulico. A posição e os modelos anteriores são preservados. O shut-off da principal é importado automaticamente. A escala é adaptativa. A seleção comercial BT4 não é alterada.
+
+IT 03 – Parte II (CBMPA): C.1.6, C.1.15.1 e C.1.15.2. Referência de desligamento da jockey: shut-off da principal, sob hipótese de carga estática nula no pressostato. Partida jockey: referência menos 10 mca (histerese didática escolhida, não imposição normativa); partida principal: partida jockey menos 10 mca (diferencial recomendado entre partidas). Não são ajustes de campo: conferir cotas, níveis da água, pressões estáticas, curvas e ensaios. A jockey permanece ligada na faixa de histerese; a principal permanece ligada após recomposição e exige parada manual. Se houver demanda de partida ainda ativa, a demonstração mantém a principal ligada e explica por quê. Não representa intertravamentos, temporizações ou procedimentos de um painel real. Sem jockey indicada não se arbitra pressão de partida da principal. Se faltar candidata BT4, a demonstração é apenas conceitual. Sem salvar permanentemente a página.
+
+Exercício C-3: Schneider 81/71/61 mca; Thebe 76,8/66,8/56,8 mca. Trocar a principal reinicia o cenário. Ajustes em outros campos sem alteração da referência não reiniciam a demonstração.

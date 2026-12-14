@@ -1,0 +1,5914 @@
+{
+  "versao": "0.17.15.3",
+  "configuracoes": [
+    {
+      "id": "ksb-firebloc-32-125-3500-4-119",
+      "fabricante": "KSB",
+      "modelo": "Firebloc 32-125 (3500 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 119,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 28,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 16,
+        "paginas": [
+          16
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 38
+        },
+        {
+          "hMca": 16,
+          "qM3h": 36
+        },
+        {
+          "hMca": 18,
+          "qM3h": 34
+        },
+        {
+          "hMca": 20,
+          "qM3h": 32
+        },
+        {
+          "hMca": 22,
+          "qM3h": 28
+        },
+        {
+          "hMca": 24,
+          "qM3h": 26
+        },
+        {
+          "hMca": 26,
+          "qM3h": 18
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-firebloc-32-125-3500-5-129",
+      "fabricante": "KSB",
+      "modelo": "Firebloc 32-125 (3500 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 129,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 34,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 16,
+        "paginas": [
+          16
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 38
+        },
+        {
+          "hMca": 22,
+          "qM3h": 36
+        },
+        {
+          "hMca": 24,
+          "qM3h": 34
+        },
+        {
+          "hMca": 26,
+          "qM3h": 31
+        },
+        {
+          "hMca": 28,
+          "qM3h": 27
+        },
+        {
+          "hMca": 30,
+          "qM3h": 23
+        },
+        {
+          "hMca": 32,
+          "qM3h": 20
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-firebloc-32-125-3500-7.5-139",
+      "fabricante": "KSB",
+      "modelo": "Firebloc 32-125 (3500 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 139,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 40,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 16,
+        "paginas": [
+          16
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 38
+        },
+        {
+          "hMca": 28,
+          "qM3h": 36
+        },
+        {
+          "hMca": 30,
+          "qM3h": 35
+        },
+        {
+          "hMca": 32,
+          "qM3h": 31
+        },
+        {
+          "hMca": 34,
+          "qM3h": 28
+        },
+        {
+          "hMca": 36,
+          "qM3h": 24
+        },
+        {
+          "hMca": 38,
+          "qM3h": 14
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-firebloc-32-160-3500-7.5-154",
+      "fabricante": "KSB",
+      "modelo": "Firebloc 32-160 (3500 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 154,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 48,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 16,
+        "paginas": [
+          16
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 38,
+          "qM3h": 32
+        },
+        {
+          "hMca": 40,
+          "qM3h": 29
+        },
+        {
+          "hMca": 42,
+          "qM3h": 26
+        },
+        {
+          "hMca": 44,
+          "qM3h": 23
+        },
+        {
+          "hMca": 46,
+          "qM3h": 17.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-firebloc-32-160-3500-10-168",
+      "fabricante": "KSB",
+      "modelo": "Firebloc 32-160 (3500 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 168,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 56,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 16,
+        "paginas": [
+          16
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 44,
+          "qM3h": 35
+        },
+        {
+          "hMca": 46,
+          "qM3h": 33
+        },
+        {
+          "hMca": 48,
+          "qM3h": 32.5
+        },
+        {
+          "hMca": 50,
+          "qM3h": 30
+        },
+        {
+          "hMca": 52,
+          "qM3h": 28.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 22.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-160-3450-2-135",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-160 (3450 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 31,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 6.5
+        },
+        {
+          "hMca": 22,
+          "qM3h": 6
+        },
+        {
+          "hMca": 24,
+          "qM3h": 5.5
+        },
+        {
+          "hMca": 26,
+          "qM3h": 5
+        },
+        {
+          "hMca": 28,
+          "qM3h": 4
+        },
+        {
+          "hMca": 30,
+          "qM3h": 2.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-160-3450-3-145",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-160 (3450 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 145,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 40,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 7.5
+        },
+        {
+          "hMca": 28,
+          "qM3h": 7
+        },
+        {
+          "hMca": 30,
+          "qM3h": 6.7
+        },
+        {
+          "hMca": 32,
+          "qM3h": 6.2
+        },
+        {
+          "hMca": 34,
+          "qM3h": 5.5
+        },
+        {
+          "hMca": 36,
+          "qM3h": 5
+        },
+        {
+          "hMca": 38,
+          "qM3h": 3.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-160-3450-4-165",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-160 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 165,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 52,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18,
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 34,
+          "qM3h": 9.5
+        },
+        {
+          "hMca": 36,
+          "qM3h": 9.2
+        },
+        {
+          "hMca": 38,
+          "qM3h": 8.8
+        },
+        {
+          "hMca": 40,
+          "qM3h": 8.5
+        },
+        {
+          "hMca": 42,
+          "qM3h": 8
+        },
+        {
+          "hMca": 44,
+          "qM3h": 7.5
+        },
+        {
+          "hMca": 46,
+          "qM3h": 7
+        },
+        {
+          "hMca": 48,
+          "qM3h": 6
+        },
+        {
+          "hMca": 50,
+          "qM3h": 4.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-200-3450-4-165",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-200 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 165,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 48,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 36,
+          "qM3h": 7.8
+        },
+        {
+          "hMca": 38,
+          "qM3h": 7.5
+        },
+        {
+          "hMca": 40,
+          "qM3h": 7
+        },
+        {
+          "hMca": 42,
+          "qM3h": 6.5
+        },
+        {
+          "hMca": 44,
+          "qM3h": 6
+        },
+        {
+          "hMca": 46,
+          "qM3h": 4.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125-3450-3-110",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125 (3450 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 110,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 23,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 16,
+          "qM3h": 31
+        },
+        {
+          "hMca": 18,
+          "qM3h": 27
+        },
+        {
+          "hMca": 20,
+          "qM3h": 22
+        },
+        {
+          "hMca": 22,
+          "qM3h": 16
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125-3450-4-120",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 120,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 28,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 34
+        },
+        {
+          "hMca": 22,
+          "qM3h": 31
+        },
+        {
+          "hMca": 24,
+          "qM3h": 26
+        },
+        {
+          "hMca": 26,
+          "qM3h": 22
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125-3450-5-130",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125 (3450 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 130,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 34,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 35
+        },
+        {
+          "hMca": 28,
+          "qM3h": 32
+        },
+        {
+          "hMca": 30,
+          "qM3h": 28
+        },
+        {
+          "hMca": 32,
+          "qM3h": 22
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125-3450-6-139",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125 (3450 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 139,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 39,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 30,
+          "qM3h": 36
+        },
+        {
+          "hMca": 32,
+          "qM3h": 34
+        },
+        {
+          "hMca": 34,
+          "qM3h": 30
+        },
+        {
+          "hMca": 36,
+          "qM3h": 26
+        },
+        {
+          "hMca": 38,
+          "qM3h": 22
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125-3450-7.5-139",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 139,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 39,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 28,
+          "qM3h": 42
+        },
+        {
+          "hMca": 30,
+          "qM3h": 40
+        },
+        {
+          "hMca": 32,
+          "qM3h": 36
+        },
+        {
+          "hMca": 34,
+          "qM3h": 35
+        },
+        {
+          "hMca": 36,
+          "qM3h": 28
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125.1-3450-2-114",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125.1 (3450 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 114,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 23,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 16,
+          "qM3h": 21
+        },
+        {
+          "hMca": 18,
+          "qM3h": 19
+        },
+        {
+          "hMca": 20,
+          "qM3h": 16
+        },
+        {
+          "hMca": 22,
+          "qM3h": 11
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125.1-3450-3-124",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125.1 (3450 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 124,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 29,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 18,
+          "qM3h": 25
+        },
+        {
+          "hMca": 20,
+          "qM3h": 23.5
+        },
+        {
+          "hMca": 22,
+          "qM3h": 22
+        },
+        {
+          "hMca": 24,
+          "qM3h": 19
+        },
+        {
+          "hMca": 26,
+          "qM3h": 16
+        },
+        {
+          "hMca": 28,
+          "qM3h": 8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125.1-3450-4-134",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125.1 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 134,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 34,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 29
+        },
+        {
+          "hMca": 24,
+          "qM3h": 27
+        },
+        {
+          "hMca": 26,
+          "qM3h": 25
+        },
+        {
+          "hMca": 28,
+          "qM3h": 22.5
+        },
+        {
+          "hMca": 30,
+          "qM3h": 20
+        },
+        {
+          "hMca": 32,
+          "qM3h": 15
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125.1-3450-4-139",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125.1 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 139,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 37,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 24,
+          "qM3h": 28.5
+        },
+        {
+          "hMca": 26,
+          "qM3h": 26
+        },
+        {
+          "hMca": 28,
+          "qM3h": 23.5
+        },
+        {
+          "hMca": 30,
+          "qM3h": 22
+        },
+        {
+          "hMca": 32,
+          "qM3h": 21
+        },
+        {
+          "hMca": 34,
+          "qM3h": 17
+        },
+        {
+          "hMca": 36,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-125.1-3450-5-139",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-125.1 (3450 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 139,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 37,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 28,
+          "qM3h": 25.5
+        },
+        {
+          "hMca": 30,
+          "qM3h": 24
+        },
+        {
+          "hMca": 32,
+          "qM3h": 23
+        },
+        {
+          "hMca": 34,
+          "qM3h": 19
+        },
+        {
+          "hMca": 36,
+          "qM3h": 12
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160-3450-4-135",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 32.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 28,
+          "qM3h": 26
+        },
+        {
+          "hMca": 30,
+          "qM3h": 20
+        },
+        {
+          "hMca": 32,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160-3450-5-135",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160 (3450 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 32.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 24,
+          "qM3h": 34
+        },
+        {
+          "hMca": 26,
+          "qM3h": 30
+        },
+        {
+          "hMca": 28,
+          "qM3h": 26
+        },
+        {
+          "hMca": 30,
+          "qM3h": 22
+        },
+        {
+          "hMca": 32,
+          "qM3h": 12
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160-3450-6-145",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160 (3450 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 145,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 39,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 32,
+          "qM3h": 32
+        },
+        {
+          "hMca": 34,
+          "qM3h": 29
+        },
+        {
+          "hMca": 36,
+          "qM3h": 24
+        },
+        {
+          "hMca": 38,
+          "qM3h": 20
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160-3450-7.5-150",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 150,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 44,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 32,
+          "qM3h": 37
+        },
+        {
+          "hMca": 34,
+          "qM3h": 34
+        },
+        {
+          "hMca": 36,
+          "qM3h": 30
+        },
+        {
+          "hMca": 38,
+          "qM3h": 26
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160.1-3450-4-135",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160.1 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 34,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 18
+        },
+        {
+          "hMca": 22,
+          "qM3h": 17
+        },
+        {
+          "hMca": 24,
+          "qM3h": 16
+        },
+        {
+          "hMca": 26,
+          "qM3h": 15
+        },
+        {
+          "hMca": 28,
+          "qM3h": 14
+        },
+        {
+          "hMca": 30,
+          "qM3h": 12
+        },
+        {
+          "hMca": 32,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160.1-3450-5-150",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160.1 (3450 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 150,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 42.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 24,
+          "qM3h": 22
+        },
+        {
+          "hMca": 26,
+          "qM3h": 21
+        },
+        {
+          "hMca": 28,
+          "qM3h": 20
+        },
+        {
+          "hMca": 30,
+          "qM3h": 19
+        },
+        {
+          "hMca": 32,
+          "qM3h": 18
+        },
+        {
+          "hMca": 34,
+          "qM3h": 17
+        },
+        {
+          "hMca": 36,
+          "qM3h": 16
+        },
+        {
+          "hMca": 38,
+          "qM3h": 14.5
+        },
+        {
+          "hMca": 40,
+          "qM3h": 12
+        },
+        {
+          "hMca": 42,
+          "qM3h": 8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160.1-3450-6-162",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160.1 (3450 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 49,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 28,
+          "qM3h": 25.5
+        },
+        {
+          "hMca": 30,
+          "qM3h": 25
+        },
+        {
+          "hMca": 32,
+          "qM3h": 24
+        },
+        {
+          "hMca": 34,
+          "qM3h": 23
+        },
+        {
+          "hMca": 36,
+          "qM3h": 22
+        },
+        {
+          "hMca": 38,
+          "qM3h": 21
+        },
+        {
+          "hMca": 40,
+          "qM3h": 20
+        },
+        {
+          "hMca": 42,
+          "qM3h": 18
+        },
+        {
+          "hMca": 44,
+          "qM3h": 16.5
+        },
+        {
+          "hMca": 46,
+          "qM3h": 15
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160.1-3450-7.5-170",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160.1 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 170,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 55,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18,
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 34,
+          "qM3h": 27
+        },
+        {
+          "hMca": 36,
+          "qM3h": 26.5
+        },
+        {
+          "hMca": 38,
+          "qM3h": 25.5
+        },
+        {
+          "hMca": 40,
+          "qM3h": 24.5
+        },
+        {
+          "hMca": 42,
+          "qM3h": 23.5
+        },
+        {
+          "hMca": 44,
+          "qM3h": 22
+        },
+        {
+          "hMca": 46,
+          "qM3h": 21
+        },
+        {
+          "hMca": 48,
+          "qM3h": 19
+        },
+        {
+          "hMca": 50,
+          "qM3h": 17
+        },
+        {
+          "hMca": 52,
+          "qM3h": 15
+        },
+        {
+          "hMca": 54,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200-3450-10-180",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 180,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 60,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18,
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 40,
+          "qM3h": 36
+        },
+        {
+          "hMca": 42,
+          "qM3h": 34
+        },
+        {
+          "hMca": 44,
+          "qM3h": 33
+        },
+        {
+          "hMca": 46,
+          "qM3h": 32
+        },
+        {
+          "hMca": 48,
+          "qM3h": 31
+        },
+        {
+          "hMca": 50,
+          "qM3h": 30
+        },
+        {
+          "hMca": 52,
+          "qM3h": 28
+        },
+        {
+          "hMca": 54,
+          "qM3h": 26
+        },
+        {
+          "hMca": 56,
+          "qM3h": 23
+        },
+        {
+          "hMca": 58,
+          "qM3h": 21
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-125-3450-3-110",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-125 (3450 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 110,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 18,
+          "qM3h": 32
+        },
+        {
+          "hMca": 20,
+          "qM3h": 16
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-125-3450-4-110",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-125 (3450 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 110,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 60
+        },
+        {
+          "hMca": 16,
+          "qM3h": 50
+        },
+        {
+          "hMca": 18,
+          "qM3h": 41
+        },
+        {
+          "hMca": 20,
+          "qM3h": 26
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-125-3450-5-120",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-125 (3450 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 120,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 27,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 18,
+          "qM3h": 62
+        },
+        {
+          "hMca": 20,
+          "qM3h": 56
+        },
+        {
+          "hMca": 22,
+          "qM3h": 46
+        },
+        {
+          "hMca": 24,
+          "qM3h": 38
+        },
+        {
+          "hMca": 26,
+          "qM3h": 24
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-125-3450-7.5-130",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-125 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 130,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 33,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 66
+        },
+        {
+          "hMca": 24,
+          "qM3h": 60
+        },
+        {
+          "hMca": 26,
+          "qM3h": 54
+        },
+        {
+          "hMca": 28,
+          "qM3h": 46
+        },
+        {
+          "hMca": 30,
+          "qM3h": 36
+        },
+        {
+          "hMca": 32,
+          "qM3h": 20
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-125-3450-10-139",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-125 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 139,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 38,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 70
+        },
+        {
+          "hMca": 28,
+          "qM3h": 66
+        },
+        {
+          "hMca": 30,
+          "qM3h": 60
+        },
+        {
+          "hMca": 32,
+          "qM3h": 54
+        },
+        {
+          "hMca": 34,
+          "qM3h": 46
+        },
+        {
+          "hMca": 36,
+          "qM3h": 38
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-160-3450-7.5-135",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-160 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 34,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 72
+        },
+        {
+          "hMca": 22,
+          "qM3h": 67
+        },
+        {
+          "hMca": 24,
+          "qM3h": 60
+        },
+        {
+          "hMca": 26,
+          "qM3h": 55
+        },
+        {
+          "hMca": 28,
+          "qM3h": 47
+        },
+        {
+          "hMca": 30,
+          "qM3h": 40
+        },
+        {
+          "hMca": 32,
+          "qM3h": 30
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-160-3450-10-148",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-160 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 148,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 42,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 75
+        },
+        {
+          "hMca": 28,
+          "qM3h": 70
+        },
+        {
+          "hMca": 30,
+          "qM3h": 65
+        },
+        {
+          "hMca": 32,
+          "qM3h": 60
+        },
+        {
+          "hMca": 34,
+          "qM3h": 55
+        },
+        {
+          "hMca": 36,
+          "qM3h": 50
+        },
+        {
+          "hMca": 38,
+          "qM3h": 40
+        },
+        {
+          "hMca": 40,
+          "qM3h": 35
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-160-3450-12.5-162",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-160 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 51,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 34,
+          "qM3h": 78
+        },
+        {
+          "hMca": 36,
+          "qM3h": 74
+        },
+        {
+          "hMca": 38,
+          "qM3h": 69
+        },
+        {
+          "hMca": 40,
+          "qM3h": 65
+        },
+        {
+          "hMca": 42,
+          "qM3h": 60
+        },
+        {
+          "hMca": 44,
+          "qM3h": 55
+        },
+        {
+          "hMca": 46,
+          "qM3h": 47
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-200-3450-10-160",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-200 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 160,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 48,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 36,
+          "qM3h": 46
+        },
+        {
+          "hMca": 38,
+          "qM3h": 44
+        },
+        {
+          "hMca": 40,
+          "qM3h": 42
+        },
+        {
+          "hMca": 42,
+          "qM3h": 38
+        },
+        {
+          "hMca": 44,
+          "qM3h": 36
+        },
+        {
+          "hMca": 46,
+          "qM3h": 34
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-200-3450-12.5-170",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-200 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 170,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 50,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 38,
+          "qM3h": 46
+        },
+        {
+          "hMca": 40,
+          "qM3h": 44
+        },
+        {
+          "hMca": 42,
+          "qM3h": 40
+        },
+        {
+          "hMca": 44,
+          "qM3h": 38
+        },
+        {
+          "hMca": 46,
+          "qM3h": 30
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-125-3450-6-114",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-125 (3450 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 114,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 24,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 65
+        },
+        {
+          "hMca": 22,
+          "qM3h": 40
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-125-3450-7.5-120",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-125 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 120,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 26.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 82
+        },
+        {
+          "hMca": 22,
+          "qM3h": 70
+        },
+        {
+          "hMca": 24,
+          "qM3h": 55
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-125-3450-10-130",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-125 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 130,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 32,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 110
+        },
+        {
+          "hMca": 22,
+          "qM3h": 102
+        },
+        {
+          "hMca": 24,
+          "qM3h": 90
+        },
+        {
+          "hMca": 26,
+          "qM3h": 80
+        },
+        {
+          "hMca": 28,
+          "qM3h": 65
+        },
+        {
+          "hMca": 30,
+          "qM3h": 40
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-125-3450-12.5-142",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-125 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 142,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 38,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 30,
+          "qM3h": 95
+        },
+        {
+          "hMca": 32,
+          "qM3h": 85
+        },
+        {
+          "hMca": 34,
+          "qM3h": 65
+        },
+        {
+          "hMca": 36,
+          "qM3h": 42
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-160-3450-10-135",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-160 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 37,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 30,
+          "qM3h": 78
+        },
+        {
+          "hMca": 32,
+          "qM3h": 68
+        },
+        {
+          "hMca": 34,
+          "qM3h": 55
+        },
+        {
+          "hMca": 36,
+          "qM3h": 40
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-160-3450-12.5-135",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-160 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 37,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 95
+        },
+        {
+          "hMca": 28,
+          "qM3h": 86
+        },
+        {
+          "hMca": 30,
+          "qM3h": 80
+        },
+        {
+          "hMca": 32,
+          "qM3h": 72
+        },
+        {
+          "hMca": 34,
+          "qM3h": 55
+        },
+        {
+          "hMca": 36,
+          "qM3h": 50
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-160-3450-12.5-132",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-160 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 132,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 30,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 18,
+        "paginas": [
+          18
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 125
+        },
+        {
+          "hMca": 22,
+          "qM3h": 117
+        },
+        {
+          "hMca": 24,
+          "qM3h": 108
+        },
+        {
+          "hMca": 26,
+          "qM3h": 95
+        },
+        {
+          "hMca": 28,
+          "qM3h": 80
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-200-3450-5-185",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-200 (3450 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 185,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 61,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 48,
+          "qM3h": 8.5
+        },
+        {
+          "hMca": 50,
+          "qM3h": 8
+        },
+        {
+          "hMca": 52,
+          "qM3h": 7.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 7
+        },
+        {
+          "hMca": 56,
+          "qM3h": 6.5
+        },
+        {
+          "hMca": 58,
+          "qM3h": 5.5
+        },
+        {
+          "hMca": 60,
+          "qM3h": 4
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-200-3450-6-195",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-200 (3450 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 195,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 70,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 56,
+          "qM3h": 9.2
+        },
+        {
+          "hMca": 58,
+          "qM3h": 8.8
+        },
+        {
+          "hMca": 60,
+          "qM3h": 8.5
+        },
+        {
+          "hMca": 62,
+          "qM3h": 8
+        },
+        {
+          "hMca": 64,
+          "qM3h": 7.5
+        },
+        {
+          "hMca": 66,
+          "qM3h": 6.9
+        },
+        {
+          "hMca": 68,
+          "qM3h": 6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-200-3450-7.5-205",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-200 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 205,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 79,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 66,
+          "qM3h": 9.8
+        },
+        {
+          "hMca": 68,
+          "qM3h": 9.5
+        },
+        {
+          "hMca": 70,
+          "qM3h": 9
+        },
+        {
+          "hMca": 72,
+          "qM3h": 8.7
+        },
+        {
+          "hMca": 74,
+          "qM3h": 8
+        },
+        {
+          "hMca": 76,
+          "qM3h": 6.5
+        },
+        {
+          "hMca": 78,
+          "qM3h": 4.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-040-025-200-3450-10-209",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 040-025-200 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 209,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 88,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 74,
+          "qM3h": 11.2
+        },
+        {
+          "hMca": 76,
+          "qM3h": 10.7
+        },
+        {
+          "hMca": 78,
+          "qM3h": 10.3
+        },
+        {
+          "hMca": 80,
+          "qM3h": 9.5
+        },
+        {
+          "hMca": 82,
+          "qM3h": 8.5
+        },
+        {
+          "hMca": 84,
+          "qM3h": 8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-160-3450-12.5-174",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-160 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 174,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 58,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 48,
+          "qM3h": 39
+        },
+        {
+          "hMca": 50,
+          "qM3h": 36
+        },
+        {
+          "hMca": 52,
+          "qM3h": 32
+        },
+        {
+          "hMca": 54,
+          "qM3h": 28
+        },
+        {
+          "hMca": 56,
+          "qM3h": 26
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200-3450-12.5-193",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 72,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 66,
+          "qM3h": 29
+        },
+        {
+          "hMca": 68,
+          "qM3h": 28
+        },
+        {
+          "hMca": 70,
+          "qM3h": 24
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200.1-3450-7.5-180",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200.1 (3450 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 180,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 64,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 48,
+          "qM3h": 24
+        },
+        {
+          "hMca": 50,
+          "qM3h": 23
+        },
+        {
+          "hMca": 52,
+          "qM3h": 22
+        },
+        {
+          "hMca": 54,
+          "qM3h": 20.5
+        },
+        {
+          "hMca": 56,
+          "qM3h": 18
+        },
+        {
+          "hMca": 58,
+          "qM3h": 16
+        },
+        {
+          "hMca": 60,
+          "qM3h": 13
+        },
+        {
+          "hMca": 62,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200.1-3450-10-193",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200.1 (3450 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 75,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 48,
+          "qM3h": 31.5
+        },
+        {
+          "hMca": 50,
+          "qM3h": 30.5
+        },
+        {
+          "hMca": 52,
+          "qM3h": 29.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 28.5
+        },
+        {
+          "hMca": 56,
+          "qM3h": 27
+        },
+        {
+          "hMca": 58,
+          "qM3h": 26
+        },
+        {
+          "hMca": 60,
+          "qM3h": 24.5
+        },
+        {
+          "hMca": 62,
+          "qM3h": 23
+        },
+        {
+          "hMca": 64,
+          "qM3h": 22
+        },
+        {
+          "hMca": 66,
+          "qM3h": 20
+        },
+        {
+          "hMca": 68,
+          "qM3h": 18
+        },
+        {
+          "hMca": 70,
+          "qM3h": 16
+        },
+        {
+          "hMca": 72,
+          "qM3h": 14
+        },
+        {
+          "hMca": 74,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200.1-3450-12.5-204",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200.1 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 204,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 84,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 64,
+          "qM3h": 29
+        },
+        {
+          "hMca": 66,
+          "qM3h": 27
+        },
+        {
+          "hMca": 68,
+          "qM3h": 26
+        },
+        {
+          "hMca": 70,
+          "qM3h": 25
+        },
+        {
+          "hMca": 72,
+          "qM3h": 23
+        },
+        {
+          "hMca": 74,
+          "qM3h": 22
+        },
+        {
+          "hMca": 76,
+          "qM3h": 20
+        },
+        {
+          "hMca": 78,
+          "qM3h": 18
+        },
+        {
+          "hMca": 80,
+          "qM3h": 15
+        },
+        {
+          "hMca": 82,
+          "qM3h": 12
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-250.1-3450-12.5-210",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-250.1 (3450 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 210,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 84,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3450,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 60,
+          "qM3h": 20
+        },
+        {
+          "hMca": 62,
+          "qM3h": 19
+        },
+        {
+          "hMca": 64,
+          "qM3h": 18.5
+        },
+        {
+          "hMca": 66,
+          "qM3h": 18
+        },
+        {
+          "hMca": 68,
+          "qM3h": 17.5
+        },
+        {
+          "hMca": 70,
+          "qM3h": 17
+        },
+        {
+          "hMca": 72,
+          "qM3h": 16.5
+        },
+        {
+          "hMca": 74,
+          "qM3h": 15
+        },
+        {
+          "hMca": 76,
+          "qM3h": 14
+        },
+        {
+          "hMca": 78,
+          "qM3h": 13
+        },
+        {
+          "hMca": 80,
+          "qM3h": 12
+        },
+        {
+          "hMca": 82,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200-1750-1.5-180",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200 (1750 rpm)",
+      "potenciaCv": 1.5,
+      "rotorMm": 180,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 15,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 9,
+          "qM3h": 18.5
+        },
+        {
+          "hMca": 10,
+          "qM3h": 18
+        },
+        {
+          "hMca": 11,
+          "qM3h": 17.5
+        },
+        {
+          "hMca": 12,
+          "qM3h": 15.5
+        },
+        {
+          "hMca": 13,
+          "qM3h": 14
+        },
+        {
+          "hMca": 14,
+          "qM3h": 12
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200-1750-2-193",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200 (1750 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 18.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 21
+        },
+        {
+          "hMca": 13,
+          "qM3h": 20
+        },
+        {
+          "hMca": 14,
+          "qM3h": 19
+        },
+        {
+          "hMca": 15,
+          "qM3h": 17.5
+        },
+        {
+          "hMca": 16,
+          "qM3h": 16
+        },
+        {
+          "hMca": 17,
+          "qM3h": 14
+        },
+        {
+          "hMca": 18,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200-1750-3-206",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 206,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 21,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 15,
+          "qM3h": 23
+        },
+        {
+          "hMca": 16,
+          "qM3h": 22
+        },
+        {
+          "hMca": 17,
+          "qM3h": 20.5
+        },
+        {
+          "hMca": 18,
+          "qM3h": 19
+        },
+        {
+          "hMca": 19,
+          "qM3h": 17.5
+        },
+        {
+          "hMca": 20,
+          "qM3h": 15
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200-1750-3-209",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 209,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 15,
+          "qM3h": 24
+        },
+        {
+          "hMca": 16,
+          "qM3h": 23
+        },
+        {
+          "hMca": 17,
+          "qM3h": 22
+        },
+        {
+          "hMca": 18,
+          "qM3h": 21
+        },
+        {
+          "hMca": 19,
+          "qM3h": 19
+        },
+        {
+          "hMca": 20,
+          "qM3h": 17
+        },
+        {
+          "hMca": 21,
+          "qM3h": 15
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200.1-1750-1-168",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200.1 (1750 rpm)",
+      "potenciaCv": 1,
+      "rotorMm": 168,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 13.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 9,
+          "qM3h": 12.5
+        },
+        {
+          "hMca": 10,
+          "qM3h": 11
+        },
+        {
+          "hMca": 11,
+          "qM3h": 10
+        },
+        {
+          "hMca": 12,
+          "qM3h": 8
+        },
+        {
+          "hMca": 13,
+          "qM3h": 5.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200.1-1750-1.5-193",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200.1 (1750 rpm)",
+      "potenciaCv": 1.5,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 17,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 13,
+          "qM3h": 14
+        },
+        {
+          "hMca": 14,
+          "qM3h": 13.2
+        },
+        {
+          "hMca": 15,
+          "qM3h": 11.5
+        },
+        {
+          "hMca": 16,
+          "qM3h": 8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-200.1-1750-2-204",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-200.1 (1750 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 204,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 21,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 15,
+          "qM3h": 15.5
+        },
+        {
+          "hMca": 16,
+          "qM3h": 14.5
+        },
+        {
+          "hMca": 17,
+          "qM3h": 13
+        },
+        {
+          "hMca": 18,
+          "qM3h": 11.5
+        },
+        {
+          "hMca": 19,
+          "qM3h": 10
+        },
+        {
+          "hMca": 20,
+          "qM3h": 8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-250-1750-2-220",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-250 (1750 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 220,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 24,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 17,
+          "qM3h": 17
+        },
+        {
+          "hMca": 18,
+          "qM3h": 16.5
+        },
+        {
+          "hMca": 19,
+          "qM3h": 15
+        },
+        {
+          "hMca": 20,
+          "qM3h": 14
+        },
+        {
+          "hMca": 21,
+          "qM3h": 13
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-250.1-1750-2-220",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-250.1 (1750 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 220,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 23,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 15,
+          "qM3h": 12
+        },
+        {
+          "hMca": 16,
+          "qM3h": 11.5
+        },
+        {
+          "hMca": 17,
+          "qM3h": 10.5
+        },
+        {
+          "hMca": 18,
+          "qM3h": 10
+        },
+        {
+          "hMca": 19,
+          "qM3h": 9.5
+        },
+        {
+          "hMca": 20,
+          "qM3h": 8.5
+        },
+        {
+          "hMca": 21,
+          "qM3h": 7.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-160-1750-1.5-148",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-160 (1750 rpm)",
+      "potenciaCv": 1.5,
+      "rotorMm": 148,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 10.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 7,
+          "qM3h": 36
+        },
+        {
+          "hMca": 8,
+          "qM3h": 30
+        },
+        {
+          "hMca": 9,
+          "qM3h": 24
+        },
+        {
+          "hMca": 10,
+          "qM3h": 17
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-160-1750-2-162",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-160 (1750 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 13,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 9,
+          "qM3h": 37
+        },
+        {
+          "hMca": 10,
+          "qM3h": 32
+        },
+        {
+          "hMca": 11,
+          "qM3h": 27
+        },
+        {
+          "hMca": 12,
+          "qM3h": 21
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-160-1750-3-174",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-160 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 174,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 15,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 42
+        },
+        {
+          "hMca": 11,
+          "qM3h": 37
+        },
+        {
+          "hMca": 12,
+          "qM3h": 33
+        },
+        {
+          "hMca": 13,
+          "qM3h": 28
+        },
+        {
+          "hMca": 14,
+          "qM3h": 23
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-200-1750-2-182",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-200 (1750 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 182,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 16,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 11,
+          "qM3h": 29.5
+        },
+        {
+          "hMca": 12,
+          "qM3h": 28
+        },
+        {
+          "hMca": 13,
+          "qM3h": 25
+        },
+        {
+          "hMca": 14,
+          "qM3h": 23
+        },
+        {
+          "hMca": 15,
+          "qM3h": 20
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-200-1750-3-202",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-200 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 202,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 20,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 13,
+          "qM3h": 35
+        },
+        {
+          "hMca": 14,
+          "qM3h": 34
+        },
+        {
+          "hMca": 15,
+          "qM3h": 31
+        },
+        {
+          "hMca": 16,
+          "qM3h": 29
+        },
+        {
+          "hMca": 17,
+          "qM3h": 27
+        },
+        {
+          "hMca": 18,
+          "qM3h": 25
+        },
+        {
+          "hMca": 19,
+          "qM3h": 20
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-200-1750-4-209",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-200 (1750 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 209,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 15,
+          "qM3h": 37
+        },
+        {
+          "hMca": 16,
+          "qM3h": 35
+        },
+        {
+          "hMca": 17,
+          "qM3h": 33
+        },
+        {
+          "hMca": 18,
+          "qM3h": 31
+        },
+        {
+          "hMca": 19,
+          "qM3h": 29
+        },
+        {
+          "hMca": 20,
+          "qM3h": 26
+        },
+        {
+          "hMca": 21,
+          "qM3h": 23
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-250-1750-4-220",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-250 (1750 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 220,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 24,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 31
+        },
+        {
+          "hMca": 15,
+          "qM3h": 30
+        },
+        {
+          "hMca": 16,
+          "qM3h": 29
+        },
+        {
+          "hMca": 17,
+          "qM3h": 28
+        },
+        {
+          "hMca": 18,
+          "qM3h": 27
+        },
+        {
+          "hMca": 19,
+          "qM3h": 26
+        },
+        {
+          "hMca": 20,
+          "qM3h": 25
+        },
+        {
+          "hMca": 21,
+          "qM3h": 22
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-160-1750-2-150",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-160 (1750 rpm)",
+      "potenciaCv": 2,
+      "rotorMm": 150,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 11.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 8,
+          "qM3h": 56
+        },
+        {
+          "hMca": 9,
+          "qM3h": 49
+        },
+        {
+          "hMca": 10,
+          "qM3h": 40
+        },
+        {
+          "hMca": 11,
+          "qM3h": 26
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-160-1750-3-162",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-160 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 13.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 9,
+          "qM3h": 66
+        },
+        {
+          "hMca": 10,
+          "qM3h": 60
+        },
+        {
+          "hMca": 11,
+          "qM3h": 51
+        },
+        {
+          "hMca": 12,
+          "qM3h": 42
+        },
+        {
+          "hMca": 13,
+          "qM3h": 30
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-160-1750-4-174",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-160 (1750 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 174,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 15.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 11,
+          "qM3h": 70
+        },
+        {
+          "hMca": 12,
+          "qM3h": 62
+        },
+        {
+          "hMca": 13,
+          "qM3h": 54
+        },
+        {
+          "hMca": 14,
+          "qM3h": 46
+        },
+        {
+          "hMca": 15,
+          "qM3h": 30
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-200-1750-3-180",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-200 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 180,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 16.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 11,
+          "qM3h": 50
+        },
+        {
+          "hMca": 12,
+          "qM3h": 48
+        },
+        {
+          "hMca": 13,
+          "qM3h": 44
+        },
+        {
+          "hMca": 14,
+          "qM3h": 40
+        },
+        {
+          "hMca": 15,
+          "qM3h": 34
+        },
+        {
+          "hMca": 16,
+          "qM3h": 24
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-200-1750-4-193",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-200 (1750 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 19,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 52
+        },
+        {
+          "hMca": 15,
+          "qM3h": 50
+        },
+        {
+          "hMca": 16,
+          "qM3h": 46
+        },
+        {
+          "hMca": 17,
+          "qM3h": 40
+        },
+        {
+          "hMca": 18,
+          "qM3h": 34
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-200-1750-5-206",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-200 (1750 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 206,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 16,
+          "qM3h": 58
+        },
+        {
+          "hMca": 17,
+          "qM3h": 56
+        },
+        {
+          "hMca": 18,
+          "qM3h": 52
+        },
+        {
+          "hMca": 19,
+          "qM3h": 48
+        },
+        {
+          "hMca": 20,
+          "qM3h": 42
+        },
+        {
+          "hMca": 21,
+          "qM3h": 36
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-250-1750-5-220",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-250 (1750 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 220,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 24,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 19,
+        "paginas": [
+          19
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 16,
+          "qM3h": 54
+        },
+        {
+          "hMca": 17,
+          "qM3h": 52
+        },
+        {
+          "hMca": 18,
+          "qM3h": 48
+        },
+        {
+          "hMca": 19,
+          "qM3h": 45
+        },
+        {
+          "hMca": 20,
+          "qM3h": 40
+        },
+        {
+          "hMca": 21,
+          "qM3h": 36
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-160-1750-3-159",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-160 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 159,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 11.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 8,
+          "qM3h": 80
+        },
+        {
+          "hMca": 9,
+          "qM3h": 70
+        },
+        {
+          "hMca": 10,
+          "qM3h": 60
+        },
+        {
+          "hMca": 11,
+          "qM3h": 40
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-160-1750-4-162",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-160 (1750 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 13,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 9,
+          "qM3h": 82
+        },
+        {
+          "hMca": 10,
+          "qM3h": 76
+        },
+        {
+          "hMca": 11,
+          "qM3h": 65
+        },
+        {
+          "hMca": 12,
+          "qM3h": 46
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-160-1750-5-174",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-160 (1750 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 174,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 14,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 90
+        },
+        {
+          "hMca": 11,
+          "qM3h": 82
+        },
+        {
+          "hMca": 12,
+          "qM3h": 72
+        },
+        {
+          "hMca": 13,
+          "qM3h": 60
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-200-1750-3-175",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-200 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 175,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 15,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 70
+        },
+        {
+          "hMca": 11,
+          "qM3h": 66
+        },
+        {
+          "hMca": 12,
+          "qM3h": 60
+        },
+        {
+          "hMca": 13,
+          "qM3h": 55
+        },
+        {
+          "hMca": 14,
+          "qM3h": 40
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-200-1750-5-193",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-200 (1750 rpm)",
+      "potenciaCv": 5,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 18.2,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 13,
+          "qM3h": 80
+        },
+        {
+          "hMca": 14,
+          "qM3h": 73
+        },
+        {
+          "hMca": 15,
+          "qM3h": 68
+        },
+        {
+          "hMca": 16,
+          "qM3h": 60
+        },
+        {
+          "hMca": 17,
+          "qM3h": 52
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-200-1750-6-206",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-200 (1750 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 206,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 15,
+          "qM3h": 85
+        },
+        {
+          "hMca": 16,
+          "qM3h": 80
+        },
+        {
+          "hMca": 17,
+          "qM3h": 75
+        },
+        {
+          "hMca": 18,
+          "qM3h": 70
+        },
+        {
+          "hMca": 19,
+          "qM3h": 65
+        },
+        {
+          "hMca": 20,
+          "qM3h": 50
+        },
+        {
+          "hMca": 21,
+          "qM3h": 40
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-200-1750-7.5-219",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-200 (1750 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 219,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 24,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 18,
+          "qM3h": 91
+        },
+        {
+          "hMca": 19,
+          "qM3h": 85
+        },
+        {
+          "hMca": 20,
+          "qM3h": 80
+        },
+        {
+          "hMca": 21,
+          "qM3h": 75
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-250-1750-7.5-215",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-250 (1750 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 215,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 17,
+          "qM3h": 72
+        },
+        {
+          "hMca": 18,
+          "qM3h": 70
+        },
+        {
+          "hMca": 19,
+          "qM3h": 67
+        },
+        {
+          "hMca": 20,
+          "qM3h": 60
+        },
+        {
+          "hMca": 21,
+          "qM3h": 55
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-080-160-1750-6-162",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-080-160 (1750 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 12,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 3,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 8,
+          "qM3h": 140
+        },
+        {
+          "hMca": 9,
+          "qM3h": 120
+        },
+        {
+          "hMca": 10,
+          "qM3h": 100
+        },
+        {
+          "hMca": 11,
+          "qM3h": 75
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-080-200-1750-6-190",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-080-200 (1750 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 190,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 17.6,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 3,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 131
+        },
+        {
+          "hMca": 13,
+          "qM3h": 122
+        },
+        {
+          "hMca": 14,
+          "qM3h": 115
+        },
+        {
+          "hMca": 15,
+          "qM3h": 100
+        },
+        {
+          "hMca": 16,
+          "qM3h": 85
+        },
+        {
+          "hMca": 17,
+          "qM3h": 60
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-080-200-1750-7.5-198",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-080-200 (1750 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 198,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 19,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 3,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 132
+        },
+        {
+          "hMca": 15,
+          "qM3h": 125.5
+        },
+        {
+          "hMca": 16,
+          "qM3h": 116
+        },
+        {
+          "hMca": 17,
+          "qM3h": 105
+        },
+        {
+          "hMca": 18,
+          "qM3h": 90
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-080-200-1750-10-208",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-080-200 (1750 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 208,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 3,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 15,
+          "qM3h": 150
+        },
+        {
+          "hMca": 16,
+          "qM3h": 142
+        },
+        {
+          "hMca": 17,
+          "qM3h": 135
+        },
+        {
+          "hMca": 18,
+          "qM3h": 125
+        },
+        {
+          "hMca": 19,
+          "qM3h": 110
+        },
+        {
+          "hMca": 20,
+          "qM3h": 95
+        },
+        {
+          "hMca": 21,
+          "qM3h": 75
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-080-200-1750-12.5-219",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-080-200 (1750 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 219,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 24,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 3,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 18,
+          "qM3h": 153
+        },
+        {
+          "hMca": 19,
+          "qM3h": 140
+        },
+        {
+          "hMca": 20,
+          "qM3h": 130
+        },
+        {
+          "hMca": 21,
+          "qM3h": 120
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-100-200-1750-7.5-180",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-100-200 (1750 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 180,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 15.6,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 4,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 13,
+          "qM3h": 140
+        },
+        {
+          "hMca": 14,
+          "qM3h": 128
+        },
+        {
+          "hMca": 15,
+          "qM3h": 98
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-250-1750-4-246",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-250 (1750 rpm)",
+      "potenciaCv": 4,
+      "rotorMm": 246,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 31,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 21
+        },
+        {
+          "hMca": 23,
+          "qM3h": 20
+        },
+        {
+          "hMca": 24,
+          "qM3h": 19
+        },
+        {
+          "hMca": 25,
+          "qM3h": 18
+        },
+        {
+          "hMca": 26,
+          "qM3h": 17
+        },
+        {
+          "hMca": 27,
+          "qM3h": 16
+        },
+        {
+          "hMca": 28,
+          "qM3h": 15
+        },
+        {
+          "hMca": 29,
+          "qM3h": 13
+        },
+        {
+          "hMca": 30,
+          "qM3h": 9
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-050-032-250.1-1750-3-254",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 050-032-250.1 (1750 rpm)",
+      "potenciaCv": 3,
+      "rotorMm": 254,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 32,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 14.5
+        },
+        {
+          "hMca": 23,
+          "qM3h": 14
+        },
+        {
+          "hMca": 24,
+          "qM3h": 13.3
+        },
+        {
+          "hMca": 25,
+          "qM3h": 12.5
+        },
+        {
+          "hMca": 26,
+          "qM3h": 12
+        },
+        {
+          "hMca": 27,
+          "qM3h": 11.5
+        },
+        {
+          "hMca": 28,
+          "qM3h": 10.5
+        },
+        {
+          "hMca": 29,
+          "qM3h": 10
+        },
+        {
+          "hMca": 30,
+          "qM3h": 8.5
+        },
+        {
+          "hMca": 31,
+          "qM3h": 7.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-065-040-250-1750-6-260",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 065-040-250 (1750 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 260,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 34,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 42
+        },
+        {
+          "hMca": 23,
+          "qM3h": 41
+        },
+        {
+          "hMca": 24,
+          "qM3h": 40
+        },
+        {
+          "hMca": 25,
+          "qM3h": 39
+        },
+        {
+          "hMca": 26,
+          "qM3h": 38
+        },
+        {
+          "hMca": 27,
+          "qM3h": 36
+        },
+        {
+          "hMca": 28,
+          "qM3h": 35
+        },
+        {
+          "hMca": 29,
+          "qM3h": 33
+        },
+        {
+          "hMca": 30,
+          "qM3h": 31
+        },
+        {
+          "hMca": 31,
+          "qM3h": 29
+        },
+        {
+          "hMca": 32,
+          "qM3h": 26
+        },
+        {
+          "hMca": 33,
+          "qM3h": 22
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-200-1750-6-219",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-200 (1750 rpm)",
+      "potenciaCv": 6,
+      "rotorMm": 219,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 25,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 50
+        },
+        {
+          "hMca": 23,
+          "qM3h": 44
+        },
+        {
+          "hMca": 24,
+          "qM3h": 38
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-250-1750-7.5-246",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-250 (1750 rpm)",
+      "potenciaCv": 7.5,
+      "rotorMm": 246,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 32,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 60
+        },
+        {
+          "hMca": 23,
+          "qM3h": 58
+        },
+        {
+          "hMca": 24,
+          "qM3h": 54
+        },
+        {
+          "hMca": 25,
+          "qM3h": 50
+        },
+        {
+          "hMca": 26,
+          "qM3h": 46
+        },
+        {
+          "hMca": 27,
+          "qM3h": 42
+        },
+        {
+          "hMca": 28,
+          "qM3h": 40
+        },
+        {
+          "hMca": 29,
+          "qM3h": 34
+        },
+        {
+          "hMca": 30,
+          "qM3h": 30
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-080-050-250-1750-10-260",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-250 (1750 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 260,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 35,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 0.5,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Referência gráfica preliminar NPSH associada pelo tamanho, rotação e rotor; confirmar edição e curva atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 25,
+          "qM3h": 64
+        },
+        {
+          "hMca": 26,
+          "qM3h": 62
+        },
+        {
+          "hMca": 27,
+          "qM3h": 58
+        },
+        {
+          "hMca": 28,
+          "qM3h": 56
+        },
+        {
+          "hMca": 29,
+          "qM3h": 52
+        },
+        {
+          "hMca": 30,
+          "qM3h": 48
+        },
+        {
+          "hMca": 31,
+          "qM3h": 44
+        },
+        {
+          "hMca": 32,
+          "qM3h": 40
+        },
+        {
+          "hMca": 33,
+          "qM3h": 34
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "margemNpshInclusiva": true,
+      "referenciaNpshId": "ksb-megabloc-50-250-1750-260-ref"
+    },
+    {
+      "id": "ksb-megabloc-080-050-315-1750-10-270",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 080-050-315 (1750 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 270,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 36,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 60
+        },
+        {
+          "hMca": 27,
+          "qM3h": 59
+        },
+        {
+          "hMca": 28,
+          "qM3h": 58
+        },
+        {
+          "hMca": 29,
+          "qM3h": 55
+        },
+        {
+          "hMca": 30,
+          "qM3h": 53
+        },
+        {
+          "hMca": 31,
+          "qM3h": 50
+        },
+        {
+          "hMca": 32,
+          "qM3h": 46
+        },
+        {
+          "hMca": 33,
+          "qM3h": 42
+        },
+        {
+          "hMca": 34,
+          "qM3h": 40
+        },
+        {
+          "hMca": 35,
+          "qM3h": 35
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-250-1750-10-246",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-250 (1750 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 246,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 30,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 23,
+          "qM3h": 90
+        },
+        {
+          "hMca": 24,
+          "qM3h": 85
+        },
+        {
+          "hMca": 25,
+          "qM3h": 82
+        },
+        {
+          "hMca": 26,
+          "qM3h": 78
+        },
+        {
+          "hMca": 27,
+          "qM3h": 75
+        },
+        {
+          "hMca": 28,
+          "qM3h": 70
+        },
+        {
+          "hMca": 29,
+          "qM3h": 65
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-250-1750-12.5-260",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-250 (1750 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 260,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 33.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 25,
+          "qM3h": 98
+        },
+        {
+          "hMca": 26,
+          "qM3h": 95
+        },
+        {
+          "hMca": 27,
+          "qM3h": 92
+        },
+        {
+          "hMca": 28,
+          "qM3h": 87
+        },
+        {
+          "hMca": 29,
+          "qM3h": 85
+        },
+        {
+          "hMca": 30,
+          "qM3h": 80
+        },
+        {
+          "hMca": 31,
+          "qM3h": 75
+        },
+        {
+          "hMca": 32,
+          "qM3h": 70
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-315-1750-10-260",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-315 (1750 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 260,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 34,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 95
+        },
+        {
+          "hMca": 23,
+          "qM3h": 92.5
+        },
+        {
+          "hMca": 24,
+          "qM3h": 90
+        },
+        {
+          "hMca": 25,
+          "qM3h": 88
+        },
+        {
+          "hMca": 26,
+          "qM3h": 85
+        },
+        {
+          "hMca": 27,
+          "qM3h": 82.5
+        },
+        {
+          "hMca": 28,
+          "qM3h": 80
+        },
+        {
+          "hMca": 29,
+          "qM3h": 75
+        },
+        {
+          "hMca": 30,
+          "qM3h": 70
+        },
+        {
+          "hMca": 31,
+          "qM3h": 65
+        },
+        {
+          "hMca": 32,
+          "qM3h": 60
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-100-065-315-1750-12.5-270",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 100-065-315 (1750 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 270,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 35,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 4,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 24,
+          "qM3h": 98
+        },
+        {
+          "hMca": 25,
+          "qM3h": 96
+        },
+        {
+          "hMca": 26,
+          "qM3h": 94
+        },
+        {
+          "hMca": 27,
+          "qM3h": 92.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-080-250-1750-10-223",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-080-250 (1750 rpm)",
+      "potenciaCv": 10,
+      "rotorMm": 223,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 25,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 3,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 105
+        },
+        {
+          "hMca": 23,
+          "qM3h": 85
+        },
+        {
+          "hMca": 24,
+          "qM3h": 74
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "ksb-megabloc-125-080-250-1750-12.5-231",
+      "fabricante": "KSB",
+      "modelo": "Megabloc 125-080-250 (1750 rpm)",
+      "potenciaCv": 12.5,
+      "rotorMm": 231,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 27.5,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 5,
+      "bocalRecalquePol": 3,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 1750,
+      "polos": 4,
+      "fonte": {
+        "catalogo": "KSB Linha Housing",
+        "pagina": 20,
+        "paginas": [
+          20
+        ],
+        "condicao": "Tabela de seleção 60 Hz; altura máxima como referência preliminar de shut-off, confirmar com fabricante. Curva NPSH não associada."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 115
+        },
+        {
+          "hMca": 23,
+          "qM3h": 110
+        },
+        {
+          "hMca": 24,
+          "qM3h": 100
+        },
+        {
+          "hMca": 25,
+          "qM3h": 90
+        },
+        {
+          "hMca": 26,
+          "qM3h": 80
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    }
+  ]
+}

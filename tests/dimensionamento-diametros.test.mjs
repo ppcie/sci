@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calcularDiametros as calc,lerDiametros as ler} from '../src/lib/hidraulica/geometria.mjs';
+const ctx={schema:1,uf:'PA',estado:'preliminar',versaoMotor:'0.15.1',atividade:'Comércio',cnae:'',divisao:'C-2',tabela:'4C',metodo:'direto',ciMJm2:800,risco:'medio',areaM2:8000,alturaM:0,pavimentos:1,populacao:200,tipo:3,rtiM3:25,configuracoes:[{dn:40,mangueiraM:30,vazaoLmin:200,pressaoMca:40,expedicoes:'simples',vazaoDoisJatosLmin:400}],pendencias:[],observacao:'Dados preliminares',criadoEm:1000};
+const e={posicao:'inferior',indice:0,diametroS:75,diametroR:63,vazaoTipo5:null};
+const run=(p={},c=ctx)=>calc(c,{...e,...p});
+test('diâmetros sem alturas, exercício 04-08',()=>{const r=run();assert.ok(Math.abs(r.succao.velocidade-1.5090246456)<1e-6);assert.ok(Math.abs(r.recalque.velocidade-2.1386403708)<1e-6);assert.equal(r.succao.atende,true);assert.equal(r.recalque.atende,true);assert.equal(r.qLmin,400);assert.equal(r.pressaoMca,40);for(const k of ['hs','hr','hg'])assert.equal(k in r,false);});
+test('63 mm na sucção inferior ultrapassa 2 m/s',()=>assert.equal(run({diametroS:63}).succao.atende,false));
+test('63 mm na sucção superior atende limite preliminar de 3 m/s',()=>assert.equal(run({diametroS:63,posicao:'superior'}).succao.atende,true));
+test('mesmo piso: 2 m/s conservador sem Hs nulo imposto',()=>assert.equal(run({posicao:'nivel'}).succao.limite,2));
+test('sem posição reconhecida não aprova sucção',()=>assert.equal(run({posicao:''}).succao.atende,null));
+test('vazão ausente e diâmetros inválidos não aprovam',()=>{assert.equal(run({indice:-1}).recalque.atende,null);for(const d of [null,0,-1,NaN,Infinity,'75'])assert.equal(run({diametroS:d}).succao.atende,null);});
+test('limite recalque 5 m/s',()=>{assert.equal(run({diametroR:40}).recalque.atende,false);assert.equal(run().recalque.limite,5);});
+test('migração de sessão ignora alturas anteriores',()=>{const campos={indice:'0',diametroS:'75',diametroR:'63',vazaoTipo5:'',moduloHs:'3',moduloHr:'12',sentidoSucao:'abaixo'};const raw=JSON.stringify({schema:1,contexto:JSON.stringify(ctx),posicao:'inferior',campos});assert.deepEqual(ler(raw,ctx,'inferior'),{indice:'0',diametroS:'75',diametroR:'63',vazaoTipo5:''});assert.equal(ler(raw,ctx,'nivel'),null);assert.equal(ler(raw,{...ctx,criadoEm:1001},'inferior'),null);});
+test('sessão nova restaura apenas quatro campos',()=>{const campos={indice:'0',diametroS:'75',diametroR:'63',vazaoTipo5:''};const raw=JSON.stringify({schema:2,contexto:JSON.stringify(ctx),posicao:'inferior',campos});assert.deepEqual(ler(raw,ctx,'inferior'),campos);assert.equal(ler('{}',ctx,'inferior'),null);});
+test('tipo 5 continua exigindo cenário explícito',()=>{const c={...ctx,divisao:'I-3',tabela:'4I.3',ciMJm2:1500,risco:'alto',tipo:5,rtiM3:64,configuracoes:[{...ctx.configuracoes[0],dn:65,pressaoMca:60,vazaoLmin:600,vazaoDoisJatosLmin:null,expedicoes:'dupla'}]};assert.equal(run({},c).qLmin,null);assert.equal(run({vazaoTipo5:600},c).qLmin,600);});

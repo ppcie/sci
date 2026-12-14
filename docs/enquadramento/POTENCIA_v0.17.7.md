@@ -1,0 +1,3 @@
+# v0.17.7 — Potência da bomba
+
+A partir da v0.17.6 aprovada. Novo módulo puro, declaração TypeScript, testes e interface incremental. Reutiliza Q e Hman, sem arredondar. Rendimento da bomba em percentual; margem opcional, em branco = zero. Água 1000 kg/m³, g convencional 9,80665 m/s², 1 cv = 735,49875 W. Potência hidráulica, no eixo, de projeto e referência nominal ilustrativa; não corresponde a seleção de fabricante nem consumo elétrico. Sem referência se velocidade inadequada ou Hman não positiva. IT 03 Parte II C.1.13, C.2.15, C.2.16. Curvas, potência absorvida na faixa de operação e NPSH pendentes. Sem alterações nos motores anteriores. Próxima etapa NPSH.

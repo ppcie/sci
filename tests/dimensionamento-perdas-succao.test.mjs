@@ -1,0 +1,25 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {PECAS,comprimentoEquivalente,hazenWilliams,calcularSuccao,MATERIAIS,comprimentoTransicao} from '../src/lib/hidraulica/perdas-succao.mjs';
+const p=(id,qtd,le=null,fonte='')=>({id,qtd,le,fonte});
+const base={qLmin:400,tubo:{dn:80,di:77.92},material:'galvanizado',lr:5.5,pecas:[p('pe-crivo',1),p('gaveta',2),p('te-lateral',2),p('cotovelo-curto',1),p('reducao',1,.45,'Exercício')]};
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,`${a} != ${b}`);
+test('19 peças tabeladas em nove bitolas',()=>{for(const dn of [50,65,80,100,150,200,250,300,350])for(const peça of PECAS.slice(0,19))assert.ok(comprimentoEquivalente(dn,peça.id)>0);});
+test('valores da planilha, inclusive distinção dos cotovelos',()=>{assert.equal(comprimentoEquivalente(80,'cotovelo-longo'),1.6);assert.equal(comprimentoEquivalente(80,'cotovelo-medio'),2.1);assert.equal(comprimentoEquivalente(80,'cotovelo-curto'),2.5);assert.equal(comprimentoEquivalente(80,'pe-crivo'),20);assert.equal(comprimentoEquivalente(65,'pe-crivo'),17);});
+test('sem extrapolação para 16 polegadas ou redução',()=>{assert.equal(comprimentoEquivalente(400,'gaveta'),null);assert.equal(comprimentoEquivalente(80,'reducao'),null);});
+test('Eq 02 IT: Q L/min e D mm',()=>near(hazenWilliams(400,120,75),0.04145077937049635));
+test('exemplo: soma Le, Lt e parcelas',()=>{const r=calcularSuccao(base);near(r.le,34.36752);near(r.lt,39.86752);near(r.j,.0344152316200574);near(r.total,.0344152316200574*39.86752);near(r.total,r.distribuida+r.localizada);assert.equal(r.completo,true);});
+test('cotovelo longo real da planilha altera resultado do exercício',()=>{const r=calcularSuccao({...base,pecas:base.pecas.map(x=>x.id==='cotovelo-curto'?p('cotovelo-longo',1):x)});near(r.le,33.46752);});
+test('manual precisa de fonte e valor positivo',()=>{for(const x of [p('outra',1,.45,''),p('outra',1,0,'fonte'),p('outra',1,null,'fonte')])assert.equal(calcularSuccao({...base,pecas:[x]}).total,null);});
+test('quantidade precisa ser inteiro positivo',()=>{for(const qtd of [0,-1,1.5,null,Infinity])assert.equal(calcularSuccao({...base,pecas:[p('gaveta',qtd)]}).total,null);});
+test('16 polegadas requer valor manual',()=>{const b={...base,tubo:{dn:400,di:381}};assert.equal(calcularSuccao({...b,pecas:[p('gaveta',1)]}).total,null);assert.ok(calcularSuccao({...b,pecas:[p('gaveta',1,3,'fabricante')]}).total>0);});
+test('sem peças: zero localizado, sem confirmação manual',()=>{const r=calcularSuccao({...base,pecas:[]});assert.equal(r.le,0);assert.equal(r.localizada,0);assert.equal(r.completo,true);near(r.total,r.distribuida);});
+test('material, comprimento, vazão e tubo inválidos',()=>{for(const patch of [{material:''},{lr:0},{lr:null},{qLmin:null},{tubo:null},{qLmin:Infinity}])assert.equal(calcularSuccao({...base,...patch}).total,null);});
+test('C para aço molhado e galvanizado',()=>{assert.equal(MATERIAIS.length,2);for(const m of MATERIAIS)assert.equal(calcularSuccao({...base,material:m.id}).c,120);});
+test('bitola muda Le e diâmetro real muda J',()=>{const a=calcularSuccao(base);const b=calcularSuccao({...base,tubo:{dn:80,di:73.66}});near(a.le-b.le,6*(77.92-73.66)/1000);assert.ok(b.j>a.j);const c=calcularSuccao({...base,tubo:{dn:100,di:102.26}});assert.ok(c.le>a.le);});
+test('peça desconhecida não é aceita',()=>assert.equal(calcularSuccao({...base,pecas:[p('inventada',1,3,'fonte')]}).total,null));
+
+test('redução usa Di real e ignora valor manual anterior',()=>{const r=calcularSuccao({...base,pecas:[p('reducao',2,999,'antigo')]});near(r.linhas[0].le,.46752);near(r.le,.93504);assert.equal(r.linhas[0].manual,false);});
+test('redução também disponível para DN400 sem coeficiente tabelado',()=>{const r=calcularSuccao({...base,tubo:{dn:400,di:381},pecas:[p('reducao',1)]});near(r.le,2.286);assert.equal(r.completo,true);});
+test('ampliação preparada para recalque: utiliza exclusivamente Di de recalque',()=>{near(comprimentoTransicao('ampliacao',77.92,62.68),.75216);assert.equal(comprimentoTransicao('ampliacao',77.92,null),null);});
+test('transições rejeitam diâmetros inválidos e identificadores desconhecidos',()=>{for(const d of [null,undefined,0,-1,Infinity,NaN]){assert.equal(comprimentoTransicao('reducao',d,62.68),null);assert.equal(comprimentoTransicao('ampliacao',77.92,d),null);}assert.equal(comprimentoTransicao('outra',77.92,62.68),null);});
+test('ampliação na sucção continua manual; regra de recalque não usa Di da sucção',()=>{const a=calcularSuccao({...base,pecas:[p('ampliacao',1)]});assert.equal(a.total,null);assert.equal(a.linhas[0].manual,true);near(calcularSuccao({...base,pecas:[p('ampliacao',1,.8,'fabricante')]}).le,.8);});

@@ -1,0 +1,5319 @@
+{
+  "secao": [
+    {
+      "codigo": "A",
+      "descricao": "AGRICULTURA, PECUÁRIA, PRODUÇÃO FLORESTAL, PESCA E AQUICULTURA"
+    },
+    {
+      "codigo": "B",
+      "descricao": "INDÚSTRIAS EXTRATIVAS"
+    },
+    {
+      "codigo": "C",
+      "descricao": "INDÚSTRIAS DE TRANSFORMAÇÃO"
+    },
+    {
+      "codigo": "D",
+      "descricao": "ELETRICIDADE E GÁS"
+    },
+    {
+      "codigo": "E",
+      "descricao": "ÁGUA, ESGOTO, ATIVIDADES DE GESTÃO DE RESÍDUOS E DESCONTAMINAÇÃO"
+    },
+    {
+      "codigo": "F",
+      "descricao": "CONSTRUÇÃO"
+    },
+    {
+      "codigo": "G",
+      "descricao": "COMÉRCIO; REPARAÇÃO DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS"
+    },
+    {
+      "codigo": "H",
+      "descricao": "TRANSPORTE, ARMAZENAGEM E CORREIO"
+    },
+    {
+      "codigo": "I",
+      "descricao": "ALOJAMENTO E ALIMENTAÇÃO"
+    },
+    {
+      "codigo": "J",
+      "descricao": "INFORMAÇÃO E COMUNICAÇÃO"
+    },
+    {
+      "codigo": "K",
+      "descricao": "ATIVIDADES FINANCEIRAS, DE SEGUROS E SERVIÇOS RELACIONADOS"
+    },
+    {
+      "codigo": "L",
+      "descricao": "ATIVIDADES IMOBILIÁRIAS"
+    },
+    {
+      "codigo": "M",
+      "descricao": "ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS"
+    },
+    {
+      "codigo": "N",
+      "descricao": "ATIVIDADES ADMINISTRATIVAS E SERVIÇOS COMPLEMENTARES"
+    },
+    {
+      "codigo": "O",
+      "descricao": "ADMINISTRAÇÃO PÚBLICA, DEFESA E SEGURIDADE SOCIAL"
+    },
+    {
+      "codigo": "P",
+      "descricao": "EDUCAÇÃO"
+    },
+    {
+      "codigo": "Q",
+      "descricao": "SAÚDE HUMANA E SERVIÇOS SOCIAIS"
+    },
+    {
+      "codigo": "R",
+      "descricao": "ARTES, CULTURA, ESPORTE E RECREAÇÃO"
+    },
+    {
+      "codigo": "S",
+      "descricao": "OUTRAS ATIVIDADES DE SERVIÇOS"
+    },
+    {
+      "codigo": "T",
+      "descricao": "SERVIÇOS DOMÉSTICOS"
+    },
+    {
+      "codigo": "U",
+      "descricao": "ORGANISMOS INTERNACIONAIS E OUTRAS INSTITUIÇÕES EXTRATERRITORIAIS"
+    }
+  ],
+  "divisao": [
+    {
+      "codigo": "01",
+      "descricao": "AGRICULTURA, PECUÁRIA E SERVIÇOS RELACIONADOS",
+      "pai": "A"
+    },
+    {
+      "codigo": "02",
+      "descricao": "PRODUÇÃO FLORESTAL",
+      "pai": "A"
+    },
+    {
+      "codigo": "03",
+      "descricao": "PESCA E AQÜICULTURA",
+      "pai": "A"
+    },
+    {
+      "codigo": "05",
+      "descricao": "EXTRAÇÃO DE CARVÃO MINERAL",
+      "pai": "B"
+    },
+    {
+      "codigo": "06",
+      "descricao": "EXTRAÇÃO DE PETRÓLEO E GÁS NATURAL",
+      "pai": "B"
+    },
+    {
+      "codigo": "07",
+      "descricao": "EXTRAÇÃO DE MINERAIS METÁLICOS",
+      "pai": "B"
+    },
+    {
+      "codigo": "08",
+      "descricao": "EXTRAÇÃO DE MINERAIS NÃO METÁLICOS",
+      "pai": "B"
+    },
+    {
+      "codigo": "09",
+      "descricao": "ATIVIDADES DE APOIO À EXTRAÇÃO DE MINERAIS",
+      "pai": "B"
+    },
+    {
+      "codigo": "10",
+      "descricao": "FABRICAÇÃO DE PRODUTOS ALIMENTÍCIOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "11",
+      "descricao": "FABRICAÇÃO DE BEBIDAS",
+      "pai": "C"
+    },
+    {
+      "codigo": "12",
+      "descricao": "FABRICAÇÃO DE PRODUTOS DO FUMO",
+      "pai": "C"
+    },
+    {
+      "codigo": "13",
+      "descricao": "FABRICAÇÃO DE PRODUTOS TÊXTEIS",
+      "pai": "C"
+    },
+    {
+      "codigo": "14",
+      "descricao": "CONFECÇÃO DE ARTIGOS DO VESTUÁRIO E ACESSÓRIOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "15",
+      "descricao": "PREPARAÇÃO DE COUROS E FABRICAÇÃO DE ARTEFATOS DE COURO, ARTIGOS PARA VIAGEM E CALÇADOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "16",
+      "descricao": "FABRICAÇÃO DE PRODUTOS DE MADEIRA",
+      "pai": "C"
+    },
+    {
+      "codigo": "17",
+      "descricao": "FABRICAÇÃO DE CELULOSE, PAPEL E PRODUTOS DE PAPEL",
+      "pai": "C"
+    },
+    {
+      "codigo": "18",
+      "descricao": "IMPRESSÃO E REPRODUÇÃO DE GRAVAÇÕES",
+      "pai": "C"
+    },
+    {
+      "codigo": "19",
+      "descricao": "FABRICAÇÃO DE COQUE, DE PRODUTOS DERIVADOS DO PETRÓLEO E DE BIOCOMBUSTÍVEIS",
+      "pai": "C"
+    },
+    {
+      "codigo": "20",
+      "descricao": "FABRICAÇÃO DE PRODUTOS QUÍMICOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "21",
+      "descricao": "FABRICAÇÃO DE PRODUTOS FARMOQUÍMICOS E FARMACÊUTICOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "22",
+      "descricao": "FABRICAÇÃO DE PRODUTOS DE BORRACHA E DE MATERIAL PLÁSTICO",
+      "pai": "C"
+    },
+    {
+      "codigo": "23",
+      "descricao": "FABRICAÇÃO DE PRODUTOS DE MINERAIS NÃO METÁLICOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "24",
+      "descricao": "METALURGIA",
+      "pai": "C"
+    },
+    {
+      "codigo": "25",
+      "descricao": "FABRICAÇÃO DE PRODUTOS DE METAL, EXCETO MÁQUINAS\nE EQUIPAMENTOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "26",
+      "descricao": "FABRICAÇÃO DE EQUIPAMENTOS DE INFORMÁTICA, PRODUTOS ELETRÔNICOS E ÓPTICOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "27",
+      "descricao": "FABRICAÇÃO DE MÁQUINAS, APARELHOS E MATERIAIS ELÉTRICOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "28",
+      "descricao": "FABRICAÇÃO DE MÁQUINAS E EQUIPAMENTOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "29",
+      "descricao": "FABRICAÇÃO DE VEÍCULOS AUTOMOTORES, REBOQUES E CARROCERIAS",
+      "pai": "C"
+    },
+    {
+      "codigo": "30",
+      "descricao": "FABRICAÇÃO DE OUTROS EQUIPAMENTOS DE TRANSPORTE, EXCETO VEÍCULOS AUTOMOTORES",
+      "pai": "C"
+    },
+    {
+      "codigo": "31",
+      "descricao": "FABRICAÇÃO DE MÓVEIS",
+      "pai": "C"
+    },
+    {
+      "codigo": "32",
+      "descricao": "FABRICAÇÃO DE PRODUTOS DIVERSOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "33",
+      "descricao": "MANUTENÇÃO, REPARAÇÃO E INSTALAÇÃO DE MÁQUINAS E EQUIPAMENTOS",
+      "pai": "C"
+    },
+    {
+      "codigo": "35",
+      "descricao": "ELETRICIDADE, GÁS E OUTRAS UTILIDADES",
+      "pai": "D"
+    },
+    {
+      "codigo": "36",
+      "descricao": "CAPTAÇÃO, TRATAMENTO E DISTRIBUIÇÃO DE ÁGUA",
+      "pai": "E"
+    },
+    {
+      "codigo": "37",
+      "descricao": "ESGOTO E ATIVIDADES RELACIONADAS",
+      "pai": "E"
+    },
+    {
+      "codigo": "38",
+      "descricao": "COLETA, TRATAMENTO E DISPOSIÇÃO DE RESÍDUOS; RECUPERAÇÃO DE MATERIAIS",
+      "pai": "E"
+    },
+    {
+      "codigo": "39",
+      "descricao": "DESCONTAMINAÇÃO E OUTROS SERVIÇOS DE GESTÃO DE RESÍDUOS",
+      "pai": "E"
+    },
+    {
+      "codigo": "41",
+      "descricao": "CONSTRUÇÃO DE EDIFÍCIOS",
+      "pai": "F"
+    },
+    {
+      "codigo": "42",
+      "descricao": "OBRAS DE INFRAESTRUTURA",
+      "pai": "F"
+    },
+    {
+      "codigo": "43",
+      "descricao": "SERVIÇOS ESPECIALIZADOS PARA CONSTRUÇÃO",
+      "pai": "F"
+    },
+    {
+      "codigo": "45",
+      "descricao": "COMÉRCIO E REPARAÇÃO DE VEÍCULOS AUTOMOTORES E MOTOCICLETAS",
+      "pai": "G"
+    },
+    {
+      "codigo": "46",
+      "descricao": "COMÉRCIO POR ATACADO, EXCETO VEÍCULOS AUTOMOTORES E MOTOCICLETAS",
+      "pai": "G"
+    },
+    {
+      "codigo": "47",
+      "descricao": "COMÉRCIO VAREJISTA",
+      "pai": "G"
+    },
+    {
+      "codigo": "49",
+      "descricao": "TRANSPORTE TERRESTRE",
+      "pai": "H"
+    },
+    {
+      "codigo": "50",
+      "descricao": "TRANSPORTE AQUAVIÁRIO",
+      "pai": "H"
+    },
+    {
+      "codigo": "51",
+      "descricao": "TRANSPORTE AÉREO",
+      "pai": "H"
+    },
+    {
+      "codigo": "52",
+      "descricao": "ARMAZENAMENTO E ATIVIDADES AUXILIARES DOS TRANSPORTES",
+      "pai": "H"
+    },
+    {
+      "codigo": "53",
+      "descricao": "CORREIO E OUTRAS ATIVIDADES DE ENTREGA",
+      "pai": "H"
+    },
+    {
+      "codigo": "55",
+      "descricao": "ALOJAMENTO",
+      "pai": "I"
+    },
+    {
+      "codigo": "56",
+      "descricao": "ALIMENTAÇÃO",
+      "pai": "I"
+    },
+    {
+      "codigo": "58",
+      "descricao": "EDIÇÃO E EDIÇÃO INTEGRADA À IMPRESSÃO",
+      "pai": "J"
+    },
+    {
+      "codigo": "59",
+      "descricao": "ATIVIDADES CINEMATOGRÁFICAS, PRODUÇÃO DE VÍDEOS E DE PROGRAMAS DE TELEVISÃO; GRAVAÇÃO DE SOM E EDIÇÃO DE MÚSICA",
+      "pai": "J"
+    },
+    {
+      "codigo": "60",
+      "descricao": "ATIVIDADES DE RÁDIO E DE TELEVISÃO",
+      "pai": "J"
+    },
+    {
+      "codigo": "61",
+      "descricao": "TELECOMUNICAÇÕES",
+      "pai": "J"
+    },
+    {
+      "codigo": "62",
+      "descricao": "ATIVIDADES DOS SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO",
+      "pai": "J"
+    },
+    {
+      "codigo": "63",
+      "descricao": "ATIVIDADES DE PRESTAÇÃO DE SERVIÇOS DE INFORMAÇÃO",
+      "pai": "J"
+    },
+    {
+      "codigo": "64",
+      "descricao": "ATIVIDADES DE SERVIÇOS FINANCEIROS",
+      "pai": "K"
+    },
+    {
+      "codigo": "65",
+      "descricao": "SEGUROS, RESSEGUROS, PREVIDÊNCIA COMPLEMENTAR E PLANOS DE SAÚDE",
+      "pai": "K"
+    },
+    {
+      "codigo": "66",
+      "descricao": "ATIVIDADES AUXILIARES DOS SERVIÇOS FINANCEIROS, SEGUROS, PREVIDÊNCIA COMPLEMENTAR E PLANOS DE SAÚDE",
+      "pai": "K"
+    },
+    {
+      "codigo": "68",
+      "descricao": "ATIVIDADES IMOBILIÁRIAS",
+      "pai": "L"
+    },
+    {
+      "codigo": "69",
+      "descricao": "ATIVIDADES JURÍDICAS, DE CONTABILIDADE E DE AUDITORIA",
+      "pai": "M"
+    },
+    {
+      "codigo": "70",
+      "descricao": "ATIVIDADES DE SEDES DE EMPRESAS E DE CONSULTORIA EM GESTÃO EMPRESARIAL",
+      "pai": "M"
+    },
+    {
+      "codigo": "71",
+      "descricao": "SERVIÇOS DE ARQUITETURA E ENGENHARIA; TESTES E ANÁLISES TÉCNICAS",
+      "pai": "M"
+    },
+    {
+      "codigo": "72",
+      "descricao": "PESQUISA E DESENVOLVIMENTO CIENTÍFICO",
+      "pai": "M"
+    },
+    {
+      "codigo": "73",
+      "descricao": "PUBLICIDADE E PESQUISA DE MERCADO",
+      "pai": "M"
+    },
+    {
+      "codigo": "74",
+      "descricao": "OUTRAS ATIVIDADES PROFISSIONAIS, CIENTÍFICAS E TÉCNICAS",
+      "pai": "M"
+    },
+    {
+      "codigo": "75",
+      "descricao": "ATIVIDADES VETERINÁRIAS",
+      "pai": "M"
+    },
+    {
+      "codigo": "77",
+      "descricao": "ALUGUÉIS NÃO IMOBILIÁRIOS E GESTÃO DE ATIVOS INTANGÍVEIS NÃO FINANCEIROS",
+      "pai": "N"
+    },
+    {
+      "codigo": "78",
+      "descricao": "SELEÇÃO, AGENCIAMENTO E LOCAÇÃO DE MÃO DE OBRA",
+      "pai": "N"
+    },
+    {
+      "codigo": "79",
+      "descricao": "AGÊNCIAS DE VIAGENS, OPERADORES TURÍSTICOS E SERVIÇOS DE RESERVAS",
+      "pai": "N"
+    },
+    {
+      "codigo": "80",
+      "descricao": "ATIVIDADES DE VIGILÂNCIA, SEGURANÇA E INVESTIGAÇÃO",
+      "pai": "N"
+    },
+    {
+      "codigo": "81",
+      "descricao": "SERVIÇOS PARA EDIFÍCIOS E ATIVIDADES PAISAGÍSTICAS",
+      "pai": "N"
+    },
+    {
+      "codigo": "82",
+      "descricao": "SERVIÇOS DE ESCRITÓRIO, DE APOIO ADMINISTRATIVO E OUTROS SERVIÇOS PRESTADOS PRINCIPALMENTE ÀS\nEMPRESAS",
+      "pai": "N"
+    },
+    {
+      "codigo": "84",
+      "descricao": "ADMINISTRAÇÃO PÚBLICA, DEFESA E SEGURIDADE SOCIAL",
+      "pai": "O"
+    },
+    {
+      "codigo": "85",
+      "descricao": "EDUCAÇÃO",
+      "pai": "P"
+    },
+    {
+      "codigo": "86",
+      "descricao": "ATIVIDADES DE ATENÇÃO À SAÚDE HUMANA",
+      "pai": "Q"
+    },
+    {
+      "codigo": "87",
+      "descricao": "ATIVIDADES DE ATENÇÃO À SAÚDE HUMANA INTEGRADAS COM ASSISTÊNCIA SOCIAL, PRESTADAS EM RESIDÊNCIAS COLETIVAS E PARTICULARES",
+      "pai": "Q"
+    },
+    {
+      "codigo": "88",
+      "descricao": "SERVIÇOS DE ASSISTÊNCIA SOCIAL SEM ALOJAMENTO",
+      "pai": "Q"
+    },
+    {
+      "codigo": "90",
+      "descricao": "ATIVIDADES ARTÍSTICAS, CRIATIVAS E DE ESPETÁCULOS",
+      "pai": "R"
+    },
+    {
+      "codigo": "91",
+      "descricao": "ATIVIDADES LIGADAS AO PATRIMÔNIO CULTURAL E AMBIENTAL",
+      "pai": "R"
+    },
+    {
+      "codigo": "92",
+      "descricao": "ATIVIDADES DE EXPLORAÇÃO DE JOGOS DE AZAR E\nAPOSTAS",
+      "pai": "R"
+    },
+    {
+      "codigo": "93",
+      "descricao": "ATIVIDADES ESPORTIVAS E DE RECREAÇÃO E LAZER",
+      "pai": "R"
+    },
+    {
+      "codigo": "94",
+      "descricao": "ATIVIDADES DE ORGANIZAÇÕES ASSOCIATIVAS",
+      "pai": "S"
+    },
+    {
+      "codigo": "95",
+      "descricao": "REPARAÇÃO E MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA E COMUNICAÇÃO E DE OBJETOS PESSOAIS E DOMÉSTICOS",
+      "pai": "S"
+    },
+    {
+      "codigo": "96",
+      "descricao": "OUTRAS ATIVIDADES DE SERVIÇOS PESSOAIS",
+      "pai": "S"
+    },
+    {
+      "codigo": "97",
+      "descricao": "SERVIÇOS DOMÉSTICOS",
+      "pai": "T"
+    },
+    {
+      "codigo": "99",
+      "descricao": "ORGANISMOS INTERNACIONAIS E OUTRAS INSTITUIÇÕES EXTRATERRITORIAIS",
+      "pai": "U"
+    }
+  ],
+  "grupo": [
+    {
+      "codigo": "01.1",
+      "descricao": "Produção de lavouras temporárias",
+      "pai": "01"
+    },
+    {
+      "codigo": "01.2",
+      "descricao": "Horticultura e floricultura",
+      "pai": "01"
+    },
+    {
+      "codigo": "01.3",
+      "descricao": "Produção de lavouras permanentes",
+      "pai": "01"
+    },
+    {
+      "codigo": "01.4",
+      "descricao": "Produção de sementes e mudas certificadas",
+      "pai": "01"
+    },
+    {
+      "codigo": "01.5",
+      "descricao": "Pecuária",
+      "pai": "01"
+    },
+    {
+      "codigo": "01.6",
+      "descricao": "Atividades de apoio à agricultura e à pecuária; atividades de\npós-colheita",
+      "pai": "01"
+    },
+    {
+      "codigo": "01.7",
+      "descricao": "Caça e serviços relacionados",
+      "pai": "01"
+    },
+    {
+      "codigo": "02.1",
+      "descricao": "Produção florestal - florestas plantadas",
+      "pai": "02"
+    },
+    {
+      "codigo": "02.2",
+      "descricao": "Produção florestal - florestas nativas",
+      "pai": "02"
+    },
+    {
+      "codigo": "02.3",
+      "descricao": "Atividades de apoio à produção florestal",
+      "pai": "02"
+    },
+    {
+      "codigo": "03.1",
+      "descricao": "Pesca",
+      "pai": "03"
+    },
+    {
+      "codigo": "03.2",
+      "descricao": "Aquicultura",
+      "pai": "03"
+    },
+    {
+      "codigo": "05.0",
+      "descricao": "Extração de carvão mineral",
+      "pai": "05"
+    },
+    {
+      "codigo": "06.0",
+      "descricao": "Extração de petróleo e gás natural",
+      "pai": "06"
+    },
+    {
+      "codigo": "07.1",
+      "descricao": "Extração de minério de ferro",
+      "pai": "07"
+    },
+    {
+      "codigo": "07.2",
+      "descricao": "Extração de minerais metálicos não ferrosos",
+      "pai": "07"
+    },
+    {
+      "codigo": "08.1",
+      "descricao": "Extração de pedra, areia e argila",
+      "pai": "08"
+    },
+    {
+      "codigo": "08.9",
+      "descricao": "Extração de outros minerais não metálicos",
+      "pai": "08"
+    },
+    {
+      "codigo": "09.1",
+      "descricao": "Atividades de apoio à extração de petróleo e gás natural",
+      "pai": "09"
+    },
+    {
+      "codigo": "09.9",
+      "descricao": "Atividades de apoio à extração de minerais, exceto petróleo e gás natural",
+      "pai": "09"
+    },
+    {
+      "codigo": "10.1",
+      "descricao": "Abate e fabricação de produtos de carne",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.2",
+      "descricao": "Preservação do pescado e fabricação de produtos do pescado",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.3",
+      "descricao": "Fabricação de conservas de frutas, legumes e outros vegetais",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.4",
+      "descricao": "Fabricação de óleos e gorduras vegetais e animais",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.5",
+      "descricao": "Laticínios",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.6",
+      "descricao": "Moagem, fabricação de produtos amiláceos e de alimentos para animais",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.7",
+      "descricao": "Fabricação e refino de açúcar",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.8",
+      "descricao": "Torrefação e moagem de café",
+      "pai": "10"
+    },
+    {
+      "codigo": "10.9",
+      "descricao": "Fabricação de outros produtos alimentícios",
+      "pai": "10"
+    },
+    {
+      "codigo": "11.1",
+      "descricao": "Fabricação de bebidas alcoólicas",
+      "pai": "11"
+    },
+    {
+      "codigo": "11.2",
+      "descricao": "Fabricação de bebidas não alcoólicas",
+      "pai": "11"
+    },
+    {
+      "codigo": "12.1",
+      "descricao": "Processamento industrial do fumo",
+      "pai": "12"
+    },
+    {
+      "codigo": "12.2",
+      "descricao": "Fabricação de produtos do fumo",
+      "pai": "12"
+    },
+    {
+      "codigo": "13.1",
+      "descricao": "Preparação e fiação de fibras têxteis",
+      "pai": "13"
+    },
+    {
+      "codigo": "13.2",
+      "descricao": "Tecelagem, exceto malha",
+      "pai": "13"
+    },
+    {
+      "codigo": "13.3",
+      "descricao": "Fabricação de tecidos de malha",
+      "pai": "13"
+    },
+    {
+      "codigo": "13.4",
+      "descricao": "Acabamentos em fios, tecidos e artefatos têxteis",
+      "pai": "13"
+    },
+    {
+      "codigo": "13.5",
+      "descricao": "Fabricação de artefatos têxteis, exceto vestuário",
+      "pai": "13"
+    },
+    {
+      "codigo": "14.1",
+      "descricao": "Confecção de artigos do vestuário e acessórios",
+      "pai": "14"
+    },
+    {
+      "codigo": "14.2",
+      "descricao": "Fabricação de artigos de malharia e tricotagem",
+      "pai": "14"
+    },
+    {
+      "codigo": "15.1",
+      "descricao": "Curtimento e outras preparações de couro",
+      "pai": "15"
+    },
+    {
+      "codigo": "15.2",
+      "descricao": "Fabricação de artigos para viagem e de artefatos diversos de couro",
+      "pai": "15"
+    },
+    {
+      "codigo": "15.3",
+      "descricao": "Fabricação de calçados",
+      "pai": "15"
+    },
+    {
+      "codigo": "15.4",
+      "descricao": "Fabricação de partes para calçados, de qualquer material",
+      "pai": "15"
+    },
+    {
+      "codigo": "16.1",
+      "descricao": "Desdobramento de madeira",
+      "pai": "16"
+    },
+    {
+      "codigo": "16.2",
+      "descricao": "Fabricação de produtos de madeira, cortiça e material trançado, exceto móveis",
+      "pai": "16"
+    },
+    {
+      "codigo": "17.1",
+      "descricao": "Fabricação de celulose e outras pastas para a fabricação de papel",
+      "pai": "17"
+    },
+    {
+      "codigo": "17.2",
+      "descricao": "Fabricação de papel, cartolina e papel-cartão",
+      "pai": "17"
+    },
+    {
+      "codigo": "17.3",
+      "descricao": "Fabricação de embalagens de papel, cartolina, papel-cartão e papelão ondulado",
+      "pai": "17"
+    },
+    {
+      "codigo": "17.4",
+      "descricao": "Fabricação de produtos diversos de papel, cartolina, papel-cartão e papelão ondulado",
+      "pai": "17"
+    },
+    {
+      "codigo": "18.1",
+      "descricao": "Atividade de impressão",
+      "pai": "18"
+    },
+    {
+      "codigo": "18.2",
+      "descricao": "Serviços de pré-impressão e acabamentos gráficos",
+      "pai": "18"
+    },
+    {
+      "codigo": "18.3",
+      "descricao": "Reprodução de materiais gravados em qualquer suporte",
+      "pai": "18"
+    },
+    {
+      "codigo": "19.1",
+      "descricao": "Coquerias",
+      "pai": "19"
+    },
+    {
+      "codigo": "19.2",
+      "descricao": "Fabricação de produtos derivados do petróleo",
+      "pai": "19"
+    },
+    {
+      "codigo": "19.3",
+      "descricao": "Fabricação de biocombustíveis",
+      "pai": "19"
+    },
+    {
+      "codigo": "20.1",
+      "descricao": "Fabricação de produtos químicos inorgânicos",
+      "pai": "20"
+    },
+    {
+      "codigo": "20.2",
+      "descricao": "Fabricação de produtos químicos orgânicos",
+      "pai": "20"
+    },
+    {
+      "codigo": "20.3",
+      "descricao": "Fabricação de resinas e elastômeros",
+      "pai": "20"
+    },
+    {
+      "codigo": "20.4",
+      "descricao": "Fabricação de fibras artificiais e sintéticas",
+      "pai": "20"
+    },
+    {
+      "codigo": "20.5",
+      "descricao": "Fabricação de defensivos agrícolas e desinfestantes domissanitários",
+      "pai": "20"
+    },
+    {
+      "codigo": "20.6",
+      "descricao": "Fabricação de sabões, detergentes, produtos de limpeza, cosméticos, produtos de perfumaria e de higiene pessoal",
+      "pai": "20"
+    },
+    {
+      "codigo": "20.7",
+      "descricao": "Fabricação de tintas, vernizes, esmaltes, lacas e produtos afins",
+      "pai": "20"
+    },
+    {
+      "codigo": "20.9",
+      "descricao": "Fabricação de produtos e preparados químicos diversos",
+      "pai": "20"
+    },
+    {
+      "codigo": "21.1",
+      "descricao": "Fabricação de produtos farmoquímicos",
+      "pai": "21"
+    },
+    {
+      "codigo": "21.2",
+      "descricao": "Fabricação de produtos farmacêuticos",
+      "pai": "21"
+    },
+    {
+      "codigo": "22.1",
+      "descricao": "Fabricação de produtos de borracha",
+      "pai": "22"
+    },
+    {
+      "codigo": "22.2",
+      "descricao": "Fabricação de produtos de material plástico",
+      "pai": "22"
+    },
+    {
+      "codigo": "23.1",
+      "descricao": "Fabricação de vidro e de produtos do vidro",
+      "pai": "23"
+    },
+    {
+      "codigo": "23.2",
+      "descricao": "Fabricação de cimento",
+      "pai": "23"
+    },
+    {
+      "codigo": "23.3",
+      "descricao": "Fabricação de artefatos de concreto, cimento, fibrocimento, gesso e materiais semelhantes",
+      "pai": "23"
+    },
+    {
+      "codigo": "23.4",
+      "descricao": "Fabricação de produtos cerâmicos",
+      "pai": "23"
+    },
+    {
+      "codigo": "23.9",
+      "descricao": "Aparelhamento de pedras e fabricação de outros produtos de minerais não metálicos",
+      "pai": "23"
+    },
+    {
+      "codigo": "24.1",
+      "descricao": "Produção de ferro-gusa e de ferroligas",
+      "pai": "24"
+    },
+    {
+      "codigo": "24.2",
+      "descricao": "Siderurgia",
+      "pai": "24"
+    },
+    {
+      "codigo": "24.3",
+      "descricao": "Produção de tubos de aço, exceto tubos sem costura",
+      "pai": "24"
+    },
+    {
+      "codigo": "24.4",
+      "descricao": "Metalurgia dos metais não ferrosos",
+      "pai": "24"
+    },
+    {
+      "codigo": "24.5",
+      "descricao": "Fundição",
+      "pai": "24"
+    },
+    {
+      "codigo": "25.1",
+      "descricao": "Fabricação de estruturas metálicas e obras de caldeiraria\npesada",
+      "pai": "25"
+    },
+    {
+      "codigo": "25.2",
+      "descricao": "Fabricação de tanques, reservatórios metálicos e caldeiras",
+      "pai": "25"
+    },
+    {
+      "codigo": "25.3",
+      "descricao": "Forjaria, estamparia, metalurgia do pó e serviços de tratamento de metais",
+      "pai": "25"
+    },
+    {
+      "codigo": "25.4",
+      "descricao": "Fabricação de artigos de cutelaria, de serralheria e ferramentas",
+      "pai": "25"
+    },
+    {
+      "codigo": "25.5",
+      "descricao": "Fabricação de equipamento bélico pesado, armas e munições",
+      "pai": "25"
+    },
+    {
+      "codigo": "25.9",
+      "descricao": "Fabricação de produtos de metal não especificados anteriormente",
+      "pai": "25"
+    },
+    {
+      "codigo": "26.1",
+      "descricao": "Fabricação de componentes eletrônicos",
+      "pai": "26"
+    },
+    {
+      "codigo": "26.2",
+      "descricao": "Fabricação de equipamentos de informática e periféricos",
+      "pai": "26"
+    },
+    {
+      "codigo": "26.3",
+      "descricao": "Fabricação de equipamentos de comunicação",
+      "pai": "26"
+    },
+    {
+      "codigo": "26.4",
+      "descricao": "Fabricação de aparelhos de recepção, reprodução, gravação e amplificação de áudio e vídeo",
+      "pai": "26"
+    },
+    {
+      "codigo": "26.5",
+      "descricao": "Fabricação de aparelhos e instrumentos de medida, teste e controle; cronômetros e relógios",
+      "pai": "26"
+    },
+    {
+      "codigo": "26.6",
+      "descricao": "Fabricação de aparelhos eletromédicos e eletroterapêuticos e equipamentos de irradiação",
+      "pai": "26"
+    },
+    {
+      "codigo": "26.7",
+      "descricao": "Fabricação de equipamentos e instrumentos ópticos, fotográficos e cinematográficos",
+      "pai": "26"
+    },
+    {
+      "codigo": "26.8",
+      "descricao": "Fabricação de mídias virgens, magnéticas e ópticas",
+      "pai": "26"
+    },
+    {
+      "codigo": "27.1",
+      "descricao": "Fabricação de geradores, transformadores e motores elétricos",
+      "pai": "27"
+    },
+    {
+      "codigo": "27.2",
+      "descricao": "Fabricação de pilhas, baterias e acumuladores elétricos",
+      "pai": "27"
+    },
+    {
+      "codigo": "27.3",
+      "descricao": "Fabricação de equipamentos para distribuição e controle de energia elétrica",
+      "pai": "27"
+    },
+    {
+      "codigo": "27.4",
+      "descricao": "Fabricação de lâmpadas e outros equipamentos de iluminação",
+      "pai": "27"
+    },
+    {
+      "codigo": "27.5",
+      "descricao": "Fabricação de eletrodomésticos",
+      "pai": "27"
+    },
+    {
+      "codigo": "27.9",
+      "descricao": "Fabricação de equipamentos e aparelhos elétricos não especificados anteriormente",
+      "pai": "27"
+    },
+    {
+      "codigo": "28.1",
+      "descricao": "Fabricação de motores, bombas, compressores e equipamentos de transmissão",
+      "pai": "28"
+    },
+    {
+      "codigo": "28.2",
+      "descricao": "Fabricação de máquinas e equipamentos de uso geral",
+      "pai": "28"
+    },
+    {
+      "codigo": "28.3",
+      "descricao": "Fabricação de tratores e de máquinas e equipamentos para a agricultura e pecuária",
+      "pai": "28"
+    },
+    {
+      "codigo": "28.4",
+      "descricao": "Fabricação de máquinas-ferramenta",
+      "pai": "28"
+    },
+    {
+      "codigo": "28.5",
+      "descricao": "Fabricação de máquinas e equipamentos de uso na extração mineral e na construção",
+      "pai": "28"
+    },
+    {
+      "codigo": "28.6",
+      "descricao": "Fabricação de máquinas e equipamentos de uso industrial específico",
+      "pai": "28"
+    },
+    {
+      "codigo": "29.1",
+      "descricao": "Fabricação de automóveis, camionetas e utilitários",
+      "pai": "29"
+    },
+    {
+      "codigo": "29.2",
+      "descricao": "Fabricação de caminhões e ônibus",
+      "pai": "29"
+    },
+    {
+      "codigo": "29.3",
+      "descricao": "Fabricação de cabines, carrocerias e reboques para veículos automotores",
+      "pai": "29"
+    },
+    {
+      "codigo": "29.4",
+      "descricao": "Fabricação de peças e acessórios para veículos automotores",
+      "pai": "29"
+    },
+    {
+      "codigo": "29.5",
+      "descricao": "Recondicionamento e recuperação de motores para veículos automotores",
+      "pai": "29"
+    },
+    {
+      "codigo": "30.1",
+      "descricao": "Construção de embarcações",
+      "pai": "30"
+    },
+    {
+      "codigo": "30.3",
+      "descricao": "Fabricação de veículos ferroviários",
+      "pai": "30"
+    },
+    {
+      "codigo": "30.4",
+      "descricao": "Fabricação de aeronaves",
+      "pai": "30"
+    },
+    {
+      "codigo": "30.5",
+      "descricao": "Fabricação de veículos militares de combate",
+      "pai": "30"
+    },
+    {
+      "codigo": "30.9",
+      "descricao": "Fabricação de equipamentos de transporte não especificados anteriormente",
+      "pai": "30"
+    },
+    {
+      "codigo": "31.0",
+      "descricao": "Fabricação de móveis",
+      "pai": "31"
+    },
+    {
+      "codigo": "32.1",
+      "descricao": "Fabricação de artigos de joalheria, bijuteria e semelhantes",
+      "pai": "32"
+    },
+    {
+      "codigo": "32.2",
+      "descricao": "Fabricação de instrumentos musicais",
+      "pai": "32"
+    },
+    {
+      "codigo": "32.3",
+      "descricao": "Fabricação de artefatos para pesca e esporte",
+      "pai": "32"
+    },
+    {
+      "codigo": "32.4",
+      "descricao": "Fabricação de brinquedos e jogos recreativos",
+      "pai": "32"
+    },
+    {
+      "codigo": "32.5",
+      "descricao": "Fabricação de instrumentos e materiais para uso médico e odontológico e de artigos ópticos",
+      "pai": "32"
+    },
+    {
+      "codigo": "32.9",
+      "descricao": "Fabricação de produtos diversos",
+      "pai": "32"
+    },
+    {
+      "codigo": "33.1",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos",
+      "pai": "33"
+    },
+    {
+      "codigo": "33.2",
+      "descricao": "Instalação de máquinas e equipamentos",
+      "pai": "33"
+    },
+    {
+      "codigo": "35.1",
+      "descricao": "Geração, transmissão e distribuição de energia elétrica",
+      "pai": "35"
+    },
+    {
+      "codigo": "35.2",
+      "descricao": "Produção e distribuição de combustíveis gasosos por redes urbanas",
+      "pai": "35"
+    },
+    {
+      "codigo": "35.3",
+      "descricao": "Produção e distribuição de vapor, água quente e ar\ncondicionado",
+      "pai": "35"
+    },
+    {
+      "codigo": "36.0",
+      "descricao": "Captação, tratamento e distribuição de água",
+      "pai": "36"
+    },
+    {
+      "codigo": "37.0",
+      "descricao": "Esgoto e atividades relacionadas",
+      "pai": "37"
+    },
+    {
+      "codigo": "38.1",
+      "descricao": "Coleta de resíduos",
+      "pai": "38"
+    },
+    {
+      "codigo": "38.2",
+      "descricao": "Tratamento e disposição de resíduos",
+      "pai": "38"
+    },
+    {
+      "codigo": "38.3",
+      "descricao": "Recuperação de materiais",
+      "pai": "38"
+    },
+    {
+      "codigo": "39.0",
+      "descricao": "Descontaminação e outros serviços de gestão de resíduos",
+      "pai": "39"
+    },
+    {
+      "codigo": "41.1",
+      "descricao": "Incorporação de empreendimentos imobiliários",
+      "pai": "41"
+    },
+    {
+      "codigo": "41.2",
+      "descricao": "Construção de edifícios",
+      "pai": "41"
+    },
+    {
+      "codigo": "42.1",
+      "descricao": "Construção de rodovias, ferrovias, obras urbanas e obras-de-arte especiais",
+      "pai": "42"
+    },
+    {
+      "codigo": "42.2",
+      "descricao": "Obras de infraestrutura para energia elétrica, telecomunicações, água, esgoto e transporte por dutos",
+      "pai": "42"
+    },
+    {
+      "codigo": "42.9",
+      "descricao": "Construção de outras obras de infraestrutura",
+      "pai": "42"
+    },
+    {
+      "codigo": "43.1",
+      "descricao": "Demolição e preparação do terreno",
+      "pai": "43"
+    },
+    {
+      "codigo": "43.2",
+      "descricao": "Instalações elétricas, hidráulicas e outras instalações em construções",
+      "pai": "43"
+    },
+    {
+      "codigo": "43.3",
+      "descricao": "Obras de acabamento",
+      "pai": "43"
+    },
+    {
+      "codigo": "43.9",
+      "descricao": "Outros serviços especializados para construção",
+      "pai": "43"
+    },
+    {
+      "codigo": "45.1",
+      "descricao": "Comércio de veículos automotores",
+      "pai": "45"
+    },
+    {
+      "codigo": "45.2",
+      "descricao": "Manutenção e reparação de veículos automotores",
+      "pai": "45"
+    },
+    {
+      "codigo": "45.3",
+      "descricao": "Comércio de peças e acessórios para veículos automotores",
+      "pai": "45"
+    },
+    {
+      "codigo": "45.4",
+      "descricao": "Comércio, manutenção e reparação de motocicletas, peças e acessórios",
+      "pai": "45"
+    },
+    {
+      "codigo": "46.1",
+      "descricao": "Representantes comerciais e agentes do comércio, exceto de veículos automotores e motocicletas",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.2",
+      "descricao": "Comércio atacadista de matérias-primas agrícolas e animais vivos",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.3",
+      "descricao": "Comércio atacadista especializado em produtos alimentícios, bebidas e fumo",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.4",
+      "descricao": "Comércio atacadista de produtos de consumo não alimentar",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.5",
+      "descricao": "Comércio atacadista de equipamentos e produtos de tecnologias de informação e comunicação",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.6",
+      "descricao": "Comércio atacadista de máquinas, aparelhos e equipamentos, exceto de tecnologias de informação e comunicação",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.7",
+      "descricao": "Comércio atacadista de madeira, ferragens, ferramentas, material elétrico e material de construção",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.8",
+      "descricao": "Comércio atacadista especializado em outros produtos",
+      "pai": "46"
+    },
+    {
+      "codigo": "46.9",
+      "descricao": "Comércio atacadista não especializado",
+      "pai": "46"
+    },
+    {
+      "codigo": "47.1",
+      "descricao": "Comércio varejista não especializado",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.2",
+      "descricao": "Comércio varejista de produtos alimentícios, bebidas e fumo",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.3",
+      "descricao": "Comércio varejista de combustíveis para veículos automotores",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.4",
+      "descricao": "Comércio varejista de material de construção",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.5",
+      "descricao": "Comércio varejista de equipamentos de informática e comunicação; equipamentos e artigos de uso doméstico",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.6",
+      "descricao": "Comércio varejista de artigos culturais, recreativos e esportivos",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.7",
+      "descricao": "Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.8",
+      "descricao": "Comércio varejista de produtos novos não especificados anteriormente e de produtos usados",
+      "pai": "47"
+    },
+    {
+      "codigo": "47.9",
+      "descricao": "Comércio ambulante e outros tipos de comércio varejista",
+      "pai": "47"
+    },
+    {
+      "codigo": "49.1",
+      "descricao": "Transporte ferroviário e metroferroviário",
+      "pai": "49"
+    },
+    {
+      "codigo": "49.2",
+      "descricao": "Transporte rodoviário de passageiros",
+      "pai": "49"
+    },
+    {
+      "codigo": "49.3",
+      "descricao": "Transporte rodoviário de carga",
+      "pai": "49"
+    },
+    {
+      "codigo": "49.4",
+      "descricao": "Transporte dutoviário",
+      "pai": "49"
+    },
+    {
+      "codigo": "49.5",
+      "descricao": "Trens turísticos, teleféricos e similares",
+      "pai": "49"
+    },
+    {
+      "codigo": "50.1",
+      "descricao": "Transporte marítimo de cabotagem e longo curso",
+      "pai": "50"
+    },
+    {
+      "codigo": "50.2",
+      "descricao": "Transporte por navegação interior",
+      "pai": "50"
+    },
+    {
+      "codigo": "50.3",
+      "descricao": "Navegação de apoio",
+      "pai": "50"
+    },
+    {
+      "codigo": "50.9",
+      "descricao": "Outros transportes aquaviários",
+      "pai": "50"
+    },
+    {
+      "codigo": "51.1",
+      "descricao": "Transporte aéreo de passageiros",
+      "pai": "51"
+    },
+    {
+      "codigo": "51.2",
+      "descricao": "Transporte aéreo de carga",
+      "pai": "51"
+    },
+    {
+      "codigo": "51.3",
+      "descricao": "Transporte espacial",
+      "pai": "51"
+    },
+    {
+      "codigo": "52.1",
+      "descricao": "Armazenamento, carga e descarga",
+      "pai": "52"
+    },
+    {
+      "codigo": "52.2",
+      "descricao": "Atividades auxiliares dos transportes terrestres",
+      "pai": "52"
+    },
+    {
+      "codigo": "52.3",
+      "descricao": "Atividades auxiliares dos transportes aquaviários",
+      "pai": "52"
+    },
+    {
+      "codigo": "52.4",
+      "descricao": "Atividades auxiliares dos transportes aéreos",
+      "pai": "52"
+    },
+    {
+      "codigo": "52.5",
+      "descricao": "Atividades relacionadas à organização do transporte de carga",
+      "pai": "52"
+    },
+    {
+      "codigo": "53.1",
+      "descricao": "Atividades de Correio",
+      "pai": "53"
+    },
+    {
+      "codigo": "53.2",
+      "descricao": "Atividades de malote e de entrega",
+      "pai": "53"
+    },
+    {
+      "codigo": "55.1",
+      "descricao": "Hotéis e similares",
+      "pai": "55"
+    },
+    {
+      "codigo": "55.9",
+      "descricao": "Outros tipos de alojamento não especificados anteriormente",
+      "pai": "55"
+    },
+    {
+      "codigo": "56.1",
+      "descricao": "Restaurantes e outros serviços de alimentação e bebidas",
+      "pai": "56"
+    },
+    {
+      "codigo": "56.2",
+      "descricao": "Serviços de catering, bufê e outros serviços de comida preparada",
+      "pai": "56"
+    },
+    {
+      "codigo": "58.1",
+      "descricao": "Edição de livros, jornais, revistas e outras atividades de edição",
+      "pai": "58"
+    },
+    {
+      "codigo": "58.2",
+      "descricao": "Edição integrada à impressão de livros, jornais, revistas e outras publicações",
+      "pai": "58"
+    },
+    {
+      "codigo": "59.1",
+      "descricao": "Atividades cinematográficas, produção de vídeos e de programas de televisão",
+      "pai": "59"
+    },
+    {
+      "codigo": "59.2",
+      "descricao": "Atividades de gravação de som e de edição de música",
+      "pai": "59"
+    },
+    {
+      "codigo": "60.1",
+      "descricao": "Atividades de rádio",
+      "pai": "60"
+    },
+    {
+      "codigo": "60.2",
+      "descricao": "Atividades de televisão",
+      "pai": "60"
+    },
+    {
+      "codigo": "61.1",
+      "descricao": "Telecomunicações por fio",
+      "pai": "61"
+    },
+    {
+      "codigo": "61.2",
+      "descricao": "Telecomunicações sem fio",
+      "pai": "61"
+    },
+    {
+      "codigo": "61.3",
+      "descricao": "Telecomunicações por satélite",
+      "pai": "61"
+    },
+    {
+      "codigo": "61.4",
+      "descricao": "Operadoras de televisão por assinatura",
+      "pai": "61"
+    },
+    {
+      "codigo": "61.9",
+      "descricao": "Outras atividades de telecomunicações",
+      "pai": "61"
+    },
+    {
+      "codigo": "62.0",
+      "descricao": "Atividades dos serviços de tecnologia da informação",
+      "pai": "62"
+    },
+    {
+      "codigo": "63.1",
+      "descricao": "Tratamento de dados, hospedagem na Internet e outras atividades relacionadas",
+      "pai": "63"
+    },
+    {
+      "codigo": "63.9",
+      "descricao": "Outras atividades de prestação de serviços de informação",
+      "pai": "63"
+    },
+    {
+      "codigo": "64.1",
+      "descricao": "Banco Central",
+      "pai": "64"
+    },
+    {
+      "codigo": "64.2",
+      "descricao": "Intermediação monetária - depósitos à vista",
+      "pai": "64"
+    },
+    {
+      "codigo": "64.3",
+      "descricao": "Intermediação não monetária - outros instrumentos de captação",
+      "pai": "64"
+    },
+    {
+      "codigo": "64.4",
+      "descricao": "Arrendamento mercantil",
+      "pai": "64"
+    },
+    {
+      "codigo": "64.5",
+      "descricao": "Sociedades de capitalização",
+      "pai": "64"
+    },
+    {
+      "codigo": "64.6",
+      "descricao": "Atividades de sociedades de participação",
+      "pai": "64"
+    },
+    {
+      "codigo": "64.7",
+      "descricao": "Fundos de investimento",
+      "pai": "64"
+    },
+    {
+      "codigo": "64.9",
+      "descricao": "Atividades de serviços financeiros não especificadas anteriormente",
+      "pai": "64"
+    },
+    {
+      "codigo": "65.1",
+      "descricao": "Seguros de vida e não vida",
+      "pai": "65"
+    },
+    {
+      "codigo": "65.2",
+      "descricao": "Seguros-saúde",
+      "pai": "65"
+    },
+    {
+      "codigo": "65.3",
+      "descricao": "Resseguros",
+      "pai": "65"
+    },
+    {
+      "codigo": "65.4",
+      "descricao": "Previdência complementar",
+      "pai": "65"
+    },
+    {
+      "codigo": "65.5",
+      "descricao": "Planos de saúde",
+      "pai": "65"
+    },
+    {
+      "codigo": "66.1",
+      "descricao": "Atividades auxiliares dos serviços financeiros",
+      "pai": "66"
+    },
+    {
+      "codigo": "66.2",
+      "descricao": "Atividades auxiliares dos seguros, da previdência complementar e dos planos de saúde",
+      "pai": "66"
+    },
+    {
+      "codigo": "66.3",
+      "descricao": "Atividades de administração de fundos por contrato ou\ncomissão",
+      "pai": "66"
+    },
+    {
+      "codigo": "68.1",
+      "descricao": "Atividades imobiliárias de imóveis próprios",
+      "pai": "68"
+    },
+    {
+      "codigo": "68.2",
+      "descricao": "Atividades imobiliárias por contrato ou comissão",
+      "pai": "68"
+    },
+    {
+      "codigo": "69.1",
+      "descricao": "Atividades jurídicas",
+      "pai": "69"
+    },
+    {
+      "codigo": "69.2",
+      "descricao": "Atividades de contabilidade, consultoria e auditoria contábil e tributária",
+      "pai": "69"
+    },
+    {
+      "codigo": "70.1",
+      "descricao": "Sedes de empresas e unidades administrativas locais",
+      "pai": "70"
+    },
+    {
+      "codigo": "70.2",
+      "descricao": "Atividades de consultoria em gestão empresarial",
+      "pai": "70"
+    },
+    {
+      "codigo": "71.1",
+      "descricao": "Serviços de arquitetura e engenharia e atividades técnicas relacionadas",
+      "pai": "71"
+    },
+    {
+      "codigo": "71.2",
+      "descricao": "Testes e análises técnicas",
+      "pai": "71"
+    },
+    {
+      "codigo": "72.1",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências físicas e naturais",
+      "pai": "72"
+    },
+    {
+      "codigo": "72.2",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências sociais e humanas",
+      "pai": "72"
+    },
+    {
+      "codigo": "73.1",
+      "descricao": "Publicidade",
+      "pai": "73"
+    },
+    {
+      "codigo": "73.2",
+      "descricao": "Pesquisas de mercado e de opinião pública",
+      "pai": "73"
+    },
+    {
+      "codigo": "74.1",
+      "descricao": "Design e decoração de interiores",
+      "pai": "74"
+    },
+    {
+      "codigo": "74.2",
+      "descricao": "Atividades fotográficas e similares",
+      "pai": "74"
+    },
+    {
+      "codigo": "74.9",
+      "descricao": "Atividades profissionais, científicas e técnicas não especificadas anteriormente",
+      "pai": "74"
+    },
+    {
+      "codigo": "75.0",
+      "descricao": "Atividades veterinárias",
+      "pai": "75"
+    },
+    {
+      "codigo": "77.1",
+      "descricao": "Locação de meios de transporte sem condutor",
+      "pai": "77"
+    },
+    {
+      "codigo": "77.2",
+      "descricao": "Aluguel de objetos pessoais e domésticos",
+      "pai": "77"
+    },
+    {
+      "codigo": "77.3",
+      "descricao": "Aluguel de máquinas e equipamentos sem operador",
+      "pai": "77"
+    },
+    {
+      "codigo": "77.4",
+      "descricao": "Gestão de ativos intangíveis não financeiros",
+      "pai": "77"
+    },
+    {
+      "codigo": "78.1",
+      "descricao": "Seleção e agenciamento de mão de obra",
+      "pai": "78"
+    },
+    {
+      "codigo": "78.2",
+      "descricao": "Locação de mão de obra temporária",
+      "pai": "78"
+    },
+    {
+      "codigo": "78.3",
+      "descricao": "Fornecimento e gestão de recursos humanos para terceiros",
+      "pai": "78"
+    },
+    {
+      "codigo": "79.1",
+      "descricao": "Agências de viagens e operadores turísticos",
+      "pai": "79"
+    },
+    {
+      "codigo": "79.9",
+      "descricao": "Serviços de reservas e outros serviços de turismo não especificados anteriormente",
+      "pai": "79"
+    },
+    {
+      "codigo": "80.1",
+      "descricao": "Atividades de vigilância, segurança privada e transporte de valores",
+      "pai": "80"
+    },
+    {
+      "codigo": "80.2",
+      "descricao": "Atividades de monitoramento de sistemas de segurança",
+      "pai": "80"
+    },
+    {
+      "codigo": "80.3",
+      "descricao": "Atividades de investigação particular",
+      "pai": "80"
+    },
+    {
+      "codigo": "81.1",
+      "descricao": "Serviços combinados para apoio a edifícios",
+      "pai": "81"
+    },
+    {
+      "codigo": "81.2",
+      "descricao": "Atividades de limpeza",
+      "pai": "81"
+    },
+    {
+      "codigo": "81.3",
+      "descricao": "Atividades paisagísticas",
+      "pai": "81"
+    },
+    {
+      "codigo": "82.1",
+      "descricao": "Serviços de escritório e apoio administrativo",
+      "pai": "82"
+    },
+    {
+      "codigo": "82.2",
+      "descricao": "Atividades de teleatendimento",
+      "pai": "82"
+    },
+    {
+      "codigo": "82.3",
+      "descricao": "Atividades de organização de eventos, exceto culturais e esportivos",
+      "pai": "82"
+    },
+    {
+      "codigo": "82.9",
+      "descricao": "Outras atividades de serviços prestados principalmente às empresas",
+      "pai": "82"
+    },
+    {
+      "codigo": "84.1",
+      "descricao": "Administração do estado e da política econômica e social",
+      "pai": "84"
+    },
+    {
+      "codigo": "84.2",
+      "descricao": "Serviços coletivos prestados pela administração pública",
+      "pai": "84"
+    },
+    {
+      "codigo": "84.3",
+      "descricao": "Seguridade social obrigatória",
+      "pai": "84"
+    },
+    {
+      "codigo": "85.1",
+      "descricao": "Educação infantil e ensino fundamental",
+      "pai": "85"
+    },
+    {
+      "codigo": "85.2",
+      "descricao": "Ensino médio",
+      "pai": "85"
+    },
+    {
+      "codigo": "85.3",
+      "descricao": "Educação superior",
+      "pai": "85"
+    },
+    {
+      "codigo": "85.4",
+      "descricao": "Educação profissional de nível técnico e tecnológico",
+      "pai": "85"
+    },
+    {
+      "codigo": "85.5",
+      "descricao": "Atividades de apoio à educação",
+      "pai": "85"
+    },
+    {
+      "codigo": "85.9",
+      "descricao": "Outras atividades de ensino",
+      "pai": "85"
+    },
+    {
+      "codigo": "86.1",
+      "descricao": "Atividades de atendimento hospitalar",
+      "pai": "86"
+    },
+    {
+      "codigo": "86.2",
+      "descricao": "Serviços móveis de atendimento a urgências e de remoção de pacientes",
+      "pai": "86"
+    },
+    {
+      "codigo": "86.3",
+      "descricao": "Atividades de atenção ambulatorial executadas por médicos e odontólogos",
+      "pai": "86"
+    },
+    {
+      "codigo": "86.4",
+      "descricao": "Atividades de serviços de complementação diagnóstica e terapêutica",
+      "pai": "86"
+    },
+    {
+      "codigo": "86.5",
+      "descricao": "Atividades de profissionais da área de saúde, exceto médicos e odontólogos",
+      "pai": "86"
+    },
+    {
+      "codigo": "86.6",
+      "descricao": "Atividades de apoio à gestão de saúde",
+      "pai": "86"
+    },
+    {
+      "codigo": "86.9",
+      "descricao": "Atividades de atenção à saúde humana não especificadas anteriormente",
+      "pai": "86"
+    },
+    {
+      "codigo": "87.1",
+      "descricao": "Atividades de assistência a idosos, deficientes físicos, imunodeprimidos e convalescentes, e de infraestrutura e apoio a pacientes prestadas em residências coletivas e particulares",
+      "pai": "87"
+    },
+    {
+      "codigo": "87.2",
+      "descricao": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência\nquímica",
+      "pai": "87"
+    },
+    {
+      "codigo": "87.3",
+      "descricao": "Atividades de assistência social prestadas em residências coletivas e particulares",
+      "pai": "87"
+    },
+    {
+      "codigo": "88.0",
+      "descricao": "Serviços de assistência social sem alojamento",
+      "pai": "88"
+    },
+    {
+      "codigo": "90.0",
+      "descricao": "Atividades artísticas, criativas e de espetáculos",
+      "pai": "90"
+    },
+    {
+      "codigo": "91.0",
+      "descricao": "Atividades ligadas ao patrimônio cultural e ambiental",
+      "pai": "91"
+    },
+    {
+      "codigo": "92.0",
+      "descricao": "Atividades de exploração de jogos de azar e apostas",
+      "pai": "92"
+    },
+    {
+      "codigo": "93.1",
+      "descricao": "Atividades esportivas",
+      "pai": "93"
+    },
+    {
+      "codigo": "93.2",
+      "descricao": "Atividades de recreação e lazer",
+      "pai": "93"
+    },
+    {
+      "codigo": "94.1",
+      "descricao": "Atividades de organizações associativas patronais, empresariais e profissionais",
+      "pai": "94"
+    },
+    {
+      "codigo": "94.2",
+      "descricao": "Atividades de organizações sindicais",
+      "pai": "94"
+    },
+    {
+      "codigo": "94.3",
+      "descricao": "Atividades de associações de defesa de direitos sociais",
+      "pai": "94"
+    },
+    {
+      "codigo": "94.9",
+      "descricao": "Atividades de organizações associativas não especificadas anteriormente",
+      "pai": "94"
+    },
+    {
+      "codigo": "95.1",
+      "descricao": "Reparação e manutenção de equipamentos de informática e comunicação",
+      "pai": "95"
+    },
+    {
+      "codigo": "95.2",
+      "descricao": "Reparação e manutenção de objetos e equipamentos pessoais e domésticos",
+      "pai": "95"
+    },
+    {
+      "codigo": "96.0",
+      "descricao": "Outras atividades de serviços pessoais",
+      "pai": "96"
+    },
+    {
+      "codigo": "97.0",
+      "descricao": "Serviços domésticos",
+      "pai": "97"
+    },
+    {
+      "codigo": "99.0",
+      "descricao": "Organismos internacionais e outras instituições extraterritoriais",
+      "pai": "99"
+    }
+  ],
+  "classe": [
+    {
+      "codigo": "01.11-3",
+      "descricao": "Cultivo de cereais",
+      "pai": "01.1"
+    },
+    {
+      "codigo": "01.12-1",
+      "descricao": "Cultivo de algodão herbáceo e de outras fibras de lavoura temporária",
+      "pai": "01.1"
+    },
+    {
+      "codigo": "01.13-0",
+      "descricao": "Cultivo de cana-de-açúcar",
+      "pai": "01.1"
+    },
+    {
+      "codigo": "01.14-8",
+      "descricao": "Cultivo de fumo",
+      "pai": "01.1"
+    },
+    {
+      "codigo": "01.15-6",
+      "descricao": "Cultivo de soja",
+      "pai": "01.1"
+    },
+    {
+      "codigo": "01.16-4",
+      "descricao": "Cultivo de oleaginosas de lavoura temporária, exceto soja",
+      "pai": "01.1"
+    },
+    {
+      "codigo": "01.19-9",
+      "descricao": "Cultivo de plantas de lavoura temporária não especificadas anteriormente",
+      "pai": "01.1"
+    },
+    {
+      "codigo": "01.21-1",
+      "descricao": "Horticultura",
+      "pai": "01.2"
+    },
+    {
+      "codigo": "01.22-9",
+      "descricao": "Cultivo de flores e plantas ornamentais",
+      "pai": "01.2"
+    },
+    {
+      "codigo": "01.31-8",
+      "descricao": "Cultivo de laranja",
+      "pai": "01.3"
+    },
+    {
+      "codigo": "01.32-6",
+      "descricao": "Cultivo de uva",
+      "pai": "01.3"
+    },
+    {
+      "codigo": "01.33-4",
+      "descricao": "Cultivo de frutas de lavoura permanente, exceto laranja e uva",
+      "pai": "01.3"
+    },
+    {
+      "codigo": "01.34-2",
+      "descricao": "Cultivo de café",
+      "pai": "01.3"
+    },
+    {
+      "codigo": "01.35-1",
+      "descricao": "Cultivo de cacau",
+      "pai": "01.3"
+    },
+    {
+      "codigo": "01.39-3",
+      "descricao": "Cultivo de plantas de lavoura permanente não especificadas anteriormente",
+      "pai": "01.3"
+    },
+    {
+      "codigo": "01.41-5",
+      "descricao": "Produção de sementes certificadas",
+      "pai": "01.4"
+    },
+    {
+      "codigo": "01.42-3",
+      "descricao": "Produção de mudas e outras formas de propagação vegetal, certificadas",
+      "pai": "01.4"
+    },
+    {
+      "codigo": "01.51-2",
+      "descricao": "Criação de bovinos",
+      "pai": "01.5"
+    },
+    {
+      "codigo": "01.52-1",
+      "descricao": "Criação de outros animais de grande porte",
+      "pai": "01.5"
+    },
+    {
+      "codigo": "01.53-9",
+      "descricao": "Criação de caprinos e ovinos",
+      "pai": "01.5"
+    },
+    {
+      "codigo": "01.54-7",
+      "descricao": "Criação de suínos",
+      "pai": "01.5"
+    },
+    {
+      "codigo": "01.55-5",
+      "descricao": "Criação de aves",
+      "pai": "01.5"
+    },
+    {
+      "codigo": "01.59-8",
+      "descricao": "Criação de animais não especificados anteriormente",
+      "pai": "01.5"
+    },
+    {
+      "codigo": "01.61-0",
+      "descricao": "Atividades de apoio à agricultura",
+      "pai": "01.6"
+    },
+    {
+      "codigo": "01.62-8",
+      "descricao": "Atividades de apoio à pecuária",
+      "pai": "01.6"
+    },
+    {
+      "codigo": "01.63-6",
+      "descricao": "Atividades de pós-colheita",
+      "pai": "01.6"
+    },
+    {
+      "codigo": "01.70-9",
+      "descricao": "Caça e serviços relacionados",
+      "pai": "01.7"
+    },
+    {
+      "codigo": "02.10-1",
+      "descricao": "Produção florestal - florestas plantadas",
+      "pai": "02.1"
+    },
+    {
+      "codigo": "02.20-9",
+      "descricao": "Produção florestal - florestas nativas",
+      "pai": "02.2"
+    },
+    {
+      "codigo": "02.30-6",
+      "descricao": "Atividades de apoio à produção florestal",
+      "pai": "02.3"
+    },
+    {
+      "codigo": "03.11-6",
+      "descricao": "Pesca em água salgada",
+      "pai": "03.1"
+    },
+    {
+      "codigo": "03.12-4",
+      "descricao": "Pesca em água doce",
+      "pai": "03.1"
+    },
+    {
+      "codigo": "03.21-3",
+      "descricao": "Aquicultura em água salgada e salobra",
+      "pai": "03.2"
+    },
+    {
+      "codigo": "03.22-1",
+      "descricao": "Aquicultura em água doce",
+      "pai": "03.2"
+    },
+    {
+      "codigo": "05.00-3",
+      "descricao": "Extração de carvão mineral",
+      "pai": "05.0"
+    },
+    {
+      "codigo": "06.00-0",
+      "descricao": "Extração de petróleo e gás natural",
+      "pai": "06.0"
+    },
+    {
+      "codigo": "07.10-3",
+      "descricao": "Extração de minério de ferro",
+      "pai": "07.1"
+    },
+    {
+      "codigo": "07.21-9",
+      "descricao": "Extração de minério de alumínio",
+      "pai": "07.2"
+    },
+    {
+      "codigo": "07.22-7",
+      "descricao": "Extração de minério de estanho",
+      "pai": "07.2"
+    },
+    {
+      "codigo": "07.23-5",
+      "descricao": "Extração de minério de manganês",
+      "pai": "07.2"
+    },
+    {
+      "codigo": "07.24-3",
+      "descricao": "Extração de minério de metais preciosos",
+      "pai": "07.2"
+    },
+    {
+      "codigo": "07.25-1",
+      "descricao": "Extração de minerais radioativos",
+      "pai": "07.2"
+    },
+    {
+      "codigo": "07.29-4",
+      "descricao": "Extração de minerais metálicos não ferrosos não especificados anteriormente",
+      "pai": "07.2"
+    },
+    {
+      "codigo": "08.10-0",
+      "descricao": "Extração de pedra, areia e argila",
+      "pai": "08.1"
+    },
+    {
+      "codigo": "08.91-6",
+      "descricao": "Extração de minerais para fabricação de adubos, fertilizantes e outros produtos químicos",
+      "pai": "08.9"
+    },
+    {
+      "codigo": "08.92-4",
+      "descricao": "Extração e refino de sal marinho e sal-gema",
+      "pai": "08.9"
+    },
+    {
+      "codigo": "08.93-2",
+      "descricao": "Extração de gemas (pedras preciosas e semipreciosas)",
+      "pai": "08.9"
+    },
+    {
+      "codigo": "08.99-1",
+      "descricao": "Extração de minerais não metálicos não especificados anteriormente",
+      "pai": "08.9"
+    },
+    {
+      "codigo": "09.10-6",
+      "descricao": "Atividades de apoio à extração de petróleo e gás natural",
+      "pai": "09.1"
+    },
+    {
+      "codigo": "09.90-4",
+      "descricao": "Atividades de apoio à extração de minerais, exceto petróleo e gás natural",
+      "pai": "09.9"
+    },
+    {
+      "codigo": "10.11-2",
+      "descricao": "Abate de reses, exceto suínos",
+      "pai": "10.1"
+    },
+    {
+      "codigo": "10.12-1",
+      "descricao": "Abate de suínos, aves e outros pequenos animais",
+      "pai": "10.1"
+    },
+    {
+      "codigo": "10.13-9",
+      "descricao": "Fabricação de produtos de carne",
+      "pai": "10.1"
+    },
+    {
+      "codigo": "10.20-1",
+      "descricao": "Preservação do pescado e fabricação de produtos do pescado",
+      "pai": "10.2"
+    },
+    {
+      "codigo": "10.31-7",
+      "descricao": "Fabricação de conservas de frutas",
+      "pai": "10.3"
+    },
+    {
+      "codigo": "10.32-5",
+      "descricao": "Fabricação de conservas de legumes e outros vegetais",
+      "pai": "10.3"
+    },
+    {
+      "codigo": "10.33-3",
+      "descricao": "Fabricação de sucos de frutas, hortaliças e legumes",
+      "pai": "10.3"
+    },
+    {
+      "codigo": "10.41-4",
+      "descricao": "Fabricação de óleos vegetais em bruto, exceto óleo de milho",
+      "pai": "10.4"
+    },
+    {
+      "codigo": "10.42-2",
+      "descricao": "Fabricação de óleos vegetais refinados, exceto óleo de milho",
+      "pai": "10.4"
+    },
+    {
+      "codigo": "10.43-1",
+      "descricao": "Fabricação de margarina e outras gorduras vegetais e de óleos não comestíveis de animais",
+      "pai": "10.4"
+    },
+    {
+      "codigo": "10.51-1",
+      "descricao": "Preparação do leite",
+      "pai": "10.5"
+    },
+    {
+      "codigo": "10.52-0",
+      "descricao": "Fabricação de laticínios",
+      "pai": "10.5"
+    },
+    {
+      "codigo": "10.53-8",
+      "descricao": "Fabricação de sorvetes e outros gelados comestíveis",
+      "pai": "10.5"
+    },
+    {
+      "codigo": "10.61-9",
+      "descricao": "Beneficiamento de arroz e fabricação de produtos do arroz",
+      "pai": "10.6"
+    },
+    {
+      "codigo": "10.62-7",
+      "descricao": "Moagem de trigo e fabricação de derivados",
+      "pai": "10.6"
+    },
+    {
+      "codigo": "10.63-5",
+      "descricao": "Fabricação de farinha de mandioca e derivados",
+      "pai": "10.6"
+    },
+    {
+      "codigo": "10.64-3",
+      "descricao": "Fabricação de farinha de milho e derivados, exceto óleos de milho",
+      "pai": "10.6"
+    },
+    {
+      "codigo": "10.65-1",
+      "descricao": "Fabricação de amidos e féculas de vegetais e de óleos de milho",
+      "pai": "10.6"
+    },
+    {
+      "codigo": "10.66-0",
+      "descricao": "Fabricação de alimentos para animais",
+      "pai": "10.6"
+    },
+    {
+      "codigo": "10.69-4",
+      "descricao": "Moagem e fabricação de produtos de origem vegetal não especificados anteriormente",
+      "pai": "10.6"
+    },
+    {
+      "codigo": "10.71-6",
+      "descricao": "Fabricação de açúcar em bruto",
+      "pai": "10.7"
+    },
+    {
+      "codigo": "10.72-4",
+      "descricao": "Fabricação de açúcar refinado",
+      "pai": "10.7"
+    },
+    {
+      "codigo": "10.81-3",
+      "descricao": "Torrefação e moagem de café",
+      "pai": "10.8"
+    },
+    {
+      "codigo": "10.82-1",
+      "descricao": "Fabricação de produtos à base de café",
+      "pai": "10.8"
+    },
+    {
+      "codigo": "10.91-1",
+      "descricao": "Fabricação de produtos de panificação",
+      "pai": "10.9"
+    },
+    {
+      "codigo": "10.92-9",
+      "descricao": "Fabricação de biscoitos e bolachas",
+      "pai": "10.9"
+    },
+    {
+      "codigo": "10.93-7",
+      "descricao": "Fabricação de produtos derivados do cacau, de chocolates e confeitos",
+      "pai": "10.9"
+    },
+    {
+      "codigo": "10.94-5",
+      "descricao": "Fabricação de massas alimentícias",
+      "pai": "10.9"
+    },
+    {
+      "codigo": "10.95-3",
+      "descricao": "Fabricação de especiarias, molhos, temperos e condimentos",
+      "pai": "10.9"
+    },
+    {
+      "codigo": "10.96-1",
+      "descricao": "Fabricação de alimentos e pratos prontos",
+      "pai": "10.9"
+    },
+    {
+      "codigo": "10.99-6",
+      "descricao": "Fabricação de produtos alimentícios não especificados anteriormente",
+      "pai": "10.9"
+    },
+    {
+      "codigo": "11.11-9",
+      "descricao": "Fabricação de aguardentes e outras bebidas destiladas",
+      "pai": "11.1"
+    },
+    {
+      "codigo": "11.12-7",
+      "descricao": "Fabricação de vinho",
+      "pai": "11.1"
+    },
+    {
+      "codigo": "11.13-5",
+      "descricao": "Fabricação de malte, cervejas e chopes",
+      "pai": "11.1"
+    },
+    {
+      "codigo": "11.21-6",
+      "descricao": "Fabricação de águas envasadas",
+      "pai": "11.2"
+    },
+    {
+      "codigo": "11.22-4",
+      "descricao": "Fabricação de refrigerantes e de outras bebidas não alcoólicas",
+      "pai": "11.2"
+    },
+    {
+      "codigo": "12.10-7",
+      "descricao": "Processamento industrial do fumo",
+      "pai": "12.1"
+    },
+    {
+      "codigo": "12.20-4",
+      "descricao": "Fabricação de produtos do fumo",
+      "pai": "12.2"
+    },
+    {
+      "codigo": "13.11-1",
+      "descricao": "Preparação e fiação de fibras de algodão",
+      "pai": "13.1"
+    },
+    {
+      "codigo": "13.12-0",
+      "descricao": "Preparação e fiação de fibras têxteis naturais, exceto algodão",
+      "pai": "13.1"
+    },
+    {
+      "codigo": "13.13-8",
+      "descricao": "Fiação de fibras artificiais e sintéticas",
+      "pai": "13.1"
+    },
+    {
+      "codigo": "13.14-6",
+      "descricao": "Fabricação de linhas para costurar e bordar",
+      "pai": "13.1"
+    },
+    {
+      "codigo": "13.21-9",
+      "descricao": "Tecelagem de fios de algodão",
+      "pai": "13.2"
+    },
+    {
+      "codigo": "13.22-7",
+      "descricao": "Tecelagem de fios de fibras têxteis naturais, exceto algodão",
+      "pai": "13.2"
+    },
+    {
+      "codigo": "13.23-5",
+      "descricao": "Tecelagem de fios de fibras artificiais e sintéticas",
+      "pai": "13.2"
+    },
+    {
+      "codigo": "13.30-8",
+      "descricao": "Fabricação de tecidos de malha",
+      "pai": "13.3"
+    },
+    {
+      "codigo": "13.40-5",
+      "descricao": "Acabamentos em fios, tecidos e artefatos têxteis",
+      "pai": "13.4"
+    },
+    {
+      "codigo": "13.51-1",
+      "descricao": "Fabricação de artefatos têxteis para uso doméstico",
+      "pai": "13.5"
+    },
+    {
+      "codigo": "13.52-9",
+      "descricao": "Fabricação de artefatos de tapeçaria",
+      "pai": "13.5"
+    },
+    {
+      "codigo": "13.53-7",
+      "descricao": "Fabricação de artefatos de cordoaria",
+      "pai": "13.5"
+    },
+    {
+      "codigo": "13.54-5",
+      "descricao": "Fabricação de tecidos especiais, inclusive artefatos",
+      "pai": "13.5"
+    },
+    {
+      "codigo": "13.59-6",
+      "descricao": "Fabricação de outros produtos têxteis não especificados anteriormente",
+      "pai": "13.5"
+    },
+    {
+      "codigo": "14.11-8",
+      "descricao": "Confecção de roupas íntimas",
+      "pai": "14.1"
+    },
+    {
+      "codigo": "14.12-6",
+      "descricao": "Confecção de peças do vestuário, exceto roupas íntimas",
+      "pai": "14.1"
+    },
+    {
+      "codigo": "14.13-4",
+      "descricao": "Confecção de roupas profissionais",
+      "pai": "14.1"
+    },
+    {
+      "codigo": "14.14-2",
+      "descricao": "Fabricação de acessórios do vestuário, exceto para segurança e proteção",
+      "pai": "14.1"
+    },
+    {
+      "codigo": "14.21-5",
+      "descricao": "Fabricação de meias",
+      "pai": "14.2"
+    },
+    {
+      "codigo": "14.22-3",
+      "descricao": "Fabricação de artigos do vestuário, produzidos em malharias e tricotagens, exceto meias",
+      "pai": "14.2"
+    },
+    {
+      "codigo": "15.10-6",
+      "descricao": "Curtimento e outras preparações de couro",
+      "pai": "15.1"
+    },
+    {
+      "codigo": "15.21-1",
+      "descricao": "Fabricação de artigos para viagem, bolsas e semelhantes de qualquer material",
+      "pai": "15.2"
+    },
+    {
+      "codigo": "15.29-7",
+      "descricao": "Fabricação de artefatos de couro não especificados anteriormente",
+      "pai": "15.2"
+    },
+    {
+      "codigo": "15.31-9",
+      "descricao": "Fabricação de calçados de couro",
+      "pai": "15.3"
+    },
+    {
+      "codigo": "15.32-7",
+      "descricao": "Fabricação de tênis de qualquer material",
+      "pai": "15.3"
+    },
+    {
+      "codigo": "15.33-5",
+      "descricao": "Fabricação de calçados de material sintético",
+      "pai": "15.3"
+    },
+    {
+      "codigo": "15.39-4",
+      "descricao": "Fabricação de calçados de materiais não especificados anteriormente",
+      "pai": "15.3"
+    },
+    {
+      "codigo": "15.40-8",
+      "descricao": "Fabricação de partes para calçados, de qualquer material",
+      "pai": "15.4"
+    },
+    {
+      "codigo": "16.10-2",
+      "descricao": "Desdobramento de madeira",
+      "pai": "16.1"
+    },
+    {
+      "codigo": "16.21-8",
+      "descricao": "Fabricação de madeira laminada e de chapas de madeira compensada, prensada e aglomerada",
+      "pai": "16.2"
+    },
+    {
+      "codigo": "16.22-6",
+      "descricao": "Fabricação de estruturas de madeira e de artigos de carpintaria para construção",
+      "pai": "16.2"
+    },
+    {
+      "codigo": "16.23-4",
+      "descricao": "Fabricação de artefatos de tanoaria e de embalagens de madeira",
+      "pai": "16.2"
+    },
+    {
+      "codigo": "16.29-3",
+      "descricao": "Fabricação de artefatos de madeira, palha, cortiça, vime e material trançado não especificados anteriormente, exceto\nmóveis",
+      "pai": "16.2"
+    },
+    {
+      "codigo": "17.10-9",
+      "descricao": "Fabricação de celulose e outras pastas para a fabricação de papel",
+      "pai": "17.1"
+    },
+    {
+      "codigo": "17.21-4",
+      "descricao": "Fabricação de papel",
+      "pai": "17.2"
+    },
+    {
+      "codigo": "17.22-2",
+      "descricao": "Fabricação de cartolina e papel-cartão",
+      "pai": "17.2"
+    },
+    {
+      "codigo": "17.31-1",
+      "descricao": "Fabricação de embalagens de papel",
+      "pai": "17.3"
+    },
+    {
+      "codigo": "17.32-0",
+      "descricao": "Fabricação de embalagens de cartolina e papel-cartão",
+      "pai": "17.3"
+    },
+    {
+      "codigo": "17.33-8",
+      "descricao": "Fabricação de chapas e de embalagens de papelão ondulado",
+      "pai": "17.3"
+    },
+    {
+      "codigo": "17.41-9",
+      "descricao": "Fabricação de produtos de papel, cartolina, papel-cartão e papelão ondulado para uso comercial e de escritório",
+      "pai": "17.4"
+    },
+    {
+      "codigo": "17.42-7",
+      "descricao": "Fabricação de produtos de papel para usos doméstico e higiênico-sanitário",
+      "pai": "17.4"
+    },
+    {
+      "codigo": "17.49-4",
+      "descricao": "Fabricação de produtos de pastas celulósicas, papel, cartolina, papel-cartão e papelão ondulado não especificados anteriormente",
+      "pai": "17.4"
+    },
+    {
+      "codigo": "18.11-3",
+      "descricao": "Impressão de jornais, livros, revistas e outras publicações periódicas",
+      "pai": "18.1"
+    },
+    {
+      "codigo": "18.12-1",
+      "descricao": "Impressão de material de segurança",
+      "pai": "18.1"
+    },
+    {
+      "codigo": "18.13-0",
+      "descricao": "Impressão de materiais para outros usos",
+      "pai": "18.1"
+    },
+    {
+      "codigo": "18.21-1",
+      "descricao": "Serviços de pré-impressão",
+      "pai": "18.2"
+    },
+    {
+      "codigo": "18.22-9",
+      "descricao": "Serviços de acabamentos gráficos",
+      "pai": "18.2"
+    },
+    {
+      "codigo": "18.30-0",
+      "descricao": "Reprodução de materiais gravados em qualquer suporte",
+      "pai": "18.3"
+    },
+    {
+      "codigo": "19.10-1",
+      "descricao": "Coquerias",
+      "pai": "19.1"
+    },
+    {
+      "codigo": "19.21-7",
+      "descricao": "Fabricação de produtos do refino de petróleo",
+      "pai": "19.2"
+    },
+    {
+      "codigo": "19.22-5",
+      "descricao": "Fabricação de produtos derivados do petróleo, exceto produtos do refino",
+      "pai": "19.2"
+    },
+    {
+      "codigo": "19.31-4",
+      "descricao": "Fabricação de álcool",
+      "pai": "19.3"
+    },
+    {
+      "codigo": "19.32-2",
+      "descricao": "Fabricação de biocombustíveis, exceto álcool",
+      "pai": "19.3"
+    },
+    {
+      "codigo": "20.11-8",
+      "descricao": "Fabricação de cloro e álcalis",
+      "pai": "20.1"
+    },
+    {
+      "codigo": "20.12-6",
+      "descricao": "Fabricação de intermediários para fertilizantes",
+      "pai": "20.1"
+    },
+    {
+      "codigo": "20.13-4",
+      "descricao": "Fabricação de adubos e fertilizantes",
+      "pai": "20.1"
+    },
+    {
+      "codigo": "20.14-2",
+      "descricao": "Fabricação de gases industriais",
+      "pai": "20.1"
+    },
+    {
+      "codigo": "20.19-3",
+      "descricao": "Fabricação de produtos químicos inorgânicos não especificados anteriormente",
+      "pai": "20.1"
+    },
+    {
+      "codigo": "20.21-5",
+      "descricao": "Fabricação de produtos petroquímicos básicos",
+      "pai": "20.2"
+    },
+    {
+      "codigo": "20.22-3",
+      "descricao": "Fabricação de intermediários para plastificantes, resinas e fibras",
+      "pai": "20.2"
+    },
+    {
+      "codigo": "20.29-1",
+      "descricao": "Fabricação de produtos químicos orgânicos não especificados anteriormente",
+      "pai": "20.2"
+    },
+    {
+      "codigo": "20.31-2",
+      "descricao": "Fabricação de resinas termoplásticas",
+      "pai": "20.3"
+    },
+    {
+      "codigo": "20.32-1",
+      "descricao": "Fabricação de resinas termofixas",
+      "pai": "20.3"
+    },
+    {
+      "codigo": "20.33-9",
+      "descricao": "Fabricação de elastômeros",
+      "pai": "20.3"
+    },
+    {
+      "codigo": "20.40-1",
+      "descricao": "Fabricação de fibras artificiais e sintéticas",
+      "pai": "20.4"
+    },
+    {
+      "codigo": "20.51-7",
+      "descricao": "Fabricação de defensivos agrícolas",
+      "pai": "20.5"
+    },
+    {
+      "codigo": "20.52-5",
+      "descricao": "Fabricação de desinfestantes domissanitários",
+      "pai": "20.5"
+    },
+    {
+      "codigo": "20.61-4",
+      "descricao": "Fabricação de sabões e detergentes sintéticos",
+      "pai": "20.6"
+    },
+    {
+      "codigo": "20.62-2",
+      "descricao": "Fabricação de produtos de limpeza e polimento",
+      "pai": "20.6"
+    },
+    {
+      "codigo": "20.63-1",
+      "descricao": "Fabricação de cosméticos, produtos de perfumaria e de higiene pessoal",
+      "pai": "20.6"
+    },
+    {
+      "codigo": "20.71-1",
+      "descricao": "Fabricação de tintas, vernizes, esmaltes e lacas",
+      "pai": "20.7"
+    },
+    {
+      "codigo": "20.72-0",
+      "descricao": "Fabricação de tintas de impressão",
+      "pai": "20.7"
+    },
+    {
+      "codigo": "20.73-8",
+      "descricao": "Fabricação de impermeabilizantes, solventes e produtos afins",
+      "pai": "20.7"
+    },
+    {
+      "codigo": "20.91-6",
+      "descricao": "Fabricação de adesivos e selantes",
+      "pai": "20.9"
+    },
+    {
+      "codigo": "20.92-4",
+      "descricao": "Fabricação de explosivos",
+      "pai": "20.9"
+    },
+    {
+      "codigo": "20.93-2",
+      "descricao": "Fabricação de aditivos de uso industrial",
+      "pai": "20.9"
+    },
+    {
+      "codigo": "20.94-1",
+      "descricao": "Fabricação de catalisadores",
+      "pai": "20.9"
+    },
+    {
+      "codigo": "20.99-1",
+      "descricao": "Fabricação de produtos químicos não especificados anteriormente",
+      "pai": "20.9"
+    },
+    {
+      "codigo": "21.10-6",
+      "descricao": "Fabricação de produtos farmoquímicos",
+      "pai": "21.1"
+    },
+    {
+      "codigo": "21.21-1",
+      "descricao": "Fabricação de medicamentos para uso humano",
+      "pai": "21.2"
+    },
+    {
+      "codigo": "21.22-0",
+      "descricao": "Fabricação de medicamentos para uso veterinário",
+      "pai": "21.2"
+    },
+    {
+      "codigo": "21.23-8",
+      "descricao": "Fabricação de preparações farmacêuticas",
+      "pai": "21.2"
+    },
+    {
+      "codigo": "22.11-1",
+      "descricao": "Fabricação de pneumáticos e de câmaras-de-ar",
+      "pai": "22.1"
+    },
+    {
+      "codigo": "22.12-9",
+      "descricao": "Reforma de pneumáticos usados",
+      "pai": "22.1"
+    },
+    {
+      "codigo": "22.19-6",
+      "descricao": "Fabricação de artefatos de borracha não especificados anteriormente",
+      "pai": "22.1"
+    },
+    {
+      "codigo": "22.21-8",
+      "descricao": "Fabricação de laminados planos e tubulares de material plástico",
+      "pai": "22.2"
+    },
+    {
+      "codigo": "22.22-6",
+      "descricao": "Fabricação de embalagens de material plástico",
+      "pai": "22.2"
+    },
+    {
+      "codigo": "22.23-4",
+      "descricao": "Fabricação de tubos e acessórios de material plástico para uso na construção",
+      "pai": "22.2"
+    },
+    {
+      "codigo": "22.29-3",
+      "descricao": "Fabricação de artefatos de material plástico não especificados anteriormente",
+      "pai": "22.2"
+    },
+    {
+      "codigo": "23.11-7",
+      "descricao": "Fabricação de vidro plano e de segurança",
+      "pai": "23.1"
+    },
+    {
+      "codigo": "23.12-5",
+      "descricao": "Fabricação de embalagens de vidro",
+      "pai": "23.1"
+    },
+    {
+      "codigo": "23.19-2",
+      "descricao": "Fabricação de artigos de vidro",
+      "pai": "23.1"
+    },
+    {
+      "codigo": "23.20-6",
+      "descricao": "Fabricação de cimento",
+      "pai": "23.2"
+    },
+    {
+      "codigo": "23.30-3",
+      "descricao": "Fabricação de artefatos de concreto, cimento, fibrocimento, gesso e materiais semelhantes",
+      "pai": "23.3"
+    },
+    {
+      "codigo": "23.41-9",
+      "descricao": "Fabricação de produtos cerâmicos refratários",
+      "pai": "23.4"
+    },
+    {
+      "codigo": "23.42-7",
+      "descricao": "Fabricação de produtos cerâmicos não refratários para uso estrutural na construção",
+      "pai": "23.4"
+    },
+    {
+      "codigo": "23.49-4",
+      "descricao": "Fabricação de produtos cerâmicos não refratários não especificados anteriormente",
+      "pai": "23.4"
+    },
+    {
+      "codigo": "23.91-5",
+      "descricao": "Aparelhamento e outros trabalhos em pedras",
+      "pai": "23.9"
+    },
+    {
+      "codigo": "23.92-3",
+      "descricao": "Fabricação de cal e gesso",
+      "pai": "23.9"
+    },
+    {
+      "codigo": "23.99-1",
+      "descricao": "Fabricação de produtos de minerais não metálicos não especificados anteriormente",
+      "pai": "23.9"
+    },
+    {
+      "codigo": "24.11-3",
+      "descricao": "Produção de ferro-gusa",
+      "pai": "24.1"
+    },
+    {
+      "codigo": "24.12-1",
+      "descricao": "Produção de ferroligas",
+      "pai": "24.1"
+    },
+    {
+      "codigo": "24.21-1",
+      "descricao": "Produção de semiacabados de aço",
+      "pai": "24.2"
+    },
+    {
+      "codigo": "24.22-9",
+      "descricao": "Produção de laminados planos de aço",
+      "pai": "24.2"
+    },
+    {
+      "codigo": "24.23-7",
+      "descricao": "Produção de laminados longos de aço",
+      "pai": "24.2"
+    },
+    {
+      "codigo": "24.24-5",
+      "descricao": "Produção de relaminados, trefilados e perfilados de aço",
+      "pai": "24.2"
+    },
+    {
+      "codigo": "24.31-8",
+      "descricao": "Produção de tubos de aço com costura",
+      "pai": "24.3"
+    },
+    {
+      "codigo": "24.39-3",
+      "descricao": "Produção de outros tubos de ferro e aço",
+      "pai": "24.3"
+    },
+    {
+      "codigo": "24.41-5",
+      "descricao": "Metalurgia do alumínio e suas ligas",
+      "pai": "24.4"
+    },
+    {
+      "codigo": "24.42-3",
+      "descricao": "Metalurgia dos metais preciosos",
+      "pai": "24.4"
+    },
+    {
+      "codigo": "24.43-1",
+      "descricao": "Metalurgia do cobre",
+      "pai": "24.4"
+    },
+    {
+      "codigo": "24.49-1",
+      "descricao": "Metalurgia dos metais não ferrosos e suas ligas não especificados anteriormente",
+      "pai": "24.4"
+    },
+    {
+      "codigo": "24.51-2",
+      "descricao": "Fundição de ferro e aço",
+      "pai": "24.5"
+    },
+    {
+      "codigo": "24.52-1",
+      "descricao": "Fundição de metais não ferrosos e suas ligas",
+      "pai": "24.5"
+    },
+    {
+      "codigo": "25.11-0",
+      "descricao": "Fabricação de estruturas metálicas",
+      "pai": "25.1"
+    },
+    {
+      "codigo": "25.12-8",
+      "descricao": "Fabricação de esquadrias de metal",
+      "pai": "25.1"
+    },
+    {
+      "codigo": "25.13-6",
+      "descricao": "Fabricação de obras de caldeiraria pesada",
+      "pai": "25.1"
+    },
+    {
+      "codigo": "25.21-7",
+      "descricao": "Fabricação de tanques, reservatórios metálicos e caldeiras para aquecimento central",
+      "pai": "25.2"
+    },
+    {
+      "codigo": "25.22-5",
+      "descricao": "Fabricação de caldeiras geradoras de vapor, exceto para aquecimento central e para veículos",
+      "pai": "25.2"
+    },
+    {
+      "codigo": "25.31-4",
+      "descricao": "Produção de forjados de aço e de metais não ferrosos e suas ligas",
+      "pai": "25.3"
+    },
+    {
+      "codigo": "25.32-2",
+      "descricao": "Produção de artefatos estampados de metal; metalurgia do pó",
+      "pai": "25.3"
+    },
+    {
+      "codigo": "25.39-0",
+      "descricao": "Serviços de usinagem, solda, tratamento e revestimento em metais",
+      "pai": "25.3"
+    },
+    {
+      "codigo": "25.41-1",
+      "descricao": "Fabricação de artigos de cutelaria",
+      "pai": "25.4"
+    },
+    {
+      "codigo": "25.42-0",
+      "descricao": "Fabricação de artigos de serralheria, exceto esquadrias",
+      "pai": "25.4"
+    },
+    {
+      "codigo": "25.43-8",
+      "descricao": "Fabricação de ferramentas",
+      "pai": "25.4"
+    },
+    {
+      "codigo": "25.50-1",
+      "descricao": "Fabricação de equipamento bélico pesado, armas de fogo e munições",
+      "pai": "25.5"
+    },
+    {
+      "codigo": "25.91-8",
+      "descricao": "Fabricação de embalagens metálicas",
+      "pai": "25.9"
+    },
+    {
+      "codigo": "25.92-6",
+      "descricao": "Fabricação de produtos de trefilados de metal",
+      "pai": "25.9"
+    },
+    {
+      "codigo": "25.93-4",
+      "descricao": "Fabricação de artigos de metal para uso doméstico e pessoal",
+      "pai": "25.9"
+    },
+    {
+      "codigo": "25.99-3",
+      "descricao": "Fabricação de produtos de metal não especificados anteriormente",
+      "pai": "25.9"
+    },
+    {
+      "codigo": "26.10-8",
+      "descricao": "Fabricação de componentes eletrônicos",
+      "pai": "26.1"
+    },
+    {
+      "codigo": "26.21-3",
+      "descricao": "Fabricação de equipamentos de informática",
+      "pai": "26.2"
+    },
+    {
+      "codigo": "26.22-1",
+      "descricao": "Fabricação de periféricos para equipamentos de informática",
+      "pai": "26.2"
+    },
+    {
+      "codigo": "26.31-1",
+      "descricao": "Fabricação de equipamentos transmissores de comunicação",
+      "pai": "26.3"
+    },
+    {
+      "codigo": "26.32-9",
+      "descricao": "Fabricação de aparelhos telefônicos e de outros equipamentos de comunicação",
+      "pai": "26.3"
+    },
+    {
+      "codigo": "26.40-0",
+      "descricao": "Fabricação de aparelhos de recepção, reprodução, gravação e amplificação de áudio e vídeo",
+      "pai": "26.4"
+    },
+    {
+      "codigo": "26.51-5",
+      "descricao": "Fabricação de aparelhos e equipamentos de medida, teste e\ncontrole",
+      "pai": "26.5"
+    },
+    {
+      "codigo": "26.52-3",
+      "descricao": "Fabricação de cronômetros e relógios",
+      "pai": "26.5"
+    },
+    {
+      "codigo": "26.60-4",
+      "descricao": "Fabricação de aparelhos eletromédicos e eletroterapêuticos e equipamentos de irradiação",
+      "pai": "26.6"
+    },
+    {
+      "codigo": "26.70-1",
+      "descricao": "Fabricação de equipamentos e instrumentos ópticos, fotográficos e cinematográficos",
+      "pai": "26.7"
+    },
+    {
+      "codigo": "26.80-9",
+      "descricao": "Fabricação de mídias virgens, magnéticas e ópticas",
+      "pai": "26.8"
+    },
+    {
+      "codigo": "27.10-4",
+      "descricao": "Fabricação de geradores, transformadores e motores elétricos",
+      "pai": "27.1"
+    },
+    {
+      "codigo": "27.21-0",
+      "descricao": "Fabricação de pilhas, baterias e acumuladores elétricos, exceto para veículos automotores",
+      "pai": "27.2"
+    },
+    {
+      "codigo": "27.22-8",
+      "descricao": "Fabricação de baterias e acumuladores para veículos automotores",
+      "pai": "27.2"
+    },
+    {
+      "codigo": "27.31-7",
+      "descricao": "Fabricação de aparelhos e equipamentos para distribuição e controle de energia elétrica",
+      "pai": "27.3"
+    },
+    {
+      "codigo": "27.32-5",
+      "descricao": "Fabricação de material elétrico para instalações em circuito de consumo",
+      "pai": "27.3"
+    },
+    {
+      "codigo": "27.33-3",
+      "descricao": "Fabricação de fios, cabos e condutores elétricos isolados",
+      "pai": "27.3"
+    },
+    {
+      "codigo": "27.40-6",
+      "descricao": "Fabricação de lâmpadas e outros equipamentos de iluminação",
+      "pai": "27.4"
+    },
+    {
+      "codigo": "27.51-1",
+      "descricao": "Fabricação de fogões, refrigeradores e máquinas de lavar e secar para uso doméstico",
+      "pai": "27.5"
+    },
+    {
+      "codigo": "27.59-7",
+      "descricao": "Fabricação de aparelhos eletrodomésticos não especificados anteriormente",
+      "pai": "27.5"
+    },
+    {
+      "codigo": "27.90-2",
+      "descricao": "Fabricação de equipamentos e aparelhos elétricos não especificados anteriormente",
+      "pai": "27.9"
+    },
+    {
+      "codigo": "28.11-9",
+      "descricao": "Fabricação de motores e turbinas, exceto para aviões e veículos rodoviários",
+      "pai": "28.1"
+    },
+    {
+      "codigo": "28.12-7",
+      "descricao": "Fabricação de equipamentos hidráulicos e pneumáticos, exceto válvulas",
+      "pai": "28.1"
+    },
+    {
+      "codigo": "28.13-5",
+      "descricao": "Fabricação de válvulas, registros e dispositivos semelhantes",
+      "pai": "28.1"
+    },
+    {
+      "codigo": "28.14-3",
+      "descricao": "Fabricação de compressores",
+      "pai": "28.1"
+    },
+    {
+      "codigo": "28.15-1",
+      "descricao": "Fabricação de equipamentos de transmissão para fins industriais",
+      "pai": "28.1"
+    },
+    {
+      "codigo": "28.21-6",
+      "descricao": "Fabricação de aparelhos e equipamentos para instalações térmicas",
+      "pai": "28.2"
+    },
+    {
+      "codigo": "28.22-4",
+      "descricao": "Fabricação de máquinas, equipamentos e aparelhos para transporte e elevação de cargas e pessoas",
+      "pai": "28.2"
+    },
+    {
+      "codigo": "28.23-2",
+      "descricao": "Fabricação de máquinas e aparelhos de refrigeração e ventilação para uso industrial e comercial",
+      "pai": "28.2"
+    },
+    {
+      "codigo": "28.24-1",
+      "descricao": "Fabricação de aparelhos e equipamentos de ar condicionado",
+      "pai": "28.2"
+    },
+    {
+      "codigo": "28.25-9",
+      "descricao": "Fabricação de máquinas e equipamentos para saneamento básico e ambiental",
+      "pai": "28.2"
+    },
+    {
+      "codigo": "28.29-1",
+      "descricao": "Fabricação de máquinas e equipamentos de uso geral não especificados anteriormente",
+      "pai": "28.2"
+    },
+    {
+      "codigo": "28.31-3",
+      "descricao": "Fabricação de tratores agrícolas",
+      "pai": "28.3"
+    },
+    {
+      "codigo": "28.32-1",
+      "descricao": "Fabricação de equipamentos para irrigação agrícola",
+      "pai": "28.3"
+    },
+    {
+      "codigo": "28.33-0",
+      "descricao": "Fabricação de máquinas e equipamentos para a agricultura e pecuária, exceto para irrigação",
+      "pai": "28.3"
+    },
+    {
+      "codigo": "28.40-2",
+      "descricao": "Fabricação de máquinas-ferramenta",
+      "pai": "28.4"
+    },
+    {
+      "codigo": "28.51-8",
+      "descricao": "Fabricação de máquinas e equipamentos para a prospecção e extração de petróleo",
+      "pai": "28.5"
+    },
+    {
+      "codigo": "28.52-6",
+      "descricao": "Fabricação de outras máquinas e equipamentos para uso na extração mineral, exceto na extração de petróleo",
+      "pai": "28.5"
+    },
+    {
+      "codigo": "28.53-4",
+      "descricao": "Fabricação de tratores, exceto agrícolas",
+      "pai": "28.5"
+    },
+    {
+      "codigo": "28.54-2",
+      "descricao": "Fabricação de máquinas e equipamentos para terraplenagem, pavimentação e construção, exceto tratores",
+      "pai": "28.5"
+    },
+    {
+      "codigo": "28.61-5",
+      "descricao": "Fabricação de máquinas para a indústria metalúrgica, exceto máquinas-ferramenta",
+      "pai": "28.6"
+    },
+    {
+      "codigo": "28.62-3",
+      "descricao": "Fabricação de máquinas e equipamentos para as indústrias de alimentos, bebidas e fumo",
+      "pai": "28.6"
+    },
+    {
+      "codigo": "28.63-1",
+      "descricao": "Fabricação de máquinas e equipamentos para a indústria têxtil",
+      "pai": "28.6"
+    },
+    {
+      "codigo": "28.64-0",
+      "descricao": "Fabricação de máquinas e equipamentos para as indústrias do vestuário, do couro e de calçados",
+      "pai": "28.6"
+    },
+    {
+      "codigo": "28.65-8",
+      "descricao": "Fabricação de máquinas e equipamentos para as indústrias de celulose, papel e papelão e artefatos",
+      "pai": "28.6"
+    },
+    {
+      "codigo": "28.66-6",
+      "descricao": "Fabricação de máquinas e equipamentos para a indústria do plástico",
+      "pai": "28.6"
+    },
+    {
+      "codigo": "28.69-1",
+      "descricao": "Fabricação de máquinas e equipamentos para uso industrial específico não especificados anteriormente",
+      "pai": "28.6"
+    },
+    {
+      "codigo": "29.10-7",
+      "descricao": "Fabricação de automóveis, camionetas e utilitários",
+      "pai": "29.1"
+    },
+    {
+      "codigo": "29.20-4",
+      "descricao": "Fabricação de caminhões e ônibus",
+      "pai": "29.2"
+    },
+    {
+      "codigo": "29.30-1",
+      "descricao": "Fabricação de cabines, carrocerias e reboques para veículos automotores",
+      "pai": "29.3"
+    },
+    {
+      "codigo": "29.41-7",
+      "descricao": "Fabricação de peças e acessórios para o sistema motor de veículos automotores",
+      "pai": "29.4"
+    },
+    {
+      "codigo": "29.42-5",
+      "descricao": "Fabricação de peças e acessórios para os sistemas de marcha e transmissão de veículos automotores",
+      "pai": "29.4"
+    },
+    {
+      "codigo": "29.43-3",
+      "descricao": "Fabricação de peças e acessórios para o sistema de freios de veículos automotores",
+      "pai": "29.4"
+    },
+    {
+      "codigo": "29.44-1",
+      "descricao": "Fabricação de peças e acessórios para o sistema de direção e suspensão de veículos automotores",
+      "pai": "29.4"
+    },
+    {
+      "codigo": "29.45-0",
+      "descricao": "Fabricação de material elétrico e eletrônico para veículos automotores, exceto baterias",
+      "pai": "29.4"
+    },
+    {
+      "codigo": "29.49-2",
+      "descricao": "Fabricação de peças e acessórios para veículos automotores não especificados anteriormente",
+      "pai": "29.4"
+    },
+    {
+      "codigo": "29.50-6",
+      "descricao": "Recondicionamento e recuperação de motores para veículos automotores",
+      "pai": "29.5"
+    },
+    {
+      "codigo": "30.11-3",
+      "descricao": "Construção de embarcações e estruturas flutuantes",
+      "pai": "30.1"
+    },
+    {
+      "codigo": "30.12-1",
+      "descricao": "Construção de embarcações para esporte e lazer",
+      "pai": "30.1"
+    },
+    {
+      "codigo": "30.31-8",
+      "descricao": "Fabricação de locomotivas, vagões e outros materiais rodantes",
+      "pai": "30.3"
+    },
+    {
+      "codigo": "30.32-6",
+      "descricao": "Fabricação de peças e acessórios para veículos ferroviários",
+      "pai": "30.3"
+    },
+    {
+      "codigo": "30.41-5",
+      "descricao": "Fabricação de aeronaves",
+      "pai": "30.4"
+    },
+    {
+      "codigo": "30.42-3",
+      "descricao": "Fabricação de turbinas, motores e outros componentes e peças para aeronaves",
+      "pai": "30.4"
+    },
+    {
+      "codigo": "30.50-4",
+      "descricao": "Fabricação de veículos militares de combate",
+      "pai": "30.5"
+    },
+    {
+      "codigo": "30.91-1",
+      "descricao": "Fabricação de motocicletas",
+      "pai": "30.9"
+    },
+    {
+      "codigo": "30.92-0",
+      "descricao": "Fabricação de bicicletas e triciclos não motorizados",
+      "pai": "30.9"
+    },
+    {
+      "codigo": "30.99-7",
+      "descricao": "Fabricação de equipamentos de transporte não especificados anteriormente",
+      "pai": "30.9"
+    },
+    {
+      "codigo": "31.01-2",
+      "descricao": "Fabricação de móveis com predominância de madeira",
+      "pai": "31.0"
+    },
+    {
+      "codigo": "31.02-1",
+      "descricao": "Fabricação de móveis com predominância de metal",
+      "pai": "31.0"
+    },
+    {
+      "codigo": "31.03-9",
+      "descricao": "Fabricação de móveis de outros materiais, exceto madeira e metal",
+      "pai": "31.0"
+    },
+    {
+      "codigo": "31.04-7",
+      "descricao": "Fabricação de colchões",
+      "pai": "31.0"
+    },
+    {
+      "codigo": "32.11-6",
+      "descricao": "Lapidação de gemas e fabricação de artefatos de ourivesaria e joalheria",
+      "pai": "32.1"
+    },
+    {
+      "codigo": "32.12-4",
+      "descricao": "Fabricação de bijuterias e artefatos semelhantes",
+      "pai": "32.1"
+    },
+    {
+      "codigo": "32.20-5",
+      "descricao": "Fabricação de instrumentos musicais",
+      "pai": "32.2"
+    },
+    {
+      "codigo": "32.30-2",
+      "descricao": "Fabricação de artefatos para pesca e esporte",
+      "pai": "32.3"
+    },
+    {
+      "codigo": "32.40-0",
+      "descricao": "Fabricação de brinquedos e jogos recreativos",
+      "pai": "32.4"
+    },
+    {
+      "codigo": "32.50-7",
+      "descricao": "Fabricação de instrumentos e materiais para uso médico e odontológico e de artigos ópticos",
+      "pai": "32.5"
+    },
+    {
+      "codigo": "32.91-4",
+      "descricao": "Fabricação de escovas, pincéis e vassouras",
+      "pai": "32.9"
+    },
+    {
+      "codigo": "32.92-2",
+      "descricao": "Fabricação de equipamentos e acessórios para segurança e proteção pessoal e profissional",
+      "pai": "32.9"
+    },
+    {
+      "codigo": "32.99-0",
+      "descricao": "Fabricação de produtos diversos não especificados anteriormente",
+      "pai": "32.9"
+    },
+    {
+      "codigo": "33.11-2",
+      "descricao": "Manutenção e reparação de tanques, reservatórios metálicos e caldeiras, exceto para veículos",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.12-1",
+      "descricao": "Manutenção e reparação de equipamentos eletrônicos e ópticos",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.13-9",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos elétricos",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.14-7",
+      "descricao": "Manutenção e reparação de máquinas e equipamentos da indústria mecânica",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.15-5",
+      "descricao": "Manutenção e reparação de veículos ferroviários",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.16-3",
+      "descricao": "Manutenção e reparação de aeronaves",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.17-1",
+      "descricao": "Manutenção e reparação de embarcações",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.19-8",
+      "descricao": "Manutenção e reparação de equipamentos e produtos não especificados anteriormente",
+      "pai": "33.1"
+    },
+    {
+      "codigo": "33.21-0",
+      "descricao": "Instalação de máquinas e equipamentos industriais",
+      "pai": "33.2"
+    },
+    {
+      "codigo": "33.29-5",
+      "descricao": "Instalação de equipamentos não especificados anteriormente",
+      "pai": "33.2"
+    },
+    {
+      "codigo": "35.11-5",
+      "descricao": "Geração de energia elétrica",
+      "pai": "35.1"
+    },
+    {
+      "codigo": "35.12-3",
+      "descricao": "Transmissão de energia elétrica",
+      "pai": "35.1"
+    },
+    {
+      "codigo": "35.13-1",
+      "descricao": "Comércio atacadista de energia elétrica",
+      "pai": "35.1"
+    },
+    {
+      "codigo": "35.14-0",
+      "descricao": "Distribuição de energia elétrica",
+      "pai": "35.1"
+    },
+    {
+      "codigo": "35.20-4",
+      "descricao": "Produção de gás; processamento de gás natural; distribuição de combustíveis gasosos por redes urbanas",
+      "pai": "35.2"
+    },
+    {
+      "codigo": "35.30-1",
+      "descricao": "Produção e distribuição de vapor, água quente e ar\ncondicionado",
+      "pai": "35.3"
+    },
+    {
+      "codigo": "36.00-6",
+      "descricao": "Captação, tratamento e distribuição de água",
+      "pai": "36.0"
+    },
+    {
+      "codigo": "37.01-1",
+      "descricao": "Gestão de redes de esgoto",
+      "pai": "37.0"
+    },
+    {
+      "codigo": "37.02-9",
+      "descricao": "Atividades relacionadas a esgoto, exceto a gestão de redes",
+      "pai": "37.0"
+    },
+    {
+      "codigo": "38.11-4",
+      "descricao": "Coleta de resíduos não perigosos",
+      "pai": "38.1"
+    },
+    {
+      "codigo": "38.12-2",
+      "descricao": "Coleta de resíduos perigosos",
+      "pai": "38.1"
+    },
+    {
+      "codigo": "38.21-1",
+      "descricao": "Tratamento e disposição de resíduos não perigosos",
+      "pai": "38.2"
+    },
+    {
+      "codigo": "38.22-0",
+      "descricao": "Tratamento e disposição de resíduos perigosos",
+      "pai": "38.2"
+    },
+    {
+      "codigo": "38.31-9",
+      "descricao": "Recuperação de materiais metálicos",
+      "pai": "38.3"
+    },
+    {
+      "codigo": "38.32-7",
+      "descricao": "Recuperação de materiais plásticos",
+      "pai": "38.3"
+    },
+    {
+      "codigo": "38.39-4",
+      "descricao": "Recuperação de materiais não especificados anteriormente",
+      "pai": "38.3"
+    },
+    {
+      "codigo": "39.00-5",
+      "descricao": "Descontaminação e outros serviços de gestão de resíduos",
+      "pai": "39.0"
+    },
+    {
+      "codigo": "41.10-7",
+      "descricao": "Incorporação de empreendimentos imobiliários",
+      "pai": "41.1"
+    },
+    {
+      "codigo": "41.20-4",
+      "descricao": "Construção de edifícios",
+      "pai": "41.2"
+    },
+    {
+      "codigo": "42.11-1",
+      "descricao": "Construção de rodovias e ferrovias",
+      "pai": "42.1"
+    },
+    {
+      "codigo": "42.12-0",
+      "descricao": "Construção de obras de arte especiais",
+      "pai": "42.1"
+    },
+    {
+      "codigo": "42.13-8",
+      "descricao": "Obras de urbanização - ruas, praças e calçadas",
+      "pai": "42.1"
+    },
+    {
+      "codigo": "42.21-9",
+      "descricao": "Obras para geração e distribuição de energia elétrica e para telecomunicações",
+      "pai": "42.2"
+    },
+    {
+      "codigo": "42.22-7",
+      "descricao": "Construção de redes de abastecimento de água, coleta de esgoto e construções correlatas",
+      "pai": "42.2"
+    },
+    {
+      "codigo": "42.23-5",
+      "descricao": "Construção de redes de transportes por dutos, exceto para água e esgoto",
+      "pai": "42.2"
+    },
+    {
+      "codigo": "42.91-0",
+      "descricao": "Obras portuárias, marítimas e fluviais",
+      "pai": "42.9"
+    },
+    {
+      "codigo": "42.92-8",
+      "descricao": "Montagem de instalações industriais e de estruturas metálicas",
+      "pai": "42.9"
+    },
+    {
+      "codigo": "42.99-5",
+      "descricao": "Obras de engenharia civil não especificadas anteriormente",
+      "pai": "42.9"
+    },
+    {
+      "codigo": "43.11-8",
+      "descricao": "Demolição e preparação de canteiros de obras",
+      "pai": "43.1"
+    },
+    {
+      "codigo": "43.12-6",
+      "descricao": "Perfurações e sondagens",
+      "pai": "43.1"
+    },
+    {
+      "codigo": "43.13-4",
+      "descricao": "Obras de terraplenagem",
+      "pai": "43.1"
+    },
+    {
+      "codigo": "43.19-3",
+      "descricao": "Serviços de preparação do terreno não especificados anteriormente",
+      "pai": "43.1"
+    },
+    {
+      "codigo": "43.21-5",
+      "descricao": "Instalações elétricas",
+      "pai": "43.2"
+    },
+    {
+      "codigo": "43.22-3",
+      "descricao": "Instalações hidráulicas, de sistemas de ventilação e\nrefrigeração",
+      "pai": "43.2"
+    },
+    {
+      "codigo": "43.29-1",
+      "descricao": "Obras de instalações em construções não especificadas anteriormente",
+      "pai": "43.2"
+    },
+    {
+      "codigo": "43.30-4",
+      "descricao": "Obras de acabamento",
+      "pai": "43.3"
+    },
+    {
+      "codigo": "43.91-6",
+      "descricao": "Obras de fundações",
+      "pai": "43.9"
+    },
+    {
+      "codigo": "43.99-1",
+      "descricao": "Serviços especializados para construção não especificados anteriormente",
+      "pai": "43.9"
+    },
+    {
+      "codigo": "45.11-1",
+      "descricao": "Comércio a varejo e por atacado de veículos automotores",
+      "pai": "45.1"
+    },
+    {
+      "codigo": "45.12-9",
+      "descricao": "Representantes comerciais e agentes do comércio de veículos automotores",
+      "pai": "45.1"
+    },
+    {
+      "codigo": "45.20-0",
+      "descricao": "Manutenção e reparação de veículos automotores",
+      "pai": "45.2"
+    },
+    {
+      "codigo": "45.30-7",
+      "descricao": "Comércio de peças e acessórios para veículos automotores",
+      "pai": "45.3"
+    },
+    {
+      "codigo": "45.41-2",
+      "descricao": "Comércio por atacado e a varejo de motocicletas, peças e acessórios",
+      "pai": "45.4"
+    },
+    {
+      "codigo": "45.42-1",
+      "descricao": "Representantes comerciais e agentes do comércio de motocicletas, peças e acessórios",
+      "pai": "45.4"
+    },
+    {
+      "codigo": "45.43-9",
+      "descricao": "Manutenção e reparação de motocicletas",
+      "pai": "45.4"
+    },
+    {
+      "codigo": "46.11-7",
+      "descricao": "Representantes comerciais e agentes do comércio de matérias-primas agrícolas e animais vivos",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.12-5",
+      "descricao": "Representantes comerciais e agentes do comércio de combustíveis, minerais, produtos siderúrgicos e químicos",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.13-3",
+      "descricao": "Representantes comerciais e agentes do comércio de madeira, material de construção e ferragens",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.14-1",
+      "descricao": "Representantes comerciais e agentes do comércio de máquinas, equipamentos, embarcações e aeronaves",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.15-0",
+      "descricao": "Representantes comerciais e agentes do comércio de eletrodomésticos, móveis e artigos de uso doméstico",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.16-8",
+      "descricao": "Representantes comerciais e agentes do comércio de têxteis, vestuário, calçados e artigos de viagem",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.17-6",
+      "descricao": "Representantes comerciais e agentes do comércio de produtos alimentícios, bebidas e fumo",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.18-4",
+      "descricao": "Representantes comerciais e agentes do comércio especializado em produtos não especificados anteriormente",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.19-2",
+      "descricao": "Representantes comerciais e agentes do comércio de mercadorias em geral não especializado",
+      "pai": "46.1"
+    },
+    {
+      "codigo": "46.21-4",
+      "descricao": "Comércio atacadista de café em grão",
+      "pai": "46.2"
+    },
+    {
+      "codigo": "46.22-2",
+      "descricao": "Comércio atacadista de soja",
+      "pai": "46.2"
+    },
+    {
+      "codigo": "46.23-1",
+      "descricao": "Comércio atacadista de animais vivos, alimentos para animais e matérias-primas agrícolas, exceto café e soja",
+      "pai": "46.2"
+    },
+    {
+      "codigo": "46.31-1",
+      "descricao": "Comércio atacadista de leite e laticínios",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.32-0",
+      "descricao": "Comércio atacadista de cereais e leguminosas beneficiados, farinhas, amidos e féculas",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.33-8",
+      "descricao": "Comércio atacadista de hortifrutigranjeiros",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.34-6",
+      "descricao": "Comércio atacadista de carnes, produtos da carne e pescado",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.35-4",
+      "descricao": "Comércio atacadista de bebidas",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.36-2",
+      "descricao": "Comércio atacadista de produtos do fumo",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.37-1",
+      "descricao": "Comércio atacadista especializado em produtos alimentícios não especificados anteriormente",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.39-7",
+      "descricao": "Comércio atacadista de produtos alimentícios em geral",
+      "pai": "46.3"
+    },
+    {
+      "codigo": "46.41-9",
+      "descricao": "Comércio atacadista de tecidos, artefatos de tecidos e de armarinho",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.42-7",
+      "descricao": "Comércio atacadista de artigos do vestuário e acessórios",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.43-5",
+      "descricao": "Comércio atacadista de calçados e artigos de viagem",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.44-3",
+      "descricao": "Comércio atacadista de produtos farmacêuticos para uso humano e veterinário",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.45-1",
+      "descricao": "Comércio atacadista de instrumentos e materiais para uso médico, cirúrgico, ortopédico e odontológico",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.46-0",
+      "descricao": "Comércio atacadista de cosméticos, produtos de perfumaria e de higiene pessoal",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.47-8",
+      "descricao": "Comércio atacadista de artigos de escritório e de papelaria; livros, jornais e outras publicações",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.49-4",
+      "descricao": "Comércio atacadista de equipamentos e artigos de uso pessoal e doméstico não especificados anteriormente",
+      "pai": "46.4"
+    },
+    {
+      "codigo": "46.51-6",
+      "descricao": "Comércio atacadista de computadores, periféricos e suprimentos de informática",
+      "pai": "46.5"
+    },
+    {
+      "codigo": "46.52-4",
+      "descricao": "Comércio atacadista de componentes eletrônicos e equipamentos de telefonia e comunicação",
+      "pai": "46.5"
+    },
+    {
+      "codigo": "46.61-3",
+      "descricao": "Comércio atacadista de máquinas, aparelhos e equipamentos para uso agropecuário; partes e peças",
+      "pai": "46.6"
+    },
+    {
+      "codigo": "46.62-1",
+      "descricao": "Comércio atacadista de máquinas, equipamentos para terraplenagem, mineração e construção; partes e peças",
+      "pai": "46.6"
+    },
+    {
+      "codigo": "46.63-0",
+      "descricao": "Comércio atacadista de máquinas e equipamentos para uso industrial; partes e peças",
+      "pai": "46.6"
+    },
+    {
+      "codigo": "46.64-8",
+      "descricao": "Comércio atacadista de máquinas, aparelhos e equipamentos para uso odonto-médico-hospitalar; partes e peças",
+      "pai": "46.6"
+    },
+    {
+      "codigo": "46.65-6",
+      "descricao": "Comércio atacadista de máquinas e equipamentos para uso comercial; partes e peças",
+      "pai": "46.6"
+    },
+    {
+      "codigo": "46.69-9",
+      "descricao": "Comércio atacadista de máquinas, aparelhos e equipamentos não especificados anteriormente; partes e peças",
+      "pai": "46.6"
+    },
+    {
+      "codigo": "46.71-1",
+      "descricao": "Comércio atacadista de madeira e produtos derivados",
+      "pai": "46.7"
+    },
+    {
+      "codigo": "46.72-9",
+      "descricao": "Comércio atacadista de ferragens e ferramentas",
+      "pai": "46.7"
+    },
+    {
+      "codigo": "46.73-7",
+      "descricao": "Comércio atacadista de material elétrico",
+      "pai": "46.7"
+    },
+    {
+      "codigo": "46.74-5",
+      "descricao": "Comércio atacadista de cimento",
+      "pai": "46.7"
+    },
+    {
+      "codigo": "46.79-6",
+      "descricao": "Comércio atacadista especializado de materiais de construção não especificados anteriormente e de materiais de construção em geral",
+      "pai": "46.7"
+    },
+    {
+      "codigo": "46.81-8",
+      "descricao": "Comércio atacadista de combustíveis sólidos, líquidos e gasosos, exceto gás natural e GLP",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.82-6",
+      "descricao": "Comércio atacadista de gás liquefeito de petróleo (GLP)",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.83-4",
+      "descricao": "Comércio atacadista de defensivos agrícolas, adubos, fertilizantes e corretivos do solo",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.84-2",
+      "descricao": "Comércio atacadista de produtos químicos e petroquímicos, exceto agroquímicos",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.85-1",
+      "descricao": "Comércio atacadista de produtos siderúrgicos e metalúrgicos, exceto para construção",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.86-9",
+      "descricao": "Comércio atacadista de papel e papelão em bruto e de embalagens",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.87-7",
+      "descricao": "Comércio atacadista de resíduos e sucatas",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.89-3",
+      "descricao": "Comércio atacadista especializado de outros produtos intermediários não especificados anteriormente",
+      "pai": "46.8"
+    },
+    {
+      "codigo": "46.91-5",
+      "descricao": "Comércio atacadista de mercadorias em geral, com predominância de produtos alimentícios",
+      "pai": "46.9"
+    },
+    {
+      "codigo": "46.92-3",
+      "descricao": "Comércio atacadista de mercadorias em geral, com predominância de insumos agropecuários",
+      "pai": "46.9"
+    },
+    {
+      "codigo": "46.93-1",
+      "descricao": "Comércio atacadista de mercadorias em geral, sem predominância de alimentos ou de insumos agropecuários",
+      "pai": "46.9"
+    },
+    {
+      "codigo": "47.11-3",
+      "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - hipermercados e supermercados",
+      "pai": "47.1"
+    },
+    {
+      "codigo": "47.12-1",
+      "descricao": "Comércio varejista de mercadorias em geral, com\npredominância de produtos alimentícios - minimercados,\nmercearias e armazéns",
+      "pai": "47.1"
+    },
+    {
+      "codigo": "47.13-0",
+      "descricao": "Comércio varejista de mercadorias em geral, sem predominância de produtos alimentícios",
+      "pai": "47.1"
+    },
+    {
+      "codigo": "47.21-1",
+      "descricao": "Comércio varejista de produtos de padaria, laticínio, doces, balas e semelhantes",
+      "pai": "47.2"
+    },
+    {
+      "codigo": "47.22-9",
+      "descricao": "Comércio varejista de carnes e pescados - açougues e peixarias",
+      "pai": "47.2"
+    },
+    {
+      "codigo": "47.23-7",
+      "descricao": "Comércio varejista de bebidas",
+      "pai": "47.2"
+    },
+    {
+      "codigo": "47.24-5",
+      "descricao": "Comércio varejista de hortifrutigranjeiros",
+      "pai": "47.2"
+    },
+    {
+      "codigo": "47.29-6",
+      "descricao": "Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente; produtos do fumo",
+      "pai": "47.2"
+    },
+    {
+      "codigo": "47.31-8",
+      "descricao": "Comércio varejista de combustíveis para veículos automotores",
+      "pai": "47.3"
+    },
+    {
+      "codigo": "47.32-6",
+      "descricao": "Comércio varejista de lubrificantes",
+      "pai": "47.3"
+    },
+    {
+      "codigo": "47.41-5",
+      "descricao": "Comércio varejista de tintas e materiais para pintura",
+      "pai": "47.4"
+    },
+    {
+      "codigo": "47.42-3",
+      "descricao": "Comércio varejista de material elétrico",
+      "pai": "47.4"
+    },
+    {
+      "codigo": "47.43-1",
+      "descricao": "Comércio varejista de vidros",
+      "pai": "47.4"
+    },
+    {
+      "codigo": "47.44-0",
+      "descricao": "Comércio varejista de ferragens, madeira e materiais de construção",
+      "pai": "47.4"
+    },
+    {
+      "codigo": "47.51-2",
+      "descricao": "Comércio varejista especializado de equipamentos e suprimentos de informática",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.52-1",
+      "descricao": "Comércio varejista especializado de equipamentos de telefonia e comunicação",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.53-9",
+      "descricao": "Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.54-7",
+      "descricao": "Comércio varejista especializado de móveis, colchoaria e artigos de iluminação",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.55-5",
+      "descricao": "Comércio varejista especializado de tecidos e artigos de cama, mesa e banho",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.56-3",
+      "descricao": "Comércio varejista especializado de instrumentos musicais e acessórios",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.57-1",
+      "descricao": "Comércio varejista especializado de peças e acessórios para aparelhos eletroeletrônicos para uso doméstico, exceto informática e comunicação",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.59-8",
+      "descricao": "Comércio varejista de artigos de uso doméstico não especificados anteriormente",
+      "pai": "47.5"
+    },
+    {
+      "codigo": "47.61-0",
+      "descricao": "Comércio varejista de livros, jornais, revistas e papelaria",
+      "pai": "47.6"
+    },
+    {
+      "codigo": "47.62-8",
+      "descricao": "Comércio varejista de discos, CDs, DVDs e fitas",
+      "pai": "47.6"
+    },
+    {
+      "codigo": "47.63-6",
+      "descricao": "Comércio varejista de artigos recreativos e esportivos",
+      "pai": "47.6"
+    },
+    {
+      "codigo": "47.71-7",
+      "descricao": "Comércio varejista de produtos farmacêuticos para uso humano e veterinário",
+      "pai": "47.7"
+    },
+    {
+      "codigo": "47.72-5",
+      "descricao": "Comércio varejista de cosméticos, produtos de perfumaria e de higiene pessoal",
+      "pai": "47.7"
+    },
+    {
+      "codigo": "47.73-3",
+      "descricao": "Comércio varejista de artigos médicos e ortopédicos",
+      "pai": "47.7"
+    },
+    {
+      "codigo": "47.74-1",
+      "descricao": "Comércio varejista de artigos de óptica",
+      "pai": "47.7"
+    },
+    {
+      "codigo": "47.81-4",
+      "descricao": "Comércio varejista de artigos do vestuário e acessórios",
+      "pai": "47.8"
+    },
+    {
+      "codigo": "47.82-2",
+      "descricao": "Comércio varejista de calçados e artigos de viagem",
+      "pai": "47.8"
+    },
+    {
+      "codigo": "47.83-1",
+      "descricao": "Comércio varejista de jóias e relógios",
+      "pai": "47.8"
+    },
+    {
+      "codigo": "47.84-9",
+      "descricao": "Comércio varejista de gás liqüefeito de petróleo (GLP)",
+      "pai": "47.8"
+    },
+    {
+      "codigo": "47.85-7",
+      "descricao": "Comércio varejista de artigos usados",
+      "pai": "47.8"
+    },
+    {
+      "codigo": "47.89-0",
+      "descricao": "Comércio varejista de outros produtos novos não especificados anteriormente",
+      "pai": "47.8"
+    },
+    {
+      "codigo": "47.90-3",
+      "descricao": "Comércio ambulante e outros tipos de comércio varejista",
+      "pai": "47.9"
+    },
+    {
+      "codigo": "49.11-6",
+      "descricao": "Transporte ferroviário de carga",
+      "pai": "49.1"
+    },
+    {
+      "codigo": "49.12-4",
+      "descricao": "Transporte metroferroviário de passageiros",
+      "pai": "49.1"
+    },
+    {
+      "codigo": "49.21-3",
+      "descricao": "Transporte rodoviário coletivo de passageiros, com itinerário fixo, municipal e em região metropolitana",
+      "pai": "49.2"
+    },
+    {
+      "codigo": "49.22-1",
+      "descricao": "Transporte rodoviário coletivo de passageiros, com itinerário fixo, intermunicipal, interestadual e internacional",
+      "pai": "49.2"
+    },
+    {
+      "codigo": "49.23-0",
+      "descricao": "Transporte rodoviário de táxi",
+      "pai": "49.2"
+    },
+    {
+      "codigo": "49.24-8",
+      "descricao": "Transporte escolar",
+      "pai": "49.2"
+    },
+    {
+      "codigo": "49.29-9",
+      "descricao": "Transporte rodoviário coletivo de passageiros, sob regime de fretamento, e outros transportes rodoviários não especificados anteriormente",
+      "pai": "49.2"
+    },
+    {
+      "codigo": "49.30-2",
+      "descricao": "Transporte rodoviário de carga",
+      "pai": "49.3"
+    },
+    {
+      "codigo": "49.40-0",
+      "descricao": "Transporte dutoviário",
+      "pai": "49.4"
+    },
+    {
+      "codigo": "49.50-7",
+      "descricao": "Trens turísticos, teleféricos e similares",
+      "pai": "49.5"
+    },
+    {
+      "codigo": "50.11-4",
+      "descricao": "Transporte marítimo de cabotagem",
+      "pai": "50.1"
+    },
+    {
+      "codigo": "50.12-2",
+      "descricao": "Transporte marítimo de longo curso",
+      "pai": "50.1"
+    },
+    {
+      "codigo": "50.21-1",
+      "descricao": "Transporte por navegação interior de carga",
+      "pai": "50.2"
+    },
+    {
+      "codigo": "50.22-0",
+      "descricao": "Transporte por navegação interior de passageiros em linhas regulares",
+      "pai": "50.2"
+    },
+    {
+      "codigo": "50.30-1",
+      "descricao": "Navegação de apoio",
+      "pai": "50.3"
+    },
+    {
+      "codigo": "50.91-2",
+      "descricao": "Transporte por navegação de travessia",
+      "pai": "50.9"
+    },
+    {
+      "codigo": "50.99-8",
+      "descricao": "Transportes aquaviários não especificados anteriormente",
+      "pai": "50.9"
+    },
+    {
+      "codigo": "51.11-1",
+      "descricao": "Transporte aéreo de passageiros regular",
+      "pai": "51.1"
+    },
+    {
+      "codigo": "51.12-9",
+      "descricao": "Transporte aéreo de passageiros não regular",
+      "pai": "51.1"
+    },
+    {
+      "codigo": "51.20-0",
+      "descricao": "Transporte aéreo de carga",
+      "pai": "51.2"
+    },
+    {
+      "codigo": "51.30-7",
+      "descricao": "Transporte espacial",
+      "pai": "51.3"
+    },
+    {
+      "codigo": "52.11-7",
+      "descricao": "Armazenamento",
+      "pai": "52.1"
+    },
+    {
+      "codigo": "52.12-5",
+      "descricao": "Carga e descarga",
+      "pai": "52.1"
+    },
+    {
+      "codigo": "52.21-4",
+      "descricao": "Concessionárias de rodovias, pontes, túneis e serviços relacionados",
+      "pai": "52.2"
+    },
+    {
+      "codigo": "52.22-2",
+      "descricao": "Terminais rodoviários e ferroviários",
+      "pai": "52.2"
+    },
+    {
+      "codigo": "52.23-1",
+      "descricao": "Estacionamento de veículos",
+      "pai": "52.2"
+    },
+    {
+      "codigo": "52.29-0",
+      "descricao": "Atividades auxiliares dos transportes terrestres não especificadas anteriormente",
+      "pai": "52.2"
+    },
+    {
+      "codigo": "52.31-1",
+      "descricao": "Gestão de portos e terminais",
+      "pai": "52.3"
+    },
+    {
+      "codigo": "52.32-0",
+      "descricao": "Atividades de agenciamento marítimo",
+      "pai": "52.3"
+    },
+    {
+      "codigo": "52.39-7",
+      "descricao": "Atividades auxiliares dos transportes aquaviários não especificadas anteriormente",
+      "pai": "52.3"
+    },
+    {
+      "codigo": "52.40-1",
+      "descricao": "Atividades auxiliares dos transportes aéreos",
+      "pai": "52.4"
+    },
+    {
+      "codigo": "52.50-8",
+      "descricao": "Atividades relacionadas à organização do transporte de carga",
+      "pai": "52.5"
+    },
+    {
+      "codigo": "53.10-5",
+      "descricao": "Atividades de Correio",
+      "pai": "53.1"
+    },
+    {
+      "codigo": "53.20-2",
+      "descricao": "Atividades de malote e de entrega",
+      "pai": "53.2"
+    },
+    {
+      "codigo": "55.10-8",
+      "descricao": "Hotéis e similares",
+      "pai": "55.1"
+    },
+    {
+      "codigo": "55.90-6",
+      "descricao": "Outros tipos de alojamento não especificados anteriormente",
+      "pai": "55.9"
+    },
+    {
+      "codigo": "56.11-2",
+      "descricao": "Restaurantes e outros estabelecimentos de serviços de alimentação e bebidas",
+      "pai": "56.1"
+    },
+    {
+      "codigo": "56.12-1",
+      "descricao": "Serviços ambulantes de alimentação",
+      "pai": "56.1"
+    },
+    {
+      "codigo": "56.20-1",
+      "descricao": "Serviços de catering, bufê e outros serviços de comida preparada",
+      "pai": "56.2"
+    },
+    {
+      "codigo": "58.11-5",
+      "descricao": "Edição de livros",
+      "pai": "58.1"
+    },
+    {
+      "codigo": "58.12-3",
+      "descricao": "Edição de jornais",
+      "pai": "58.1"
+    },
+    {
+      "codigo": "58.13-1",
+      "descricao": "Edição de revistas",
+      "pai": "58.1"
+    },
+    {
+      "codigo": "58.19-1",
+      "descricao": "Edição de cadastros, listas e outros produtos gráficos",
+      "pai": "58.1"
+    },
+    {
+      "codigo": "58.21-2",
+      "descricao": "Edição integrada à impressão de livros",
+      "pai": "58.2"
+    },
+    {
+      "codigo": "58.22-1",
+      "descricao": "Edição integrada à impressão de jornais",
+      "pai": "58.2"
+    },
+    {
+      "codigo": "58.23-9",
+      "descricao": "Edição integrada à impressão de revistas",
+      "pai": "58.2"
+    },
+    {
+      "codigo": "58.29-8",
+      "descricao": "Edição integrada à impressão de cadastros, listas e outros produtos gráficos",
+      "pai": "58.2"
+    },
+    {
+      "codigo": "59.11-1",
+      "descricao": "Atividades de produção cinematográfica, de vídeos e de programas de televisão",
+      "pai": "59.1"
+    },
+    {
+      "codigo": "59.12-0",
+      "descricao": "Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão",
+      "pai": "59.1"
+    },
+    {
+      "codigo": "59.13-8",
+      "descricao": "Distribuição cinematográfica, de vídeo e de programas de televisão",
+      "pai": "59.1"
+    },
+    {
+      "codigo": "59.14-6",
+      "descricao": "Atividades de exibição cinematográfica",
+      "pai": "59.1"
+    },
+    {
+      "codigo": "59.20-1",
+      "descricao": "Atividades de gravação de som e de edição de música",
+      "pai": "59.2"
+    },
+    {
+      "codigo": "60.10-1",
+      "descricao": "Atividades de rádio",
+      "pai": "60.1"
+    },
+    {
+      "codigo": "60.21-7",
+      "descricao": "Atividades de televisão aberta",
+      "pai": "60.2"
+    },
+    {
+      "codigo": "60.22-5",
+      "descricao": "Programadoras e atividades relacionadas à televisão por assinatura",
+      "pai": "60.2"
+    },
+    {
+      "codigo": "61.10-8",
+      "descricao": "Telecomunicações por fio",
+      "pai": "61.1"
+    },
+    {
+      "codigo": "61.20-5",
+      "descricao": "Telecomunicações sem fio",
+      "pai": "61.2"
+    },
+    {
+      "codigo": "61.30-2",
+      "descricao": "Telecomunicações por satélite",
+      "pai": "61.3"
+    },
+    {
+      "codigo": "61.41-8",
+      "descricao": "Operadoras de televisão por assinatura por cabo",
+      "pai": "61.4"
+    },
+    {
+      "codigo": "61.42-6",
+      "descricao": "Operadoras de televisão por assinatura por micro-ondas",
+      "pai": "61.4"
+    },
+    {
+      "codigo": "61.43-4",
+      "descricao": "Operadoras de televisão por assinatura por satélite",
+      "pai": "61.4"
+    },
+    {
+      "codigo": "61.90-6",
+      "descricao": "Outras atividades de telecomunicações",
+      "pai": "61.9"
+    },
+    {
+      "codigo": "62.01-5",
+      "descricao": "Desenvolvimento de programas de computador sob encomenda",
+      "pai": "62.0"
+    },
+    {
+      "codigo": "62.02-3",
+      "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis",
+      "pai": "62.0"
+    },
+    {
+      "codigo": "62.03-1",
+      "descricao": "Desenvolvimento e licenciamento de programas de computador não customizáveis",
+      "pai": "62.0"
+    },
+    {
+      "codigo": "62.04-0",
+      "descricao": "Consultoria em tecnologia da informação",
+      "pai": "62.0"
+    },
+    {
+      "codigo": "62.09-1",
+      "descricao": "Suporte técnico, manutenção e outros serviços em tecnologia da informação",
+      "pai": "62.0"
+    },
+    {
+      "codigo": "63.11-9",
+      "descricao": "Tratamento de dados, provedores de serviços de aplicação e serviços de hospedagem na Internet",
+      "pai": "63.1"
+    },
+    {
+      "codigo": "63.19-4",
+      "descricao": "Portais, provedores de conteúdo e outros serviços de informação na Internet",
+      "pai": "63.1"
+    },
+    {
+      "codigo": "63.91-7",
+      "descricao": "Agências de notícias",
+      "pai": "63.9"
+    },
+    {
+      "codigo": "63.99-2",
+      "descricao": "Outras atividades de prestação de serviços de informação não especificadas anteriormente",
+      "pai": "63.9"
+    },
+    {
+      "codigo": "64.10-7",
+      "descricao": "Banco Central",
+      "pai": "64.1"
+    },
+    {
+      "codigo": "64.21-2",
+      "descricao": "Bancos comerciais",
+      "pai": "64.2"
+    },
+    {
+      "codigo": "64.22-1",
+      "descricao": "Bancos múltiplos, com carteira comercial",
+      "pai": "64.2"
+    },
+    {
+      "codigo": "64.23-9",
+      "descricao": "Caixas econômicas",
+      "pai": "64.2"
+    },
+    {
+      "codigo": "64.24-7",
+      "descricao": "Crédito cooperativo",
+      "pai": "64.2"
+    },
+    {
+      "codigo": "64.31-0",
+      "descricao": "Bancos múltiplos, sem carteira comercial",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.32-8",
+      "descricao": "Bancos de investimento",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.33-6",
+      "descricao": "Bancos de desenvolvimento",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.34-4",
+      "descricao": "Agências de fomento",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.35-2",
+      "descricao": "Crédito imobiliário",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.36-1",
+      "descricao": "Sociedades de crédito, financiamento e investimento - financeiras",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.37-9",
+      "descricao": "Sociedades de crédito ao microempreendedor",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.38-7",
+      "descricao": "Bancos de câmbio e outras instituições de intermediação não monetária",
+      "pai": "64.3"
+    },
+    {
+      "codigo": "64.40-9",
+      "descricao": "Arrendamento mercantil",
+      "pai": "64.4"
+    },
+    {
+      "codigo": "64.50-6",
+      "descricao": "Sociedades de capitalização",
+      "pai": "64.5"
+    },
+    {
+      "codigo": "64.61-1",
+      "descricao": "Holdings de instituições financeiras",
+      "pai": "64.6"
+    },
+    {
+      "codigo": "64.62-0",
+      "descricao": "Holdings de instituições não financeiras",
+      "pai": "64.6"
+    },
+    {
+      "codigo": "64.63-8",
+      "descricao": "Outras sociedades de participação, exceto holdings",
+      "pai": "64.6"
+    },
+    {
+      "codigo": "64.70-1",
+      "descricao": "Fundos de investimento",
+      "pai": "64.7"
+    },
+    {
+      "codigo": "64.91-3",
+      "descricao": "Sociedades de fomento mercantil - factoring",
+      "pai": "64.9"
+    },
+    {
+      "codigo": "64.92-1",
+      "descricao": "Securitização de créditos",
+      "pai": "64.9"
+    },
+    {
+      "codigo": "64.93-0",
+      "descricao": "Administração de consórcios para aquisição de bens e direitos",
+      "pai": "64.9"
+    },
+    {
+      "codigo": "64.99-9",
+      "descricao": "Outras atividades de serviços financeiros não especificadas anteriormente",
+      "pai": "64.9"
+    },
+    {
+      "codigo": "65.11-1",
+      "descricao": "Seguros de vida",
+      "pai": "65.1"
+    },
+    {
+      "codigo": "65.12-0",
+      "descricao": "Seguros não vida",
+      "pai": "65.1"
+    },
+    {
+      "codigo": "65.20-1",
+      "descricao": "Seguros-saúde",
+      "pai": "65.2"
+    },
+    {
+      "codigo": "65.30-8",
+      "descricao": "Resseguros",
+      "pai": "65.3"
+    },
+    {
+      "codigo": "65.41-3",
+      "descricao": "Previdência complementar fechada",
+      "pai": "65.4"
+    },
+    {
+      "codigo": "65.42-1",
+      "descricao": "Previdência complementar aberta",
+      "pai": "65.4"
+    },
+    {
+      "codigo": "65.50-2",
+      "descricao": "Planos de saúde",
+      "pai": "65.5"
+    },
+    {
+      "codigo": "66.11-8",
+      "descricao": "Administração de bolsas e mercados de balcão organizados",
+      "pai": "66.1"
+    },
+    {
+      "codigo": "66.12-6",
+      "descricao": "Atividades de intermediários em transações de títulos, valores mobiliários e mercadorias",
+      "pai": "66.1"
+    },
+    {
+      "codigo": "66.13-4",
+      "descricao": "Administração de cartões de crédito",
+      "pai": "66.1"
+    },
+    {
+      "codigo": "66.19-3",
+      "descricao": "Atividades auxiliares dos serviços financeiros não especificadas anteriormente",
+      "pai": "66.1"
+    },
+    {
+      "codigo": "66.21-5",
+      "descricao": "Avaliação de riscos e perdas",
+      "pai": "66.2"
+    },
+    {
+      "codigo": "66.22-3",
+      "descricao": "Corretores e agentes de seguros, de planos de previdência complementar e de saúde",
+      "pai": "66.2"
+    },
+    {
+      "codigo": "66.29-1",
+      "descricao": "Atividades auxiliares dos seguros, da previdência complementar e dos planos de saúde não especificadas anteriormente",
+      "pai": "66.2"
+    },
+    {
+      "codigo": "66.30-4",
+      "descricao": "Atividades de administração de fundos por contrato ou\ncomissão",
+      "pai": "66.3"
+    },
+    {
+      "codigo": "68.10-2",
+      "descricao": "Atividades imobiliárias de imóveis próprios",
+      "pai": "68.1"
+    },
+    {
+      "codigo": "68.21-8",
+      "descricao": "Intermediação na compra, venda e aluguel de imóveis",
+      "pai": "68.2"
+    },
+    {
+      "codigo": "68.22-6",
+      "descricao": "Gestão e administração da propriedade imobiliária",
+      "pai": "68.2"
+    },
+    {
+      "codigo": "69.11-7",
+      "descricao": "Atividades jurídicas, exceto cartórios",
+      "pai": "69.1"
+    },
+    {
+      "codigo": "69.12-5",
+      "descricao": "Cartórios",
+      "pai": "69.1"
+    },
+    {
+      "codigo": "69.20-6",
+      "descricao": "Atividades de contabilidade, consultoria e auditoria contábil e tributária",
+      "pai": "69.2"
+    },
+    {
+      "codigo": "70.10-7",
+      "descricao": "Sedes de empresas e unidades administrativas locais",
+      "pai": "70.1"
+    },
+    {
+      "codigo": "70.20-4",
+      "descricao": "Atividades de consultoria em gestão empresarial",
+      "pai": "70.2"
+    },
+    {
+      "codigo": "71.11-1",
+      "descricao": "Serviços de arquitetura",
+      "pai": "71.1"
+    },
+    {
+      "codigo": "71.12-0",
+      "descricao": "Serviços de engenharia",
+      "pai": "71.1"
+    },
+    {
+      "codigo": "71.19-7",
+      "descricao": "Atividades técnicas relacionadas à arquitetura e engenharia",
+      "pai": "71.1"
+    },
+    {
+      "codigo": "71.20-1",
+      "descricao": "Testes e análises técnicas",
+      "pai": "71.2"
+    },
+    {
+      "codigo": "72.10-0",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências físicas e naturais",
+      "pai": "72.1"
+    },
+    {
+      "codigo": "72.20-7",
+      "descricao": "Pesquisa e desenvolvimento experimental em ciências sociais e humanas",
+      "pai": "72.2"
+    },
+    {
+      "codigo": "73.11-4",
+      "descricao": "Agências de publicidade",
+      "pai": "73.1"
+    },
+    {
+      "codigo": "73.12-2",
+      "descricao": "Agenciamento de espaços para publicidade, exceto em veículos de comunicação",
+      "pai": "73.1"
+    },
+    {
+      "codigo": "73.19-0",
+      "descricao": "Atividades de publicidade não especificadas anteriormente",
+      "pai": "73.1"
+    },
+    {
+      "codigo": "73.20-3",
+      "descricao": "Pesquisas de mercado e de opinião pública",
+      "pai": "73.2"
+    },
+    {
+      "codigo": "74.10-2",
+      "descricao": "Design e decoração de interiores",
+      "pai": "74.1"
+    },
+    {
+      "codigo": "74.20-0",
+      "descricao": "Atividades fotográficas e similares",
+      "pai": "74.2"
+    },
+    {
+      "codigo": "74.90-1",
+      "descricao": "Atividades profissionais, científicas e técnicas não especificadas anteriormente",
+      "pai": "74.9"
+    },
+    {
+      "codigo": "75.00-1",
+      "descricao": "Atividades veterinárias",
+      "pai": "75.0"
+    },
+    {
+      "codigo": "77.11-0",
+      "descricao": "Locação de automóveis sem condutor",
+      "pai": "77.1"
+    },
+    {
+      "codigo": "77.19-5",
+      "descricao": "Locação de meios de transporte, exceto automóveis, sem condutor",
+      "pai": "77.1"
+    },
+    {
+      "codigo": "77.21-7",
+      "descricao": "Aluguel de equipamentos recreativos e esportivos",
+      "pai": "77.2"
+    },
+    {
+      "codigo": "77.22-5",
+      "descricao": "Aluguel de fitas de vídeo, DVDs e similares",
+      "pai": "77.2"
+    },
+    {
+      "codigo": "77.23-3",
+      "descricao": "Aluguel de objetos do vestuário, jóias e acessórios",
+      "pai": "77.2"
+    },
+    {
+      "codigo": "77.29-2",
+      "descricao": "Aluguel de objetos pessoais e domésticos não especificados anteriormente",
+      "pai": "77.2"
+    },
+    {
+      "codigo": "77.31-4",
+      "descricao": "Aluguel de máquinas e equipamentos agrícolas sem operador",
+      "pai": "77.3"
+    },
+    {
+      "codigo": "77.32-2",
+      "descricao": "Aluguel de máquinas e equipamentos para construção sem operador",
+      "pai": "77.3"
+    },
+    {
+      "codigo": "77.33-1",
+      "descricao": "Aluguel de máquinas e equipamentos para escritório",
+      "pai": "77.3"
+    },
+    {
+      "codigo": "77.39-0",
+      "descricao": "Aluguel de máquinas e equipamentos não especificados anteriormente",
+      "pai": "77.3"
+    },
+    {
+      "codigo": "77.40-3",
+      "descricao": "Gestão de ativos intangíveis não financeiros",
+      "pai": "77.4"
+    },
+    {
+      "codigo": "78.10-8",
+      "descricao": "Seleção e agenciamento de mão de obra",
+      "pai": "78.1"
+    },
+    {
+      "codigo": "78.20-5",
+      "descricao": "Locação de mão de obra temporária",
+      "pai": "78.2"
+    },
+    {
+      "codigo": "78.30-2",
+      "descricao": "Fornecimento e gestão de recursos humanos para terceiros",
+      "pai": "78.3"
+    },
+    {
+      "codigo": "79.11-2",
+      "descricao": "Agências de viagens",
+      "pai": "79.1"
+    },
+    {
+      "codigo": "79.12-1",
+      "descricao": "Operadores turísticos",
+      "pai": "79.1"
+    },
+    {
+      "codigo": "79.90-2",
+      "descricao": "Serviços de reservas e outros serviços de turismo não especificados anteriormente",
+      "pai": "79.9"
+    },
+    {
+      "codigo": "80.11-1",
+      "descricao": "Atividades de vigilância e segurança privada",
+      "pai": "80.1"
+    },
+    {
+      "codigo": "80.12-9",
+      "descricao": "Atividades de transporte de valores",
+      "pai": "80.1"
+    },
+    {
+      "codigo": "80.20-0",
+      "descricao": "Atividades de monitoramento de sistemas de segurança",
+      "pai": "80.2"
+    },
+    {
+      "codigo": "80.30-7",
+      "descricao": "Atividades de investigação particular",
+      "pai": "80.3"
+    },
+    {
+      "codigo": "81.11-7",
+      "descricao": "Serviços combinados para apoio a edifícios, exceto condomínios prediais",
+      "pai": "81.1"
+    },
+    {
+      "codigo": "81.12-5",
+      "descricao": "Condomínios prediais",
+      "pai": "81.1"
+    },
+    {
+      "codigo": "81.21-4",
+      "descricao": "Limpeza em prédios e em domicílios",
+      "pai": "81.2"
+    },
+    {
+      "codigo": "81.22-2",
+      "descricao": "Imunização e controle de pragas urbanas",
+      "pai": "81.2"
+    },
+    {
+      "codigo": "81.29-0",
+      "descricao": "Atividades de limpeza não especificadas anteriormente",
+      "pai": "81.2"
+    },
+    {
+      "codigo": "81.30-3",
+      "descricao": "Atividades paisagísticas",
+      "pai": "81.3"
+    },
+    {
+      "codigo": "82.11-3",
+      "descricao": "Serviços combinados de escritório e apoio administrativo",
+      "pai": "82.1"
+    },
+    {
+      "codigo": "82.19-9",
+      "descricao": "Fotocópias, preparação de documentos e outros serviços especializados de apoio administrativo",
+      "pai": "82.1"
+    },
+    {
+      "codigo": "82.20-2",
+      "descricao": "Atividades de teleatendimento",
+      "pai": "82.2"
+    },
+    {
+      "codigo": "82.30-0",
+      "descricao": "Atividades de organização de eventos, exceto culturais e esportivos",
+      "pai": "82.3"
+    },
+    {
+      "codigo": "82.91-1",
+      "descricao": "Atividades de cobrança e informações cadastrais",
+      "pai": "82.9"
+    },
+    {
+      "codigo": "82.92-0",
+      "descricao": "Envasamento e empacotamento sob contrato",
+      "pai": "82.9"
+    },
+    {
+      "codigo": "82.99-7",
+      "descricao": "Atividades de serviços prestados principalmente às empresas não especificadas anteriormente",
+      "pai": "82.9"
+    },
+    {
+      "codigo": "84.11-6",
+      "descricao": "Administração pública em geral",
+      "pai": "84.1"
+    },
+    {
+      "codigo": "84.12-4",
+      "descricao": "Regulação das atividades de saúde, educação, serviços culturais e outros serviços sociais",
+      "pai": "84.1"
+    },
+    {
+      "codigo": "84.13-2",
+      "descricao": "Regulação das atividades econômicas",
+      "pai": "84.1"
+    },
+    {
+      "codigo": "84.21-3",
+      "descricao": "Relações exteriores",
+      "pai": "84.2"
+    },
+    {
+      "codigo": "84.22-1",
+      "descricao": "Defesa",
+      "pai": "84.2"
+    },
+    {
+      "codigo": "84.23-0",
+      "descricao": "Justiça",
+      "pai": "84.2"
+    },
+    {
+      "codigo": "84.24-8",
+      "descricao": "Segurança e ordem pública",
+      "pai": "84.2"
+    },
+    {
+      "codigo": "84.25-6",
+      "descricao": "Defesa Civil",
+      "pai": "84.2"
+    },
+    {
+      "codigo": "84.30-2",
+      "descricao": "Seguridade social obrigatória",
+      "pai": "84.3"
+    },
+    {
+      "codigo": "85.11-2",
+      "descricao": "Educação infantil - creche",
+      "pai": "85.1"
+    },
+    {
+      "codigo": "85.12-1",
+      "descricao": "Educação infantil - pré-escola",
+      "pai": "85.1"
+    },
+    {
+      "codigo": "85.13-9",
+      "descricao": "Ensino fundamental",
+      "pai": "85.1"
+    },
+    {
+      "codigo": "85.20-1",
+      "descricao": "Ensino médio",
+      "pai": "85.2"
+    },
+    {
+      "codigo": "85.31-7",
+      "descricao": "Educação superior - graduação",
+      "pai": "85.3"
+    },
+    {
+      "codigo": "85.32-5",
+      "descricao": "Educação superior - graduação e pós-graduação",
+      "pai": "85.3"
+    },
+    {
+      "codigo": "85.33-3",
+      "descricao": "Educação superior - pós-graduação e extensão",
+      "pai": "85.3"
+    },
+    {
+      "codigo": "85.41-4",
+      "descricao": "Educação profissional de nível técnico",
+      "pai": "85.4"
+    },
+    {
+      "codigo": "85.42-2",
+      "descricao": "Educação profissional de nível tecnológico",
+      "pai": "85.4"
+    },
+    {
+      "codigo": "85.50-3",
+      "descricao": "Atividades de apoio à educação",
+      "pai": "85.5"
+    },
+    {
+      "codigo": "85.91-1",
+      "descricao": "Ensino de esportes",
+      "pai": "85.9"
+    },
+    {
+      "codigo": "85.92-9",
+      "descricao": "Ensino de arte e cultura",
+      "pai": "85.9"
+    },
+    {
+      "codigo": "85.93-7",
+      "descricao": "Ensino de idiomas",
+      "pai": "85.9"
+    },
+    {
+      "codigo": "85.99-6",
+      "descricao": "Atividades de ensino não especificadas anteriormente",
+      "pai": "85.9"
+    },
+    {
+      "codigo": "86.10-1",
+      "descricao": "Atividades de atendimento hospitalar",
+      "pai": "86.1"
+    },
+    {
+      "codigo": "86.21-6",
+      "descricao": "Serviços móveis de atendimento a urgências",
+      "pai": "86.2"
+    },
+    {
+      "codigo": "86.22-4",
+      "descricao": "Serviços de remoção de pacientes, exceto os serviços móveis de atendimento a urgências",
+      "pai": "86.2"
+    },
+    {
+      "codigo": "86.30-5",
+      "descricao": "Atividades de atenção ambulatorial executadas por médicos e odontólogos",
+      "pai": "86.3"
+    },
+    {
+      "codigo": "86.40-2",
+      "descricao": "Atividades de serviços de complementação diagnóstica e terapêutica",
+      "pai": "86.4"
+    },
+    {
+      "codigo": "86.50-0",
+      "descricao": "Atividades de profissionais da área de saúde, exceto médicos e odontólogos",
+      "pai": "86.5"
+    },
+    {
+      "codigo": "86.60-7",
+      "descricao": "Atividades de apoio à gestão de saúde",
+      "pai": "86.6"
+    },
+    {
+      "codigo": "86.90-9",
+      "descricao": "Atividades de atenção à saúde humana não especificadas anteriormente",
+      "pai": "86.9"
+    },
+    {
+      "codigo": "87.11-5",
+      "descricao": "Atividades de assistência a idosos, deficientes físicos, imunodeprimidos e convalescentes prestadas em residências coletivas e particulares",
+      "pai": "87.1"
+    },
+    {
+      "codigo": "87.12-3",
+      "descricao": "Atividades de fornecimento de infraestrutura de apoio e assistência a paciente no domicílio",
+      "pai": "87.1"
+    },
+    {
+      "codigo": "87.20-4",
+      "descricao": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência\nquímica",
+      "pai": "87.2"
+    },
+    {
+      "codigo": "87.30-1",
+      "descricao": "Atividades de assistência social prestadas em residências coletivas e particulares",
+      "pai": "87.3"
+    },
+    {
+      "codigo": "88.00-6",
+      "descricao": "Serviços de assistência social sem alojamento",
+      "pai": "88.0"
+    },
+    {
+      "codigo": "90.01-9",
+      "descricao": "Artes cênicas, espetáculos e atividades complementares",
+      "pai": "90.0"
+    },
+    {
+      "codigo": "90.02-7",
+      "descricao": "Criação artística",
+      "pai": "90.0"
+    },
+    {
+      "codigo": "90.03-5",
+      "descricao": "Gestão de espaços para artes cênicas, espetáculos e outras atividades artísticas",
+      "pai": "90.0"
+    },
+    {
+      "codigo": "91.01-5",
+      "descricao": "Atividades de bibliotecas e arquivos",
+      "pai": "91.0"
+    },
+    {
+      "codigo": "91.02-3",
+      "descricao": "Atividades de museus e de exploração, restauração artística\ne conservação de lugares e prédios históricos e atrações\nsimilares",
+      "pai": "91.0"
+    },
+    {
+      "codigo": "91.03-1",
+      "descricao": "Atividades de jardins botânicos, zoológicos, parques nacionais, reservas ecológicas e áreas de proteção ambiental",
+      "pai": "91.0"
+    },
+    {
+      "codigo": "92.00-3",
+      "descricao": "Atividades de exploração de jogos de azar e apostas",
+      "pai": "92.0"
+    },
+    {
+      "codigo": "93.11-5",
+      "descricao": "Gestão de instalações de esportes",
+      "pai": "93.1"
+    },
+    {
+      "codigo": "93.12-3",
+      "descricao": "Clubes sociais, esportivos e similares",
+      "pai": "93.1"
+    },
+    {
+      "codigo": "93.13-1",
+      "descricao": "Atividades de condicionamento físico",
+      "pai": "93.1"
+    },
+    {
+      "codigo": "93.19-1",
+      "descricao": "Atividades esportivas não especificadas anteriormente",
+      "pai": "93.1"
+    },
+    {
+      "codigo": "93.21-2",
+      "descricao": "Parques de diversão e parques temáticos",
+      "pai": "93.2"
+    },
+    {
+      "codigo": "93.29-8",
+      "descricao": "Atividades de recreação e lazer não especificadas\nanteriormente",
+      "pai": "93.2"
+    },
+    {
+      "codigo": "94.11-1",
+      "descricao": "Atividades de organizações associativas patronais e empresariais",
+      "pai": "94.1"
+    },
+    {
+      "codigo": "94.12-0",
+      "descricao": "Atividades de organizações associativas profissionais",
+      "pai": "94.1"
+    },
+    {
+      "codigo": "94.20-1",
+      "descricao": "Atividades de organizações sindicais",
+      "pai": "94.2"
+    },
+    {
+      "codigo": "94.30-8",
+      "descricao": "Atividades de associações de defesa de direitos sociais",
+      "pai": "94.3"
+    },
+    {
+      "codigo": "94.91-0",
+      "descricao": "Atividades de organizações religiosas",
+      "pai": "94.9"
+    },
+    {
+      "codigo": "94.92-8",
+      "descricao": "Atividades de organizações políticas",
+      "pai": "94.9"
+    },
+    {
+      "codigo": "94.93-6",
+      "descricao": "Atividades de organizações associativas ligadas à cultura\ne à arte",
+      "pai": "94.9"
+    },
+    {
+      "codigo": "94.99-5",
+      "descricao": "Atividades associativas não especificadas anteriormente",
+      "pai": "94.9"
+    },
+    {
+      "codigo": "95.11-8",
+      "descricao": "Reparação e manutenção de computadores e de equipamentos periféricos",
+      "pai": "95.1"
+    },
+    {
+      "codigo": "95.12-6",
+      "descricao": "Reparação e manutenção de equipamentos de comunicação",
+      "pai": "95.1"
+    },
+    {
+      "codigo": "95.21-5",
+      "descricao": "Reparação e manutenção de equipamentos eletroeletrônicos de uso pessoal e doméstico",
+      "pai": "95.2"
+    },
+    {
+      "codigo": "95.29-1",
+      "descricao": "Reparação e manutenção de objetos e equipamentos pessoais e domésticos não especificados anteriormente",
+      "pai": "95.2"
+    },
+    {
+      "codigo": "96.01-7",
+      "descricao": "Lavanderias, tinturarias e toalheiros",
+      "pai": "96.0"
+    },
+    {
+      "codigo": "96.02-5",
+      "descricao": "Cabeleireiros e outras atividades de tratamento de beleza",
+      "pai": "96.0"
+    },
+    {
+      "codigo": "96.03-3",
+      "descricao": "Atividades funerárias e serviços relacionados",
+      "pai": "96.0"
+    },
+    {
+      "codigo": "96.09-2",
+      "descricao": "Atividades de serviços pessoais não especificadas anteriormente",
+      "pai": "96.0"
+    },
+    {
+      "codigo": "97.00-5",
+      "descricao": "Serviços domésticos",
+      "pai": "97.0"
+    },
+    {
+      "codigo": "99.00-8",
+      "descricao": "Organismos internacionais e outras instituições extraterritoriais",
+      "pai": "99.0"
+    }
+  ]
+}

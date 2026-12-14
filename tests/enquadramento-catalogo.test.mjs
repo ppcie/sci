@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {codigo,combina,normalizarSubclasses,lerHistorico,criarCatalogo,FONTE_HISTORICA} from '../src/lib/enquadramento/catalogo.mjs';
+// Fixtures sintéticas para testar o cruzamento, não são dados oficiais.
+const sub=[{cnae:'0111-3/01',descricao:'Atividade de teste rural'},{cnae:'4751-2/00',descricao:'Comércio varejista de equipamentos de informática'},{cnae:'0000-0/01',descricao:'Atividade inédita fictícia'},{cnae:'0000-0/02',descricao:'Atividade com código histórico fictício'},{cnae:'0000-0/03',descricao:'Atividade a conferir fictícia'}];
+const a=[{id:'x',cnae:'4751-2/00',atividade:'Equipamentos de informática'},{id:'y',cnae:'4751-2/00',atividade:'Outra descrição técnica'},{id:'z',cnae:'0000-0/04',atividade:'Código anterior'},{id:'r',cnae:'0000-0/03',atividade:'Revisão',requerRevisao:true},{id:'s',cnae:'',atividade:'Sem cadastro próprio'}];
+const b={subclasses:sub,correspondencias:[{cnae23:'0000-0/02',cnae22:'0000-0/04'}]};const c=criarCatalogo(a,b);
+test('normaliza sete dígitos e preserva zeros',()=>assert.equal(codigo('0111301'),'0111-3/01'));
+test('normaliza formato oficial com ponto',()=>assert.equal(codigo('01.11-3/01'),'0111-3/01'));
+test('não inventa código truncado',()=>assert.equal(codigo('111301'),null));
+test('rejeita prefixos e conteúdo inválido',()=>assert.equal(codigo('abc4751200'),null));
+test('busca por nome ignora acento e ordem',()=>assert.equal(c.pesquisar('informática comércio')[0].cnae,'4751-2/00'));
+test('busca por prefixo com zero',()=>assert.equal(c.pesquisar('0111').length,1));
+test('consulta exata preserva múltiplas ocupações',()=>assert.equal(c.consultar('4751200').diretos.length,2));
+test('nome IBGE amplia pesquisa normativa por código',()=>assert.deepEqual(c.pesquisarIT('varejista informática').map(a=>a.id),['x','y']));
+test('descrição original sem CNAE segue pesquisável',()=>assert.equal(c.pesquisarIT('cadastro próprio')[0].id,'s'));
+test('sem correspondência não cria registro normativo',()=>{assert.equal(c.consultar('0000001').estado,'sem_correspondencia_direta');assert.equal(c.pesquisarIT('0000001').length,0)});
+test('histórico não entra como correspondência direta',()=>{const r=c.consultar('0000002');assert.equal(r.estado,'historico_a_conferir');assert.equal(r.anteriores[0].registros[0].id,'z');assert.equal(c.pesquisarIT('0000002').length,0)});
+test('marcação de revisão preservada',()=>assert.equal(c.consultar('0000003').estado,'conferir_fonte'));
+test('diagnóstico distingue ausências em ambas as bases',()=>{const d=c.diagnostico();assert.equal(d.emAmbas,2);assert.equal(d.semCorrespondenciaDireta.length,3);assert.deepEqual(d.codigosITNaoLocalizadosNoIBGE,['0000-0/04']);assert.deepEqual(d.multiplosRegistrosIT,['4751-2/00']);assert.deepEqual(d.somenteRegistrosARevisar,['0000-0/03'])});
+test('consulta inexistente não inventa CNAE',()=>assert.equal(c.consultar('9999999'),null));
+test('normaliza resposta API e valida quantidade',()=>assert.deepEqual(normalizarSubclasses([{id:'0111301',descricao:'Teste'}],1),[{cnae:'0111-3/01',descricao:'Teste'}]));
+test('rejeita resposta incompleta',()=>assert.throws(()=>normalizarSubclasses([{id:'0111301',descricao:'Teste'}])));
+test('rejeita duplicidade na fonte',()=>assert.throws(()=>normalizarSubclasses([{id:'0111301',descricao:'Teste'},{id:'0111301',descricao:'Teste'}],2)));
+test('rejeita descrição ausente',()=>assert.throws(()=>normalizarSubclasses([{id:'0111301'}],1)));
+test('CSV histórico normaliza, deduplica e ignora identidade',()=>assert.deepEqual(lerHistorico('cnae23;cnae22\n0000002;0000004\n0000002;0000004\n4751200;4751200',sub),b.correspondencias));
+test('CSV histórico inválido é bloqueado',()=>assert.throws(()=>lerHistorico('cnae23;cnae22\n9999999;0000004',sub)));
+test('CSV histórico vazio é bloqueado',()=>assert.throws(()=>lerHistorico('cnae23;cnae22',sub)));
+test('base instalada: 1332 subclasses válidas e únicas, sem modificar base IT',()=>{const base=JSON.parse(fs.readFileSync(new URL('../src/data/normativas/ibge/cnae-2.3.json',import.meta.url),'utf8'));const atividades=JSON.parse(fs.readFileSync(new URL('../src/data/normativas/para/atividades.piloto.json',import.meta.url),'utf8'));assert.equal(base.versao,'2.3');assert.equal(base.fonte,FONTE_HISTORICA);assert.equal(normalizarSubclasses(base.subclasses.map(a=>({id:a.cnae,descricao:a.descricao}))).length,1332);assert.equal(atividades.length,1446);const d=criarCatalogo(atividades,base).diagnostico();assert.equal(d.emAmbas+d.semCorrespondenciaDireta.length,1332);});
+
+const real=JSON.parse(fs.readFileSync(new URL('../src/data/normativas/ibge/cnae-2.3.json',import.meta.url),'utf8'));
+const hierarchy=JSON.parse(fs.readFileSync(new URL('../src/data/normativas/ibge/hierarquia-cnae.json',import.meta.url),'utf8'));
+test('base oficial: hierarquia e índice completos',()=>{assert.deepEqual(Object.values(hierarchy).map(a=>a.length),[21,87,285,673]);for(const x of real.subclasses){assert.ok(Number.isInteger(x.paginaNotasPDF)&&x.paginaNotasPDF>=101&&x.paginaNotasPDF<=528);for(const k of ['secao','divisao','grupo','classe'])assert.ok(hierarchy[k].some(y=>y.codigo===x[k]));}assert.equal(real.subclasses.find(a=>a.cnae==='9900-8/00').paginaNotasPDF,528)});
+test('histórico real: 11 mudanças, 6 preferenciais, sem pares em quarentena',()=>{assert.equal(real.correspondencias.length,11);assert.equal(real.correspondencias.filter(a=>a.preferencial).length,6);assert.equal(real.correspondencias.filter(a=>a.parcial22).length,10);assert.equal(real.correspondencias.filter(a=>a.parcial23).length,4);assert.ok(!real.correspondencias.some(a=>['1822-9/00','9609-2/01'].includes(a.cnae23)));});
+test('bar: histórico não atribui risco; indicadores são preservados',()=>{const a=criarCatalogo([{cnae:'5611-2/02',atividade:'Bar antigo'}],real);const r=a.consultar('5611-2/05');assert.equal(r.estado,'historico_a_conferir');assert.equal(r.anteriores[0].parcial22,true);assert.equal(a.pesquisarIT('5611205').length,0)});

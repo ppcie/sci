@@ -1,0 +1,3 @@
+# v0.17.12.1 — Revisão editorial do resumo
+
+Base: v0.17.12. Rótulos revisados conforme aprovação: Potência comercial; Vazão de verificação da sucção; NPSH disponível e requerido; Limite de sucção; Sugestão comercial; pressões de referência. Texto de compatibilidade condicionado à demanda e às verificações de velocidade. Nota final profissional conforme redação aprovada. Mantidos os indicadores de aproximação, o cenário independente, as pendências de NPSH e de regulagem em campo. A potência comercial calculada continua distinta da potência da bomba selecionada. Nenhuma fórmula, catálogo, SVG ou lógica de seleção alterada.

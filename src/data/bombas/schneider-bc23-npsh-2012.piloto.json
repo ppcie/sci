@@ -1,0 +1,12 @@
+{
+  "fonte": "Schneider, Curvas-BC-23.pdf, página 1, revisão 02, março/2012, código 87105901",
+  "modeloOrigem": "BC-23 R 1 1/4",
+  "frequenciaHz": 60,
+  "polos": 2,
+  "bocalSuccaoPol": 2,
+  "bocalRecalquePol": 1.25,
+  "associacao": "Referência gráfica preliminar: geometria nominal, potência, rotor, frequência e polos coincidem com BPI 2025; equivalência da curva NPSH não confirmada pelo fabricante.",
+  "ids": ["bpi-bc-23-r-1-1-4-12.5-197", "bpi-bc-23-r-1-1-4-15-208", "bpi-bc-23-r-1-1-4-20-228"],
+  "pontos": [[13,1.3],[15,1.4],[20,1.6],[25,1.8],[30,2.2],[35,2.7],[36,2.8],[40,3.2],[45,3.8],[46,4.0]],
+  "metodo": "Leitura gráfica aproximada a 0,1 mca; interpolação linear sem extrapolação; recorte entre 13 e 46 m³/h. Curva única no gráfico NPSH da folha."
+}

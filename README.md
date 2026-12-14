@@ -1,19 +1,21 @@
 # EDRIOBRANCO | Segurança Contra Incêndio
 
-Candidato local à v0.10 — não publicado. Primeira área: Hidráulica aplicada à SCI.
+**SCI v0.18.0 — versão consolidada para validação final e publicação. RC2 aprovada funcionalmente em 14/12/2026; publicação ainda não confirmada.**
+
+Portal de ensino de hidráulica aplicada à segurança contra incêndio e apoio ao dimensionamento preliminar de hidrantes e mangotinhos. O código de referência é o snapshot local v0.17.17.3.6.1, aprovado visualmente pelo usuário; as funcionalidades foram congeladas para a consolidação.
 
 ## Executar no VS Code (Windows)
 
-Abra esta pasta (a que contém `package.json`) no VS Code. No terminal CMD, execute:
+Abra a raiz que contém `package.json`. Use Node.js 24 (conforme `engines`) e o lockfile versionado. No terminal CMD:
 
 ```cmd
-npm install
+npm ci
 npm run dev
 ```
 
-Abra a URL informada pelo Astro (geralmente http://localhost:4321/). Ambiente recomendado: Node.js 24 LTS. Este projeto usa a linha Astro 7.4 registrada no padrão tecnológico da home; a configuração Markdown usa o processador unified.
+Abra a URL informada pelo Astro (geralmente http://localhost:4321/). Se as dependências já estiverem instaladas, a consolidação não exige novas dependências.
 
-Para validar, pare o servidor com Ctrl+C e execute:
+Para validar, interrompa o Astro com Ctrl+C e execute separadamente:
 
 ```cmd
 npm test
@@ -22,26 +24,29 @@ npm run build
 npm run preview
 ```
 
-O lockfile será gerado pelo npm install e deverá ser mantido. Não edite `dist/`. Não há repositório Git remoto, workflow de publicação ou DNS configurado neste pacote.
+Não edite `dist/`. O workflow `.github/workflows/deploy.yml` preserva o gatilho de publicação na `main` e passa a exigir `npm test` antes da compilação e do deploy no GitHub Pages. Confirme a instalação da versão definitiva, os testes, a branch e a revisão Git antes de publicar. A configuração `site` aponta para `https://sci.edriobranco.com`; isso não comprova que esta versão esteja online.
 
-## Estrutura
+## Rotas e organização
 
-- `src/data/areas.ts`: catálogo das áreas e disponibilidade.
-- `src/data/modulos.ts`: programa de hidráulica (oito módulos, 81 tópicos), obtido do índice de revisão de 02/12/2026.
-- `src/content/conteudos/<area>/<modulo>/revisao.md`: revisão inicial de cada módulo, com equações e exercícios; os textos explicativos são elaboração didática nova, não transcrição do índice.
-- `src/content.config.ts`: esquema dos metadados da coleção.
-- `src/pages/areas/[area]/[modulo]/[slug].astro`: página dinâmica para todos os conteúdos.
-- `src/lib/calculos.mjs`: oito modelos matemáticos independentes da interface, com tipagem JSDoc e testes Node.
-- `src/components/Calculator.astro`: componente interativo reutilizável.
-- `src/styles/global.css`: identidade visual e responsividade.
-- `public/`: imagens SVG, sem dependência de imagens externas.
+- `/enquadramento/`: assistente de enquadramento normativo no recorte piloto do Pará, com catálogo de atividades e carga de incêndio.
+- `/ferramentas/dimensionamento-hidrantes/`: percurso orientado ou acesso direto, reserva, tubulações, perdas de carga, altura manométrica, potência, seleção comercial, NPSH, jockey, automação e relatório técnico.
+- `src/data/normativas/para/`: bases e critérios normativos do piloto.
+- `src/data/bombas/`: banco multifabricante de 243 configurações (218 principais e 25 jockey).
+- `src/lib/enquadramento/`, `src/lib/hidraulica/`: módulos de cálculo, transferência, persistência e apresentação independentes da interface.
+- `src/content/conteudos/`, `src/data/areas.ts`, `src/data/modulos.ts`: catálogo de conteúdos e módulos de ensino; roteamento dinâmico em `src/pages/areas/`.
+- `src/styles/global.css` e `public/`: identidade visual e recursos SVG.
+- `tests/`: testes Node; `docs/enquadramento/`: decisões, hipóteses, fontes e histórico da ferramenta.
 
-## Expansão
+## Persistência e relatório
 
-Cadastre a área e o módulo em `data` e acrescente Markdown à coleção. Cada conteúdo precisa de título, descrição, área, módulo, slug único no módulo, ordem e tipo (`aula`, `artigo`, `exercicio`). `draft: true` exclui conteúdo das rotas e listas. A chave `tool` opcional aponta para uma ferramenta de `calculos.mjs`. Para habilitar uma área, ajuste `available` e cadastre ao menos um módulo. Verifique unicidade de slugs, ordem e navegação antes de publicar.
+O rascunho fica no navegador, sem sincronização em nuvem; a exportação/importação JSON preserva os dados de entrada (schema 1) e os resultados são recalculados. A RC1 reforça a coerência dos parâmetros normativos com as tabelas cadastradas, sem autenticar a origem do arquivo ou as condições reais da edificação. Exporte um JSON antes de atualizar. Arquivos inconsistentes são rejeitados; arquivos válidos mantêm o mesmo esquema.
+
+O botão de relatório abre uma versão imprimível em A4, com equações renderizadas, esquemas e curvas. Utilize “Salvar como PDF” no navegador. O relatório não é memorial oficial do CBMPA.
 
 ## Qualidade e limites
 
-O conteúdo inicial é uma revisão sintética, não um livro completo nem um manual de dimensionamento. Não contém prescrições normativas. Os exemplos usam dados hipotéticos. Revisar tecnicamente antes da publicação, incluindo fontes bibliográficas, unidades, hipóteses, casos de teste e acessibilidade. O logotipo é uma reconstrução conceitual; substituir pelo componente institucional original da home quando disponível. As dependências ainda precisam ser instaladas e o build validado no ambiente local. O workflow e a integração da home serão tratados apenas após aprovação local.
+Ferramenta didática e de apoio técnico preliminar: recorte normativo parcial; percurso hidráulico uniforme, sem balanceamento de redes ramificadas; seleção comercial sujeita a confirmação documental e condições reais; referências de shut-off inferidas identificadas; cobertura parcial de NPSH. Não substitui projeto aprovado, licenciamento ou avaliação de responsável técnico. Não publicar memoriais reais, informações restritas ou credenciais.
 
-Fonte curricular: `Indice_Revisao_Hidraulica_SCIE_II.pdf` (não incluído no pacote público). Referências técnicas completas a incorporar após revisão editorial.
+Histórico da RC1: `docs/enquadramento/CONSOLIDACAO_v0.18.0-rc.1.md`. Histórico da RC2: `docs/enquadramento/CONSOLIDACAO_v0.18.0-rc.2.md`. O check da RC2 no Windows analisou 169 arquivos: zero erros, zero avisos e 41 hints. O usuário aprovou os sete testes funcionais, incluindo responsividade e PDF. A versão definitiva mantém o código funcional da RC2; repetir test, check e build após instalar. Publicação pendente. Histórico definitivo: `docs/enquadramento/CONSOLIDACAO_v0.18.0.md`.
+
+Mantenha os pacotes e backups em `../_historico/_desenvolvimento/`, fora da raiz SCI, para não incluir arquivos antigos na análise do Astro.

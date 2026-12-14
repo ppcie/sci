@@ -1,0 +1,5 @@
+# v0.17.9.3 — Referência de NPSH BC-23
+
+Fonte: Curvas-BC-23.pdf, página 1, revisão 02, março/2012, código 87105901. A folha BC-23 R 1 1/4 (60 Hz, 2 polos, bocais 2 e 1 1/4 pol.) traz uma curva única NPSH. Os rotores 197, 208 e 228 mm e respectivas potências 12,5, 15 e 20 cv coincidem com o catálogo BPI 2025 p. 60. Associação preliminar, não confirmação de identidade hidráulica. Leitura gráfica arredondada a 0,1 mca; interpolação linear entre 13 e 46 m³/h, sem extrapolação. Não aplicar a outros modelos.
+
+Mantém-se a seleção econômica hidráulica por fabricante, sem exclusão por NPSH estimado. No simulador independente, consulta a 1,5Q como critério adicional, margem Schneider estrita de 0,6 mca, altura limite calculada com perdas fixas do cenário. Para 400 L/min e perda nominal 1,021 mca: NPSHr ≈ 2,8 mca a 36 m³/h; Hs limite ≈ 4,45 m. Hs=4 m atende preliminarmente; Hs=5 m não atende à referência. O limite é estrito e depende das hipóteses ambientais. A Thebe continua sem dados NPSHr. Não confundir com aprovação da bomba; confirmar curva BPI específica, potência absorvida, ponto real e geometria. Não altera curvas HQ ou animação.

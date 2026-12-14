@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calcularAlturaManometrica as calc,lerAlturaGeometrica as ler} from '../src/lib/hidraulica/altura-manometrica.mjs';
+import {calcularSuccao,calcularRecalque} from '../src/lib/hidraulica/perdas-succao.mjs';
+const base={hg:13,perdaS:1.33,perdaR:14.23,pd:40};
+test('exercício manuscrito',()=>assert.ok(Math.abs(calc(base).total-68.56)<1e-10));
+test('altura negativa',()=>assert.ok(Math.abs(calc({...base,hg:-13}).total-42.56)<1e-10));
+test('altura nula é entrada válida',()=>assert.equal(calc({...base,hg:0}).completo,true));
+test('perdas nulas válidas',()=>assert.equal(calc({...base,perdaS:0,perdaR:0}).total,53));
+test('resultado negativo preservado',()=>assert.ok(calc({...base,hg:-100}).total<0));
+test('resultado zero preservado',()=>assert.equal(calc({hg:-40,perdaS:0,perdaR:0,pd:40}).total,0));
+test('dados pendentes não viram zero',()=>{for(const k of Object.keys(base))assert.equal(calc({...base,[k]:null}).total,null);});
+test('rejeita não finitos e texto',()=>{for(const k of Object.keys(base))for(const v of [NaN,Infinity,'13'])assert.equal(calc({...base,[k]:v}).total,null);});
+test('perdas negativas e pressão não positiva inválidas',()=>{for(const k of ['perdaS','perdaR','pd'])assert.equal(calc({...base,[k]:-1}).total,null);assert.equal(calc({...base,pd:0}).total,null);});
+test('overflow não gera resultado',()=>assert.equal(calc({...base,hg:Number.MAX_VALUE,perdaS:Number.MAX_VALUE}).total,null));
+test('sessão preserva zero e negativos, respeita contexto e posição',()=>{for(const hg of ['0','-13','13.5']){const raw=JSON.stringify({contexto:'a',posicao:'superior',hg});assert.equal(ler(raw,'a','superior'),hg);assert.equal(ler(raw,'b','superior'),null);assert.equal(ler(raw,'a','inferior'),null);}assert.equal(ler('inválido','a','superior'),null);});
+test('integração com motores de perdas, sem arredondamento intermediário',()=>{const entrada={qLmin:400,tubo:{dn:80,di:82.8},material:'galvanizado',lr:5.5,pecas:[]};const s=calcularSuccao(entrada),r=calcularRecalque({...entrada,tubo:{dn:65,di:62.68},lr:126.5});assert.ok(s.completo&&r.completo);assert.equal(calc({hg:13,perdaS:s.total,perdaR:r.total,pd:40}).total,13+s.total+r.total+40);});

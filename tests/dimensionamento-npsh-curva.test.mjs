@@ -1,0 +1,13 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+import {consultarNpsh,avaliarNpshReferencia} from '../src/lib/hidraulica/npsh-curva.mjs';
+import {simularSuccao} from '../src/lib/hidraulica/simulador-succao.mjs';
+const folha=JSON.parse(readFileSync(new URL('../src/data/bombas/schneider-bc23-npsh-2012.piloto.json',import.meta.url)));
+const id=folha.ids[1], sim=hs=>simularSuccao({hs,qLmin:400,perdaNominal:1.021,alturaMaxCatalogo:8,margemFabricante:.6});
+test('consulta 36 m³/h para três rotores associados',()=>{for(const i of folha.ids)assert.equal(consultarNpsh(folha,i,36),2.8);});
+test('interpolação 24 m³/h',()=>assert.ok(Math.abs(consultarNpsh(folha,id,24)-1.76)<1e-9));
+test('sem extrapolação',()=>{for(const q of [12,47,NaN])assert.equal(consultarNpsh(folha,id,q),null);});
+test('sem associação para Thebe ou outras Schneider',()=>{for(const i of ['thebe','bpi-21-r-2-1-2-3-123'])assert.equal(avaliarNpshReferencia(folha,i,sim(4)),null);});
+test('sucção de 4 m atende preliminarmente',()=>{const r=avaliarNpshReferencia(folha,id,sim(4));assert.equal(r.atende,true);assert.equal(r.verificacaoCompleta,false);assert.ok(r.hsLimite>4.4&&r.hsLimite<4.5);});
+test('sucção de 5 m não atende',()=>assert.equal(avaliarNpshReferencia(folha,id,sim(5)).atende,false));
+test('bomba afogada melhora folga',()=>assert.ok(avaliarNpshReferencia(folha,id,sim(-2)).folga>avaliarNpshReferencia(folha,id,sim(4)).folga));
+test('igualdade não atende margem estrita Schneider',()=>{const s={...sim(4),npshd:3.4};assert.equal(avaliarNpshReferencia(folha,id,s).atende,false);});

@@ -1,0 +1,259 @@
+{
+  "versao": "0.17.15.4",
+  "fabricante": "Dancor",
+  "configuracoes": [
+    {
+      "id": "dancor-jockey-111-19",
+      "fabricante": "Dancor",
+      "catalogo": "Catálogo geral 60 Hz",
+      "pagina": 111,
+      "modelo": "1.1-B-19",
+      "potenciaCv": 0.75,
+      "estagios": null,
+      "rotorMm": 75.4,
+      "shutoffMca": 147,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1″",
+      "bocalRecalque": "1″",
+      "pontos": [
+        [
+          7,
+          1.97
+        ],
+        [
+          21,
+          1.83
+        ],
+        [
+          42,
+          1.63
+        ],
+        [
+          49,
+          1.56
+        ],
+        [
+          63,
+          1.43
+        ],
+        [
+          70,
+          1.37
+        ],
+        [
+          84,
+          1.22
+        ],
+        [
+          91,
+          1.14
+        ],
+        [
+          98,
+          1.05
+        ],
+        [
+          112,
+          0.85
+        ],
+        [
+          119,
+          0.73
+        ],
+        [
+          133,
+          0.45
+        ],
+        [
+          140,
+          0.26
+        ]
+      ],
+      "faixaProibidaMca": [],
+      "somentePontosTabulados": true
+    },
+    {
+      "id": "dancor-jockey-111-23",
+      "fabricante": "Dancor",
+      "catalogo": "Catálogo geral 60 Hz",
+      "pagina": 111,
+      "modelo": "1.1-B-23",
+      "potenciaCv": 1,
+      "estagios": null,
+      "rotorMm": 75.4,
+      "shutoffMca": 177,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1″",
+      "bocalRecalque": "1″",
+      "pontos": [
+        [
+          7,
+          2.04
+        ],
+        [
+          21,
+          1.9
+        ],
+        [
+          42,
+          1.69
+        ],
+        [
+          49,
+          1.63
+        ],
+        [
+          63,
+          1.49
+        ],
+        [
+          70,
+          1.43
+        ],
+        [
+          84,
+          1.3
+        ],
+        [
+          91,
+          1.24
+        ],
+        [
+          98,
+          1.18
+        ],
+        [
+          112,
+          1.06
+        ],
+        [
+          119,
+          1
+        ],
+        [
+          133,
+          0.8
+        ],
+        [
+          140,
+          0.78
+        ],
+        [
+          154,
+          0.5
+        ],
+        [
+          168,
+          0.33
+        ],
+        [
+          175,
+          0.15
+        ]
+      ],
+      "faixaProibidaMca": [],
+      "somentePontosTabulados": true
+    },
+    {
+      "id": "dancor-jockey-111-29",
+      "fabricante": "Dancor",
+      "catalogo": "Catálogo geral 60 Hz",
+      "pagina": 111,
+      "modelo": "1.1-B-29",
+      "potenciaCv": 1.5,
+      "estagios": null,
+      "rotorMm": 75.4,
+      "shutoffMca": 225,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1″",
+      "bocalRecalque": "1″",
+      "pontos": [
+        [
+          7,
+          2.08
+        ],
+        [
+          21,
+          1.95
+        ],
+        [
+          42,
+          1.76
+        ],
+        [
+          49,
+          1.7
+        ],
+        [
+          63,
+          1.58
+        ],
+        [
+          70,
+          1.52
+        ],
+        [
+          84,
+          1.41
+        ],
+        [
+          91,
+          1.35
+        ],
+        [
+          98,
+          1.3
+        ],
+        [
+          112,
+          1.19
+        ],
+        [
+          119,
+          1.14
+        ],
+        [
+          133,
+          1.04
+        ],
+        [
+          140,
+          1
+        ],
+        [
+          154,
+          0.89
+        ],
+        [
+          168,
+          0.76
+        ],
+        [
+          175,
+          0.7
+        ],
+        [
+          182,
+          0.62
+        ],
+        [
+          203,
+          0.37
+        ],
+        [
+          210,
+          0.26
+        ],
+        [
+          215,
+          0.18
+        ]
+      ],
+      "faixaProibidaMca": [],
+      "somentePontosTabulados": true
+    }
+  ]
+}

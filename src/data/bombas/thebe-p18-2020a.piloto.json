@@ -1,0 +1,199 @@
+{
+  "versao": "piloto-0.17.9.1",
+  "fabricante": "Thebe",
+  "edicao": "2020A",
+  "configuracoes": [
+    {
+      "id": "thebe-p18-2-15-150-150",
+      "fabricante": "Thebe",
+      "modelo": "P-18/2",
+      "potenciaCv": 15,
+      "rotorMm": 150,
+      "rotoresMm": [
+        150,
+        150
+      ],
+      "estagios": 2,
+      "pressaoSemVazaoMca": 76.8,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "fonte": {
+        "catalogo": "Thebe Catálogo de produtos 2020A",
+        "pagina": 38,
+        "paginaPdf": 40,
+        "condicao": "Tabela P-18, 3500 rpm, 60 Hz; linha indicada para combate a incêndios. Somente células numéricas da configuração."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 45,
+          "qM3h": 38.4
+        },
+        {
+          "hMca": 55,
+          "qM3h": 33.3
+        },
+        {
+          "hMca": 65,
+          "qM3h": 27
+        },
+        {
+          "hMca": 75,
+          "qM3h": 17.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "thebe-p18-2-15-150-165",
+      "fabricante": "Thebe",
+      "modelo": "P-18/2",
+      "potenciaCv": 15,
+      "rotorMm": null,
+      "rotoresMm": [
+        150,
+        165
+      ],
+      "estagios": 2,
+      "pressaoSemVazaoMca": 85,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "fonte": {
+        "catalogo": "Thebe Catálogo de produtos 2020A",
+        "pagina": 38,
+        "paginaPdf": 40,
+        "condicao": "Tabela P-18, 3500 rpm, 60 Hz; linha indicada para combate a incêndios. Somente células numéricas da configuração."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 55,
+          "qM3h": 39.4
+        },
+        {
+          "hMca": 65,
+          "qM3h": 34.2
+        },
+        {
+          "hMca": 75,
+          "qM3h": 27.4
+        },
+        {
+          "hMca": 85,
+          "qM3h": 16.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "thebe-p18-2-20-150-179",
+      "fabricante": "Thebe",
+      "modelo": "P-18/2",
+      "potenciaCv": 20,
+      "rotorMm": null,
+      "rotoresMm": [
+        150,
+        179
+      ],
+      "estagios": 2,
+      "pressaoSemVazaoMca": 95,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "fonte": {
+        "catalogo": "Thebe Catálogo de produtos 2020A",
+        "pagina": 38,
+        "paginaPdf": 40,
+        "condicao": "Tabela P-18, 3500 rpm, 60 Hz; linha indicada para combate a incêndios. Somente células numéricas da configuração."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 65,
+          "qM3h": 38.6
+        },
+        {
+          "hMca": 75,
+          "qM3h": 33
+        },
+        {
+          "hMca": 85,
+          "qM3h": 25.7
+        },
+        {
+          "hMca": 95,
+          "qM3h": 11.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "thebe-p18-2-25-179-179",
+      "fabricante": "Thebe",
+      "modelo": "P-18/2",
+      "potenciaCv": 25,
+      "rotorMm": 179,
+      "rotoresMm": [
+        179,
+        179
+      ],
+      "estagios": 2,
+      "pressaoSemVazaoMca": 112.4,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "fonte": {
+        "catalogo": "Thebe Catálogo de produtos 2020A",
+        "pagina": 38,
+        "paginaPdf": 40,
+        "condicao": "Tabela P-18, 3500 rpm, 60 Hz; linha indicada para combate a incêndios. Somente células numéricas da configuração."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 75,
+          "qM3h": 44.2
+        },
+        {
+          "hMca": 85,
+          "qM3h": 39
+        },
+        {
+          "hMca": 95,
+          "qM3h": 32.5
+        },
+        {
+          "hMca": 105,
+          "qM3h": 23.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    }
+  ]
+}

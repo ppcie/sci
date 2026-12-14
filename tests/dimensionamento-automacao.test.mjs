@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {referenciasAutomacao,iniciarAutomacao,simularAutomacao} from '../src/lib/hidraulica/automacao-bombas.mjs';
+const r=referenciasAutomacao(81), inicial=()=>iniciarAutomacao(r), p=(e,valor)=>simularAutomacao(r,e,{tipo:'pressao',valor}), parar=e=>simularAutomacao(r,e,{tipo:'parar-principal'});
+test('referências Schneider 81/71/61',()=>assert.deepEqual(r,{desligaJockey:81,ligaJockey:71,ligaPrincipal:61,escalaMax:100}));
+test('referências Thebe preservam decimais',()=>assert.deepEqual(referenciasAutomacao(76.8),{desligaJockey:76.8,ligaJockey:66.8,ligaPrincipal:56.8,escalaMax:80}));
+test('dados ausentes ou faixa insuficiente',()=>{for(const v of [null,undefined,NaN,Infinity,-1,0,20])assert.equal(referenciasAutomacao(v),null)});
+test('início com bombas desligadas',()=>assert.deepEqual(inicial(),{pressao:81,jockey:false,principal:false,aviso:''}));
+test('queda parcial não parte a jockey',()=>assert.equal(p(inicial(),77).jockey,false));
+test('partida no limiar e histerese durante recuperação',()=>{let e=p(inicial(),71);assert.equal(e.jockey,true);assert.equal(e.principal,false);e=p(e,77);assert.equal(e.jockey,true);e=p(e,81);assert.equal(e.jockey,false);assert.equal(p(e,77).jockey,false)});
+test('abertura aciona principal; recuperação não desliga',()=>{let e=p(inicial(),61);assert.equal(e.principal,true);assert.equal(e.jockey,true);e=p(e,81);assert.equal(e.principal,true);assert.equal(e.jockey,false)});
+test('parada manual após recuperação',()=>{const e=parar(p(p(inicial(),60),81));assert.equal(e.principal,false);assert.equal(p(e,61).principal,true)});
+test('demanda de partida persiste abaixo do limiar',()=>{const e=parar(p(inicial(),60));assert.equal(e.principal,true);assert.match(e.aviso,/demanda/)});
+test('parada quando já desligada',()=>assert.equal(parar(inicial()).principal,false));
+test('limites e valor inválido',()=>{const e=inicial();assert.equal(p(e,999).pressao,100);assert.equal(p(e,-1).pressao,0);assert.equal(p(e,NaN),e)});

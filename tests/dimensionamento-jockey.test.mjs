@@ -1,0 +1,25 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {avaliarJockey as a} from '../src/lib/hidraulica/jockey.mjs';
+import {readFileSync} from 'node:fs';
+const banco=(nome)=>JSON.parse(readFileSync(new URL('../src/data/bombas/'+nome,import.meta.url),'utf8')).configuracoes;
+test('inferior sempre adota pelo projeto, mesmo com 1 saída',()=>{assert.equal(a({posicao:'inferior',saidas:1}).estado,'adotar');});
+test('inferior sem quantidade não inventa exigência normativa',()=>{let r=a({posicao:'inferior'});assert.equal(r.estado,'adotar');assert.equal(r.normativa,'pendente');});
+test('nível com hidrante superior adota',()=>assert.equal(a({posicao:'nivel',hidrantesAcima:true,saidas:6}).estado,'adotar'));
+test('nível sem hidrante superior até seis não indicado',()=>assert.equal(a({posicao:'nivel',hidrantesAcima:false,saidas:6}).estado,'nao-indicada'));
+test('sete saídas prevalecem sobre critério de projeto',()=>assert.equal(a({posicao:'nivel',hidrantesAcima:false,saidas:7}).estado,'adotar'));
+test('superior elevado confirmado: dispensa normativa mesmo sem quantidade',()=>assert.equal(a({posicao:'superior',elevado:true}).estado,'nao-indicada'));
+test('superior não equivale a elevado',()=>assert.equal(a({posicao:'superior',saidas:7}).estado,'pendente'));
+test('superior não elevado sete saídas: obrigatório',()=>assert.equal(a({posicao:'superior',saidas:7,elevado:false}).normativa,'exigida'));
+test('nível sem resposta e seis saídas: pendente',()=>assert.equal(a({posicao:'nivel',saidas:6}).estado,'pendente'));
+test('quantidade inválida permanece pendente',()=>{for(const saidas of [0,-1,1.5,NaN,Infinity,'7'])assert.equal(a({posicao:'nivel',hidrantesAcima:false,saidas}).estado,'pendente');});
+test('posição inválida não produz recomendação',()=>assert.equal(a({posicao:'x',saidas:7}).estado,'pendente'));
+test('limites somente quando indicada; sem principal não inventa pressão',()=>{let r=a({posicao:'inferior'});assert.deepEqual([r.vazaoMaxLmin,r.pressaoReferenciaMca,r.diferencialRecomendadoMca],[20,null,10]);assert.equal(a({posicao:'superior',elevado:true,shutoffMca:81}).pressaoReferenciaMca,null);});
+test('pressão de catálogo atualiza ao trocar a principal',()=>{const s=banco('schneider-bpi-2025.piloto.json').find(b=>b.potenciaCv===15&&b.rotorMm===208);const t=banco('thebe-p18-2020a.piloto.json').find(b=>b.id==='thebe-p18-2-15-150-150');assert.equal(a({posicao:'inferior',shutoffMca:s.pressaoSemVazaoMca}).pressaoReferenciaMca,81);assert.equal(a({posicao:'inferior',shutoffMca:t.pressaoSemVazaoMca}).pressaoReferenciaMca,76.8);});
+test('pressão inválida não vira referência',()=>{for(const shutoffMca of [0,-1,NaN,Infinity,'81'])assert.equal(a({posicao:'inferior',shutoffMca}).pressaoReferenciaMca,null);});
+
+import {interpretarOpcaoJockey as interpretar,opcaoJockey as opcao} from '../src/lib/hidraulica/jockey.mjs';
+test('quatro opções mapeiam a implantação existente sem ambiguidades',()=>{for(const [id,posicao,hidrantesAcima] of [['elevado','superior',null],['nivel-sem','nivel',false],['nivel-com','nivel',true],['subterraneo','inferior',null]]){assert.deepEqual(interpretar(id),{posicao,hidrantesAcima});assert.equal(opcao(posicao,hidrantesAcima),id);}});
+test('nível sem resposta não pré-seleciona nenhuma variante',()=>{assert.equal(opcao('nivel'),null);assert.equal(opcao('nivel',null),null);assert.equal(opcao('x'),null);assert.equal(interpretar('x'),null);});
+test('variantes de nível mantêm a mesma geometria e critérios diferentes',()=>{assert.equal(a({...interpretar('nivel-sem'),saidas:6}).estado,'nao-indicada');assert.equal(a({...interpretar('nivel-com'),saidas:6}).estado,'adotar');assert.equal(a({...interpretar('nivel-sem'),saidas:7}).estado,'adotar');});
+test('elevado não infere confirmação normativa da posição',()=>{assert.equal(a({...interpretar('elevado'),saidas:7}).estado,'pendente');assert.equal(a({...interpretar('elevado'),elevado:true,saidas:7}).estado,'nao-indicada');});

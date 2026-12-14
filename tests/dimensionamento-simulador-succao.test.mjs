@@ -1,0 +1,13 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {simularSuccao,alturaInicial,lerAlturaSimulada} from '../src/lib/hidraulica/simulador-succao.mjs';
+const sim=(hs,over={})=>simularSuccao({hs,qLmin:400,perdaNominal:1.021,alturaMaxCatalogo:8,...over});
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9);
+test('vazão de 150% e perda por Hazen-Williams',()=>{const r=sim(0);assert.equal(r.qVerificacao,600);near(r.perda150,1.021*1.5**1.85);});
+test('sinais da altura e NPSH',()=>{near(sim(-2).npshd-sim(0).npshd,2);near(sim(0).npshd-sim(2).npshd,2);});
+test('margem recomendada pelo fabricante',()=>near(sim(0).limiteNpshr,sim(0).npshd-.6));
+test('8 m não equivale a NPSHr',()=>{assert.equal(sim(8).geometria,'limite');assert.equal(sim(8).estado,'desfavoravel');assert.equal(sim(8).verificacaoCompleta,false);});
+test('altura acima do catálogo',()=>assert.equal(sim(8.5,{perdaNominal:0}).geometria,'excedida'));
+test('dentro do limite nunca aprova NPSH sem curva',()=>{assert.equal(sim(-2).estado,'pendente');assert.equal(sim(-2).verificacaoCompleta,false);});
+test('limite desconhecido',()=>assert.equal(sim(0,{alturaMaxCatalogo:null}).estado,'atencao'));
+test('dados inválidos',()=>{for(const o of [{qLmin:0},{perdaNominal:-1},{perdaNominal:null},{hs:NaN}])assert.equal(sim(0,o),null);});
+test('inicial conforme posição',()=>assert.deepEqual(['superior','nivel','inferior'].map(alturaInicial),[-2,0,2]));
+test('restaura somente sessão e posição correspondentes',()=>{const raw=JSON.stringify({contexto:'a',posicao:'inferior',hs:4.5});assert.equal(lerAlturaSimulada(raw,'a','inferior'),4.5);assert.equal(lerAlturaSimulada(raw,'a','superior'),null);assert.equal(lerAlturaSimulada(raw,'b','inferior'),null);assert.equal(lerAlturaSimulada('{','a','inferior'),null);});

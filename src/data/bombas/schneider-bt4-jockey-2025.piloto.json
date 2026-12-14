@@ -1,0 +1,84 @@
+{
+  "fabricante": "Schneider",
+  "catalogo": "Tabela de seleção 2025",
+  "pagina": 61,
+  "frequenciaHz": 60,
+  "configuracoes": [
+    {
+      "modelo": "BPI BT4-0505E7",
+      "potenciaCv": 0.5,
+      "estagios": 7,
+      "shutoffMca": 85,
+      "succaoMaxMca": 3,
+      "rotorMm": 79,
+      "bocalSuccao": "1″",
+      "bocalRecalque": "1″",
+      "pontos": [
+        [
+          40,
+          1.6
+        ],
+        [
+          50,
+          1.4
+        ],
+        [
+          60,
+          1.2
+        ],
+        [
+          70,
+          0.9
+        ],
+        [
+          80,
+          0.4
+        ]
+      ],
+      "faixaProibidaMca": [
+        20,
+        30
+      ]
+    },
+    {
+      "modelo": "BPI BT4-1010E8",
+      "potenciaCv": 1,
+      "estagios": 8,
+      "shutoffMca": 100,
+      "succaoMaxMca": 3,
+      "rotorMm": 79,
+      "bocalSuccao": "1″",
+      "bocalRecalque": "1″",
+      "pontos": [
+        [
+          40,
+          2.8
+        ],
+        [
+          50,
+          2.6
+        ],
+        [
+          60,
+          2.3
+        ],
+        [
+          70,
+          1.9
+        ],
+        [
+          80,
+          1.4
+        ],
+        [
+          90,
+          0.8
+        ]
+      ],
+      "faixaProibidaMca": [
+        20,
+        30
+      ]
+    }
+  ]
+}

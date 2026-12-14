@@ -1,0 +1,25 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calcularPotenciaReferencia as calc,interpolar,margemPorHp,RENDIMENTOS_BOMBA,RENDIMENTOS_MOTOR,POTENCIAS_CV,HP_KW,CV_KW} from '../src/lib/hidraulica/potencia-referencia.mjs';
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,`${a} != ${b}`);
+const base={qLmin:400,hman:68.56};
+test('pontos da tabela de bombas',()=>{for(const [q,r] of RENDIMENTOS_BOMBA)assert.equal(calc({qLmin:q*60,hman:40}).rendimento,r);});
+test('pontos da tabela de motores',()=>{for(const [p,r] of RENDIMENTOS_MOTOR)assert.equal(interpolar(RENDIMENTOS_MOTOR,p),r);});
+test('400 L/min corresponde a 58%',()=>near(calc(base).rendimento,58));
+test('interpolação linear para motor 12 HP',()=>near(interpolar(RENDIMENTOS_MOTOR,12),84.4));
+test('sem extrapolação da interpolação',()=>{assert.equal(interpolar(RENDIMENTOS_BOMBA,4),null);assert.equal(interpolar(RENDIMENTOS_BOMBA,201),null);assert.equal(interpolar(RENDIMENTOS_MOTOR,250),null);});
+test('tipo 1: hipótese de fronteira, identificada como fora de faixa',()=>{const x=calc({...base,qLmin:200});assert.equal(x.faixa,'abaixo');assert.equal(x.rendimento,52);});
+test('acima da faixa não estima',()=>{const x=calc({...base,qLmin:12001});assert.equal(x.faixa,'acima');assert.equal(x.completo,false);assert.equal(x.referenciaHp,null);});
+test('margens nos limites e logo acima',()=>{for(const [p,m] of [[2,50],[2.01,30],[5,30],[5.01,20],[10,20],[10.01,15],[20,15],[20.01,10]])assert.equal(margemPorHp(p),m);});
+test('HP distinto de cv e margem por HP',()=>{const x=calc(base);near(x.eixoHp,x.eixoCv*CV_KW/HP_KW);assert.equal(x.margem,15);});
+test('resultado do exercício e potência nominal',()=>{const x=calc(base);near(x.eixoCv,1000*(400/60000)*68.56/(75*.58));near(x.projetoCv,x.eixoCv*1.15);assert.equal(x.referenciaCv,12.5);near(x.referenciaHp,12.5*CV_KW/HP_KW);});
+test('nominal nunca inferior à potência de projeto',()=>{for(let h=1;h<1000;h+=3){const x=calc({...base,hman:h});if(x.referenciaHp!==null){assert.ok(x.referenciaKw>=x.projetoKw);assert.equal(x.referenciaCv,POTENCIAS_CV.find(p=>p>=x.projetoCv));}}});
+test('rendimento de motor não modifica potência no eixo',()=>{const x=calc(base);near(x.hidraulicaKw,x.eixoKw*.58);near(x.rendimentoMotor,interpolar(RENDIMENTOS_MOTOR,12.5*CV_KW/HP_KW));near(x.entradaNominalKw,x.referenciaKw/(x.rendimentoMotor/100));});
+test('motor fora da tabela de eficiência',()=>{const x=calc({qLmin:12000,hman:50});assert.ok(x.completo);assert.ok(x.referenciaHp>100);assert.equal(x.rendimentoMotor,null);});
+test('potência superior à série',()=>{const x=calc({...base,hman:1e5});assert.ok(x.completo);assert.equal(x.referenciaHp,null);});
+test('dados inválidos e altura não positiva',()=>{for(const v of [null,0,-1,NaN,Infinity,'400']){assert.equal(calc({...base,qLmin:v}).completo,false);assert.equal(calc({...base,hman:v}).completo,false);}});
+
+test('série comercial em cv exatamente como fornecida',()=>assert.deepEqual(POTENCIAS_CV,[0.25,1/3,0.5,0.75,1,1.5,2,3,4,5,7.5,10,12.5,15,20,25,30,40,50,60,75,100,125,150,175,200]));
+test('sem introduzir bitolas nominais de potência não fornecidas',()=>{for(const p of [6,12,35,45,80,250,300])assert.ok(!POTENCIAS_CV.includes(p));});
+test('seleção nominal em cv usa potência de projeto sem arredondamento',()=>{for(const h of [0.1,1,3,10,30,68.56,100,200,500,1000,10000]){const x=calc({...base,hman:h});assert.equal(x.referenciaCv,POTENCIAS_CV.find(p=>p>=x.projetoCv)??null);}});
+test('limite superior da série é 200 cv',()=>{const x=calc({...base,hman:1500});assert.ok(x.projetoCv>200);assert.equal(x.referenciaCv,null);assert.equal(x.referenciaKw,null);assert.equal(x.rendimentoMotor,null);});

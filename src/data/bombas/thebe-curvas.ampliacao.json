@@ -1,0 +1,1513 @@
+{
+  "versao": "0.17.15",
+  "configuracoes": [
+    {
+      "id": "thebe-curvas-thsi-18-3-128",
+      "fabricante": "Thebe",
+      "modelo": "THSI-18",
+      "potenciaCv": 3,
+      "rotorMm": 128,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 27,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 31,
+        "paginaPdf": 32,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 8,
+          "qM3h": 35
+        },
+        {
+          "hMca": 10,
+          "qM3h": 33.5
+        },
+        {
+          "hMca": 12,
+          "qM3h": 32
+        },
+        {
+          "hMca": 14,
+          "qM3h": 30.5
+        },
+        {
+          "hMca": 16,
+          "qM3h": 28.5
+        },
+        {
+          "hMca": 18,
+          "qM3h": 26
+        },
+        {
+          "hMca": 20,
+          "qM3h": 24.2
+        },
+        {
+          "hMca": 22,
+          "qM3h": 21.5
+        },
+        {
+          "hMca": 24,
+          "qM3h": 19
+        },
+        {
+          "hMca": 26,
+          "qM3h": 15
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thsi-18-4-136",
+      "fabricante": "Thebe",
+      "modelo": "THSI-18",
+      "potenciaCv": 4,
+      "rotorMm": 136,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 33,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 31,
+        "paginaPdf": 32,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 37.5
+        },
+        {
+          "hMca": 12,
+          "qM3h": 36.2
+        },
+        {
+          "hMca": 14,
+          "qM3h": 35
+        },
+        {
+          "hMca": 16,
+          "qM3h": 33
+        },
+        {
+          "hMca": 18,
+          "qM3h": 31
+        },
+        {
+          "hMca": 20,
+          "qM3h": 29.5
+        },
+        {
+          "hMca": 22,
+          "qM3h": 26
+        },
+        {
+          "hMca": 24,
+          "qM3h": 25.2
+        },
+        {
+          "hMca": 26,
+          "qM3h": 22.5
+        },
+        {
+          "hMca": 28,
+          "qM3h": 19
+        },
+        {
+          "hMca": 30,
+          "qM3h": 15
+        },
+        {
+          "hMca": 32,
+          "qM3h": 10
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        8,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thsi-18-5-147",
+      "fabricante": "Thebe",
+      "modelo": "THSI-18",
+      "potenciaCv": 5,
+      "rotorMm": 147,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 37,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 31,
+        "paginaPdf": 32,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 35.5
+        },
+        {
+          "hMca": 24,
+          "qM3h": 34.2
+        },
+        {
+          "hMca": 26,
+          "qM3h": 32
+        },
+        {
+          "hMca": 28,
+          "qM3h": 29.2
+        },
+        {
+          "hMca": 30,
+          "qM3h": 27
+        },
+        {
+          "hMca": 32,
+          "qM3h": 24
+        },
+        {
+          "hMca": 34,
+          "qM3h": 21.5
+        },
+        {
+          "hMca": 36,
+          "qM3h": 16
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thsi-18-5-164",
+      "fabricante": "Thebe",
+      "modelo": "THSI-18",
+      "potenciaCv": 5,
+      "rotorMm": 164,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 47,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 31,
+        "paginaPdf": 32,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 44,
+          "qM3h": 19.6
+        },
+        {
+          "hMca": 46,
+          "qM3h": 14.4
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thsi-18-6-159",
+      "fabricante": "Thebe",
+      "modelo": "THSI-18",
+      "potenciaCv": 6,
+      "rotorMm": 159,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 42,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 31,
+        "paginaPdf": 32,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 37.5
+        },
+        {
+          "hMca": 28,
+          "qM3h": 35
+        },
+        {
+          "hMca": 30,
+          "qM3h": 33.5
+        },
+        {
+          "hMca": 32,
+          "qM3h": 32
+        },
+        {
+          "hMca": 34,
+          "qM3h": 29
+        },
+        {
+          "hMca": 36,
+          "qM3h": 25
+        },
+        {
+          "hMca": 38,
+          "qM3h": 20
+        },
+        {
+          "hMca": 40,
+          "qM3h": 16.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thsi-18-7.5-168",
+      "fabricante": "Thebe",
+      "modelo": "THSI-18",
+      "potenciaCv": 7.5,
+      "rotorMm": 168,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 51,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 31,
+        "paginaPdf": 32,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 36,
+          "qM3h": 38
+        },
+        {
+          "hMca": 38,
+          "qM3h": 35.5
+        },
+        {
+          "hMca": 40,
+          "qM3h": 33
+        },
+        {
+          "hMca": 42,
+          "qM3h": 30
+        },
+        {
+          "hMca": 44,
+          "qM3h": 28.5
+        },
+        {
+          "hMca": 46,
+          "qM3h": 24
+        },
+        {
+          "hMca": 48,
+          "qM3h": 19.5
+        },
+        {
+          "hMca": 50,
+          "qM3h": 14
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        52,
+        54,
+        56,
+        58,
+        60
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thsi-18-10-179",
+      "fabricante": "Thebe",
+      "modelo": "THSI-18",
+      "potenciaCv": 10,
+      "rotorMm": 179,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 60,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 31,
+        "paginaPdf": 32,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 44,
+          "qM3h": 38
+        },
+        {
+          "hMca": 46,
+          "qM3h": 37
+        },
+        {
+          "hMca": 48,
+          "qM3h": 36
+        },
+        {
+          "hMca": 50,
+          "qM3h": 33
+        },
+        {
+          "hMca": 52,
+          "qM3h": 30
+        },
+        {
+          "hMca": 54,
+          "qM3h": 29
+        },
+        {
+          "hMca": 56,
+          "qM3h": 26.5
+        },
+        {
+          "hMca": 58,
+          "qM3h": 23.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        60
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-4-118",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 4,
+      "rotorMm": 118,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 19,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 6,
+          "qM3h": 72
+        },
+        {
+          "hMca": 8,
+          "qM3h": 66.5
+        },
+        {
+          "hMca": 10,
+          "qM3h": 61
+        },
+        {
+          "hMca": 12,
+          "qM3h": 54
+        },
+        {
+          "hMca": 14,
+          "qM3h": 47.1
+        },
+        {
+          "hMca": 16,
+          "qM3h": 38.2
+        },
+        {
+          "hMca": 18,
+          "qM3h": 24
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-5-126",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 5,
+      "rotorMm": 126,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 23,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 6,
+          "qM3h": 81
+        },
+        {
+          "hMca": 8,
+          "qM3h": 77
+        },
+        {
+          "hMca": 10,
+          "qM3h": 73.1
+        },
+        {
+          "hMca": 12,
+          "qM3h": 68
+        },
+        {
+          "hMca": 14,
+          "qM3h": 62.8
+        },
+        {
+          "hMca": 16,
+          "qM3h": 57.5
+        },
+        {
+          "hMca": 18,
+          "qM3h": 50
+        },
+        {
+          "hMca": 20,
+          "qM3h": 40.3
+        },
+        {
+          "hMca": 22,
+          "qM3h": 25.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-6-132",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 6,
+      "rotorMm": 132,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 25.8,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 6,
+          "qM3h": 87
+        },
+        {
+          "hMca": 8,
+          "qM3h": 84.6
+        },
+        {
+          "hMca": 10,
+          "qM3h": 81
+        },
+        {
+          "hMca": 12,
+          "qM3h": 76.6
+        },
+        {
+          "hMca": 14,
+          "qM3h": 72.2
+        },
+        {
+          "hMca": 16,
+          "qM3h": 67.4
+        },
+        {
+          "hMca": 18,
+          "qM3h": 61.8
+        },
+        {
+          "hMca": 20,
+          "qM3h": 55
+        },
+        {
+          "hMca": 22,
+          "qM3h": 46.7
+        },
+        {
+          "hMca": 24,
+          "qM3h": 35.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-7.5-140",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 7.5,
+      "rotorMm": 140,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 31,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 87
+        },
+        {
+          "hMca": 14,
+          "qM3h": 84
+        },
+        {
+          "hMca": 16,
+          "qM3h": 80.5
+        },
+        {
+          "hMca": 18,
+          "qM3h": 76.2
+        },
+        {
+          "hMca": 20,
+          "qM3h": 71.3
+        },
+        {
+          "hMca": 22,
+          "qM3h": 66.6
+        },
+        {
+          "hMca": 24,
+          "qM3h": 60.1
+        },
+        {
+          "hMca": 26,
+          "qM3h": 53.4
+        },
+        {
+          "hMca": 28,
+          "qM3h": 44.7
+        },
+        {
+          "hMca": 30,
+          "qM3h": 30.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        6,
+        8,
+        10,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-10-150",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 10,
+      "rotorMm": 150,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 37,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 16,
+          "qM3h": 90
+        },
+        {
+          "hMca": 18,
+          "qM3h": 88.1
+        },
+        {
+          "hMca": 20,
+          "qM3h": 85.2
+        },
+        {
+          "hMca": 22,
+          "qM3h": 81.8
+        },
+        {
+          "hMca": 24,
+          "qM3h": 78.2
+        },
+        {
+          "hMca": 26,
+          "qM3h": 74.4
+        },
+        {
+          "hMca": 28,
+          "qM3h": 70
+        },
+        {
+          "hMca": 30,
+          "qM3h": 65.1
+        },
+        {
+          "hMca": 32,
+          "qM3h": 58.5
+        },
+        {
+          "hMca": 34,
+          "qM3h": 50.3
+        },
+        {
+          "hMca": 36,
+          "qM3h": 38
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-12.5-165",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 12.5,
+      "rotorMm": 165,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 45.8,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 90
+        },
+        {
+          "hMca": 24,
+          "qM3h": 89.1
+        },
+        {
+          "hMca": 26,
+          "qM3h": 86.6
+        },
+        {
+          "hMca": 28,
+          "qM3h": 84
+        },
+        {
+          "hMca": 30,
+          "qM3h": 81.7
+        },
+        {
+          "hMca": 32,
+          "qM3h": 78.4
+        },
+        {
+          "hMca": 34,
+          "qM3h": 75.2
+        },
+        {
+          "hMca": 36,
+          "qM3h": 71.9
+        },
+        {
+          "hMca": 38,
+          "qM3h": 67.8
+        },
+        {
+          "hMca": 40,
+          "qM3h": 63
+        },
+        {
+          "hMca": 42,
+          "qM3h": 56.5
+        },
+        {
+          "hMca": 44,
+          "qM3h": 48
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-15-173",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 15,
+      "rotorMm": 173,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 51.7,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 30,
+          "qM3h": 90
+        },
+        {
+          "hMca": 32,
+          "qM3h": 88.3
+        },
+        {
+          "hMca": 34,
+          "qM3h": 85
+        },
+        {
+          "hMca": 36,
+          "qM3h": 81.8
+        },
+        {
+          "hMca": 38,
+          "qM3h": 78
+        },
+        {
+          "hMca": 40,
+          "qM3h": 74
+        },
+        {
+          "hMca": 42,
+          "qM3h": 69.1
+        },
+        {
+          "hMca": 44,
+          "qM3h": 64.2
+        },
+        {
+          "hMca": 46,
+          "qM3h": 58.1
+        },
+        {
+          "hMca": 48,
+          "qM3h": 50
+        },
+        {
+          "hMca": 50,
+          "qM3h": 39.3
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        52,
+        54,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-thb-18-20-179",
+      "fabricante": "Thebe",
+      "modelo": "THB-18",
+      "potenciaCv": 20,
+      "rotorMm": 179,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 56,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 32,
+        "paginaPdf": 33,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 34,
+          "qM3h": 92
+        },
+        {
+          "hMca": 36,
+          "qM3h": 89.1
+        },
+        {
+          "hMca": 38,
+          "qM3h": 85.2
+        },
+        {
+          "hMca": 40,
+          "qM3h": 82
+        },
+        {
+          "hMca": 42,
+          "qM3h": 78.3
+        },
+        {
+          "hMca": 44,
+          "qM3h": 74
+        },
+        {
+          "hMca": 46,
+          "qM3h": 69.5
+        },
+        {
+          "hMca": 48,
+          "qM3h": 64.4
+        },
+        {
+          "hMca": 50,
+          "qM3h": 58.9
+        },
+        {
+          "hMca": 52,
+          "qM3h": 51.6
+        },
+        {
+          "hMca": 54,
+          "qM3h": 38.3
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        56
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-r-18-r-6-173",
+      "fabricante": "Thebe",
+      "modelo": "R-18 R",
+      "potenciaCv": 6,
+      "rotorMm": 173,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 60,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 37,
+        "paginaPdf": 38,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 30.8
+        },
+        {
+          "hMca": 26,
+          "qM3h": 30.5
+        },
+        {
+          "hMca": 30,
+          "qM3h": 30.2
+        },
+        {
+          "hMca": 35,
+          "qM3h": 29.8
+        },
+        {
+          "hMca": 40,
+          "qM3h": 29
+        },
+        {
+          "hMca": 45,
+          "qM3h": 27.5
+        },
+        {
+          "hMca": 50,
+          "qM3h": 23.1
+        },
+        {
+          "hMca": 55,
+          "qM3h": 17
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        10,
+        15,
+        18,
+        20,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95,
+        100,
+        105,
+        110,
+        115
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-r-18-r-7.5-179",
+      "fabricante": "Thebe",
+      "modelo": "R-18 R",
+      "potenciaCv": 7.5,
+      "rotorMm": 179,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 64,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 37,
+        "paginaPdf": 38,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 27.7
+        },
+        {
+          "hMca": 30,
+          "qM3h": 27.3
+        },
+        {
+          "hMca": 35,
+          "qM3h": 27
+        },
+        {
+          "hMca": 40,
+          "qM3h": 26.3
+        },
+        {
+          "hMca": 45,
+          "qM3h": 25.8
+        },
+        {
+          "hMca": 50,
+          "qM3h": 24.7
+        },
+        {
+          "hMca": 55,
+          "qM3h": 23.3
+        },
+        {
+          "hMca": 60,
+          "qM3h": 18.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        10,
+        15,
+        18,
+        20,
+        22,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95,
+        100,
+        105,
+        110,
+        115
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotacaoRpm": 3500
+    },
+    {
+      "id": "thebe-curvas-p-18-3-40-179",
+      "fabricante": "Thebe",
+      "modelo": "P-18/3",
+      "potenciaCv": 40,
+      "rotorMm": 179,
+      "estagios": 3,
+      "pressaoSemVazaoMca": 186,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": 1,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Thebe Catálogo geral de curvas (edição não identificada)",
+        "pagina": 66,
+        "paginaPdf": 67,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. 3500 rpm, 60 Hz; aplicação para combate a incêndio indicada na família. Confirmar disponibilidade e configuração comercial atual."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 110,
+          "qM3h": 43.7
+        },
+        {
+          "hMca": 120,
+          "qM3h": 41.2
+        },
+        {
+          "hMca": 130,
+          "qM3h": 38.7
+        },
+        {
+          "hMca": 140,
+          "qM3h": 35
+        },
+        {
+          "hMca": 150,
+          "qM3h": 31.2
+        },
+        {
+          "hMca": 160,
+          "qM3h": 27.5
+        },
+        {
+          "hMca": 170,
+          "qM3h": 22.5
+        },
+        {
+          "hMca": 180,
+          "qM3h": 15
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240,
+        250,
+        260,
+        270,
+        280,
+        290,
+        300,
+        310,
+        320,
+        330,
+        340,
+        350,
+        360,
+        370,
+        380
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        179,
+        179,
+        179
+      ],
+      "rotacaoRpm": 3500
+    }
+  ]
+}

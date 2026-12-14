@@ -19,6 +19,18 @@ jobs:
       - name: Checkout do repositorio
         uses: actions/checkout@v6
 
+      - name: Configurar Node.js para os testes
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instalar dependências do lockfile
+        run: npm ci
+
+      - name: Executar testes antes da publicação
+        run: npm test
+
       - name: Compilar projeto Astro
         uses: withastro/action@v6
         with:

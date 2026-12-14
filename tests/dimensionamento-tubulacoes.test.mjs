@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calcularDiametros as calc,lerDiametros as ler} from '../src/lib/hidraulica/geometria.mjs';
+const ctx={schema:1,uf:'PA',estado:'preliminar',versaoMotor:'0.15.1',atividade:'Comércio',cnae:'',divisao:'C-2',tabela:'4C',metodo:'direto',ciMJm2:800,risco:'medio',areaM2:8000,alturaM:0,pavimentos:1,populacao:200,tipo:3,rtiM3:25,configuracoes:[{dn:40,mangueiraM:30,vazaoLmin:200,pressaoMca:40,expedicoes:'simples',vazaoDoisJatosLmin:400}],pendencias:[],observacao:'Dados preliminares',criadoEm:1000};
+import {TUBOS,SCHEDULES,bitolasPermitidas,selecionarTubo,lerTubulacoes} from '../src/lib/hidraulica/tubulacoes.mjs';
+test('dez bitolas e três schedules',()=>{assert.equal(TUBOS.length,10);assert.equal(SCHEDULES.length,3);});
+test('DN50 apenas tipos 1 e 2 e laudo obrigatório',()=>{for(const tipo of [1,2]){assert.equal(bitolasPermitidas(tipo)[0].dn,50);assert.equal(selecionarTubo(tipo,'50','40').exigeLaudo,true);}for(const tipo of [3,4,5]){assert.equal(bitolasPermitidas(tipo)[0].dn,65);assert.equal(selecionarTubo(tipo,'50','40'),null);}});
+test('não oferece bitolas abaixo de DN50',()=>{assert.equal(selecionarTubo(1,'40','40'),null);assert.deepEqual(bitolasPermitidas(6),[]);});
+test('DN65 SCH40 tem diâmetro interno de 62,68 mm',()=>assert.equal(selecionarTubo(3,'65','40').di,62.68));
+test('DN80 SCH40 tem diâmetro interno de 77,92 mm',()=>assert.equal(selecionarTubo(3,'80','40').di,77.92));
+test('DN50 SCH10, 40 e 80',()=>assert.deepEqual(SCHEDULES.map(s=>selecionarTubo(1,'50',s).di),[54.76,52.48,49.22]));
+test('todos os 30 pares dimensionais coerentes',()=>{for(const t of TUBOS){const ds=SCHEDULES.map(s=>selecionarTubo(1,String(t.dn),s).di);assert.ok(ds[0]>ds[1]&&ds[1]>ds[2]&&ds[2]>0);}});
+test('sem seleção ou schedule inválido não calcula',()=>{for(const s of ['', 'STD','XS','999'])assert.equal(selecionarTubo(3,'65',s),null);assert.equal(selecionarTubo(3,'','40'),null);});
+test('velocidade usa diâmetro interno e não nominal',()=>{const s=selecionarTubo(3,'80','40'),r=selecionarTubo(3,'65','40');const x=calc(ctx,{posicao:'inferior',indice:0,diametroS:s.di,diametroR:r.di,vazaoTipo5:null});assert.ok(Math.abs(x.succao.velocidade-4*(400/60000)/(Math.PI*(.07792)**2))<1e-10);assert.equal(x.succao.atende,true);assert.equal(x.recalque.atende,true);});
+test('sessão nova restaura seleção explícita',()=>{const campos={indice:'0',vazaoTipo5:'',dnS:'80',schS:'40',dnR:'65',schR:'10'};const raw=JSON.stringify({schema:3,contexto:JSON.stringify(ctx),posicao:'inferior',campos});assert.deepEqual(lerTubulacoes(raw,ctx,'inferior'),campos);assert.equal(lerTubulacoes(raw,ctx,'nivel'),null);});
+test('sessão manual anterior não inventa schedule',()=>{const campos={indice:'0',vazaoTipo5:'',diametroS:'75',diametroR:'63'};const raw=JSON.stringify({schema:2,contexto:JSON.stringify(ctx),posicao:'inferior',campos});assert.deepEqual(lerTubulacoes(raw,ctx,'inferior'),{indice:'0',vazaoTipo5:'',dnS:'',schS:'',dnR:'',schR:''});});
+test('sessão rejeita bitola DN50 em tipo 3',()=>{const campos={indice:'0',vazaoTipo5:'',dnS:'50',schS:'40',dnR:'65',schR:'XS'};const raw=JSON.stringify({schema:3,contexto:JSON.stringify(ctx),posicao:'inferior',campos});const a=lerTubulacoes(raw,ctx,'inferior');assert.equal(a.dnS,'');assert.equal(a.schR,'');});

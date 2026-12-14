@@ -1,0 +1,7 @@
+# v0.17.12 — Resumo geral do dimensionamento
+
+Base: v0.17.11 aprovada. O cartão final agrega o contexto normativo e os resultados numéricos dos motores existentes, sem duplicar equações nem introduzir campos. Uma atualização em microtarefa consolida as mudanças de uma mesma interação; a troca de bomba, implantação, diâmetro, perdas, H_g, cenário H_s e critérios da jockey reflete no resumo. Ausência de dados é exibida como travessão, nunca zero. As referências do simulador de pressostatos são separadas das condições efetivas; seu slider não altera os valores de ajuste. O cenário de sucção é explicitamente independente. A triagem da jockey é condicional e não comprova atendimento ao C.1.15.1.
+
+O módulo `resumo-dimensionamento.mjs` recebe um contrato tipado com os resultados dos motores, devolvendo seções e pendências para apresentação; é base para a evolução do memorial, não um formato definitivo de arquivo. Nenhuma aprovação global é emitida. O estado de revisão destaca condições desfavoráveis no cenário e as demais verificações permanecem pendentes. Os SVGs, catálogos, critérios e fórmulas anteriores foram preservados. Sem exportação ou persistência nova.
+
+Validação: teste C-3 8.000 m², troca de fabricante, condição desfavorável de NPSH e BT4, jockey não indicada, dados incompletos, velocidades, cenário divergente e ausência de aprovação global. Build completo do Astro e conferência no ambiente do usuário continuam necessários.

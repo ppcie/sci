@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {selecionar,adotarCandidata,nomeFabricante} from '../src/lib/hidraulica/selecao-bombas.mjs';
+const read=n=>JSON.parse(readFileSync(new URL('../src/data/bombas/'+n,import.meta.url))).configuracoes;
+const s=read('schneider-bpi-2025.piloto.json'),t=read('thebe-p18-2020a.piloto.json'),b=[...s,...t];
+const ref=()=>selecionar(b,400,67.198);
+test('seis candidatas auditáveis, duas opções econômicas',()=>{const r=ref();assert.equal(r.candidatas.length,6);assert.deepEqual(r.opcoesEconomicas.map(x=>x.id),[t[0].id,s[5].id]);assert.equal(r.recomendada.id,t[0].id);});
+test('permite escolher Schneider 15 cv',()=>assert.equal(adotarCandidata(ref(),s[5].id).candidata.id,s[5].id));
+test('não adota opções superdimensionadas nem empate com maior excedente',()=>{for(const x of [t[1],t[2],t[3],s[6]])assert.equal(adotarCandidata(ref(),x.id).candidata.id,t[0].id);});
+test('demanda maior atualiza a opção econômica',()=>{const r=selecionar(b,400,80);assert.deepEqual(r.opcoesEconomicas.map(x=>x.id),[t[2].id,s[6].id]);assert.equal(adotarCandidata(r,t[0].id).candidata.id,t[2].id);});
+test('sem solução não há opções',()=>{const r=selecionar(b,400,200);assert.deepEqual(r.opcoesEconomicas,[]);assert.equal(r.recomendada,null);assert.equal(adotarCandidata(r,s[5].id).candidata,null);});
+test('resultado independente da ordem do banco',()=>assert.deepEqual(selecionar([...b].reverse(),400,67.198).opcoesEconomicas.map(x=>x.id),ref().opcoesEconomicas.map(x=>x.id)));
+test('um fabricante sem candidata não aparece',()=>{const r=selecionar(b,400,95);assert.equal(r.opcoesEconomicas.length,1);assert.equal(nomeFabricante(r.opcoesEconomicas[0]),'Thebe');assert.equal(r.opcoesEconomicas[0].potenciaCv,25);});
+test('menor potência por fabricante em diversos cenários',()=>{for(const q of [200,300,400,500,600])for(const h of [15,30,40,50,65,75,90,105]){const r=selecionar(b,q,h);const nomes=r.opcoesEconomicas.map(nomeFabricante);assert.equal(new Set(nomes).size,nomes.length);for(const a of r.opcoesEconomicas){assert.equal(a.id,r.candidatas.find(x=>nomeFabricante(x)===nomeFabricante(a)).id);assert.ok(a.hNaVazaoMca>=h);}}});

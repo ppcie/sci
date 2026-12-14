@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {calcularRecalque,calcularSuccao,CHAVE_SUCCAO,CHAVE_RECALQUE,hazenWilliams} from '../src/lib/hidraulica/perdas-succao.mjs';
+const p=(id,qtd,le=null,fonte='')=>({id,qtd,le,fonte});
+const base={qLmin:400,tubo:{dn:65,di:62.68},material:'galvanizado',lr:126.5,pecas:[p('ampliacao',1),p('retencao-pesada',1),p('gaveta',1),p('cotovelo-curto',6),p('te-direto',7),p('te-lateral',1),p('globo',1)]};
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,`${a} != ${b}`);
+test('exercício: sete singularidades, soma de comprimentos e perdas',()=>{const r=calcularRecalque(base);near(r.le,55.65216);near(r.lt,182.15216);near(r.total,hazenWilliams(400,120,62.68)*182.15216);near(r.total,r.distribuida+r.localizada);assert.equal(r.completo,true);});
+test('ampliação automática ignora valor manual',()=>{const r=calcularRecalque({...base,pecas:[p('ampliacao',2,999,'antigo')]});near(r.linhas[0].le,.75216);near(r.le,1.50432);assert.equal(r.linhas[0].manual,false);});
+test('Schedule atualiza ampliação e J',()=>{const a=calcularRecalque(base),b=calcularRecalque({...base,tubo:{dn:65,di:58.98}});near(a.le-b.le,12*(62.68-58.98)/1000);assert.ok(b.j>a.j);});
+test('DN400 exige fonte para peças não tabeladas mas não para ampliação',()=>{const b={...base,tubo:{dn:400,di:381}};assert.equal(calcularRecalque({...b,pecas:[p('gaveta',1)]}).total,null);near(calcularRecalque({...b,pecas:[p('ampliacao',1)]}).le,4.572);assert.ok(calcularRecalque({...b,pecas:[p('gaveta',1,3,'fabricante')]}).total>0);});
+test('redução no recalque continua manual; ampliação na sucção continua manual',()=>{assert.equal(calcularRecalque({...base,pecas:[p('reducao',1)]}).total,null);near(calcularRecalque({...base,pecas:[p('reducao',1,.5,'fabricante')]}).le,.5);assert.equal(calcularSuccao({...base,pecas:[p('ampliacao',1)]}).total,null);});
+test('sem singularidades',()=>{const r=calcularRecalque({...base,pecas:[]});assert.equal(r.localizada,0);near(r.total,r.distribuida);});
+test('valores inválidos impedem total',()=>{for(const x of [{qLmin:null},{lr:0},{tubo:null},{material:''},{pecas:[p('ampliacao',0)]},{pecas:[p('outra',1,3,'')]},{pecas:[p('inexistente',1,3,'fonte')]}])assert.equal(calcularRecalque({...base,...x}).total,null);});
+test('vazão total utilizada sem duplicação automática',()=>{const a=calcularRecalque(base),b=calcularRecalque({...base,qLmin:800});near(b.total/a.total,2**1.85);});
+test('chaves de sessão independentes',()=>assert.notEqual(CHAVE_SUCCAO,CHAVE_RECALQUE));

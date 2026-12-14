@@ -1,0 +1,1056 @@
+---
+import Base from '../../../layouts/Base.astro';
+import 'katex/dist/katex.min.css';
+---
+<Base title="Dimensionamento de hidrantes | SCI" description="Dimensionamento hidráulico a partir do enquadramento normativo ou de um tipo de sistema previamente definido.">
+  <section class="dh" data-dh>
+    <p class="kicker">EDRIOBRANCO · SCI · DIMENSIONAMENTO HIDRÁULICO</p>
+    <h1>Dimensionamento da rede de hidrantes</h1>
+        <p class="ajuda" data-versao-resumo>Dimensionamento hidráulico · v0.17.17.1</p>
+    <p class="aviso">Parâmetros iniciais provenientes do enquadramento ou da seleção direta do tipo de sistema para apoio ao dimensionamento hidráulico da rede de hidrantes. As definições de tubulação, as verificações apresentadas e a seleção dos equipamentos devem ser confirmadas no dimensionamento executivo e na validação final do responsável técnico.</p>
+    <section class="persistencia1714" aria-labelledby="titulo-persistencia">
+      <h2 id="titulo-persistencia">Gerenciamento do dimensionamento</h2>
+      <p data-persist-status class="ajuda" role="status" aria-live="polite">Verificando os dados armazenados neste navegador.</p>
+      <div class="acoes1714">
+        <button type="button" data-novo>Novo dimensionamento</button>
+        <button type="button" data-exportar>Salvar dimensionamento (.json)</button>
+        <button type="button" data-importar>Carregar dimensionamento</button>
+        <button type="button" data-exemplo>Carregar exemplo de referência</button>
+        <input type="file" accept=".json,application/json" data-arquivo hidden aria-label="Arquivo de dimensionamento"/>
+      </div>
+      <p class="ajuda">O último dimensionamento é armazenado neste navegador. Exporte um arquivo JSON para manter cópias independentes ou transferir os dados para outro dispositivo.</p>
+    </section>
+    <section class="persistencia1714" data-inicio-direto hidden aria-labelledby="titulo-direto">
+      <h2 id="titulo-direto" tabindex="-1">Iniciar dimensionamento</h2>
+      <p>Já conhece o tipo de sistema? Selecione-o abaixo. Se ainda não conhece, utilize o <a href="/enquadramento/">enquadramento normativo completo</a>.</p>
+      <form data-form-direto class="form-direto161">
+        <label>Área construída (m²)<input type="number" min="0.01" max="20000" step="any" inputmode="decimal" required name="area" placeholder="Ex.: 1360,15"/></label>
+        <label>Tipo de sistema previamente definido<select name="tipo" required><option value="">Selecione o tipo</option><option value="1">Tipo 1 — Mangotinhos</option><option value="2">Tipo 2</option><option value="3">Tipo 3</option><option value="4">Tipo 4 — coluna geral A2</option><option value="4-especial">Tipo 4 — coluna I-3/J-4</option><option value="5">Tipo 5 — coluna I-3/J-4</option></select></label>
+        <p class="ajuda">IT 03 — Parte II, tabelas A1/A2. Coluna I-3/J-4: tipo 4 até 5.000 m²; tipo 5 acima de 5.000 m². Limite do recorte: 20.000 m². Sem reduções.</p>
+        <label class="confirmacao-direto161"><input type="checkbox" required/> <span>Confirmo que o tipo e a coluna de RTI foram previamente definidos. Este acesso não verifica o enquadramento normativo.</span></label>
+        <div class="acoes1714"><button type="submit">Iniciar dimensionamento direto</button><button type="button" data-cancelar-direto hidden>Cancelar</button></div>
+        <p data-status-direto role="status" aria-live="polite" class="ajuda"></p>
+      </form>
+    </section>
+    <p data-vazio>Selecione uma forma de iniciar o dimensionamento.</p>
+    <div data-dados hidden></div>
+    <section data-reservatorio hidden class="reservatorio">
+      <h2>Onde está localizado o reservatório?</h2>
+      <p>Selecione a configuração que melhor representa sua instalação.</p>
+      <fieldset class="posicoes">
+        <legend class="sr-only">Posição do reservatório em relação à bomba</legend>
+        <label class="posicao">
+          <span class="posicao-titulo"><input type="radio" name="posicaoReservatorio" value="superior"/> <strong>Reservatório elevado</strong></span>
+          <img src="/figuras/hidrantes/reservatorio-superior.svg" alt="" width="440" height="270"/>
+          <span class="posicao-desc">Reservatório elevado em relação à bomba. H<sub>s</sub> negativo quando o nível mínimo está acima do eixo.</span>
+        </label>
+        <div class="posicao posicao-nivel-j102">
+          <label class="posicao-nivel-principal">
+            <span class="posicao-titulo"><input type="radio" name="posicaoReservatorio" value="nivel"/> <strong>Reservatório ao nível do solo</strong></span>
+            <img src="/figuras/hidrantes/reservatorio-nivel.svg" alt="" width="440" height="270"/>
+            <span class="posicao-desc">Reservatório e bomba no mesmo piso, com sucção horizontal. H<sub>s</sub> = 0 como hipótese inicial; confirme o nível mínimo real na etapa de NPSH.</span>
+          </label>
+          <fieldset class="nivel-j102" data-nivel-jockey hidden disabled>
+            <legend>Posição dos hidrantes</legend>
+            <label><input type="radio" name="hidrantesAcimaRTI" value="nao"/> <span>Sem hidrantes acima do nível do reservatório</span></label>
+            <label><input type="radio" name="hidrantesAcimaRTI" value="sim"/> <span>Com hidrantes acima do nível do reservatório</span></label>
+            <p class="ajuda">Considere o nível máximo da água na RTI.</p>
+          </fieldset>
+        </div>
+        <label class="posicao">
+          <span class="posicao-titulo"><input type="radio" name="posicaoReservatorio" value="inferior"/> <strong>Reservatório enterrado</strong></span>
+          <img src="/figuras/hidrantes/reservatorio-inferior.svg" alt="" width="440" height="270"/>
+          <span class="posicao-desc">Reservatório enterrado em relação à bomba. H<sub>s</sub> positivo quando o nível mínimo está abaixo do eixo.</span>
+        </label>
+      </fieldset>
+      <p class="estado-posicao" data-estado-posicao role="status" aria-live="polite">Nenhuma configuração selecionada.</p>
+      
+    </section>
+    <section data-geometria hidden class="reservatorio geometria">
+      <h2>Dimensionamento das tubulações</h2>
+      <p>Selecione a bitola e o Schedule de cada tubulação. Os resultados são atualizados automaticamente.</p>
+      <div data-alternativas hidden><label>Configuração do sistema <select data-campo="indice"></select></label></div>
+      <div data-tipo5 hidden><label>Vazão total do cenário de cálculo (L/min) <input data-campo="vazaoTipo5" type="number" min="0" step="any" inputmode="decimal"/></label><p class="ajuda">Tipo 5: informe a vazão total fundamentada pelo RT, não inferior à vazão mínima da válvula dupla. O motor não multiplica automaticamente esse valor.</p></div>
+      <div class="metricas resumo172"><div class="metrica"><small>Vazão de referência</small><strong data-out="q">—</strong></div><div class="metrica"><small>Pressão mínima</small><strong data-out="pd">—</strong></div></div>
+      <h3>Tubulações de aço — bitolas comerciais</h3>
+      <div class="paineis173">
+        <section class="painel173" aria-labelledby="titulo-succao">
+          <h4 id="titulo-succao">Tubulação de sucção</h4>
+          <div class="seletores173">
+            <label>Bitola comercial <select data-campo="dnS"><option value="">Selecione a bitola</option></select></label>
+            <label>Schedule <select data-campo="schS"><option value="">Selecione o Schedule</option><option value="10">SCH 10</option><option value="40">SCH 40</option><option value="80">SCH 80</option></select></label>
+          </div>
+          <div class="resultado173">
+            <div class="dimensoes173">
+              <figure class="secao173">
+                <svg viewBox="0 0 120 128" role="img" aria-label="Seção transversal da tubulação; selecione bitola e Schedule" data-secao="S">
+                  <circle cx="60" cy="56" r="46" fill="none" stroke="#aab8c2" stroke-width="1.5" stroke-dasharray="4 3" data-placeholder/>
+                  <g data-desenho display="none">
+                    <circle cx="60" cy="56" r="46" fill="#64748b" stroke="#334155" stroke-width="1"/>
+                    <circle cx="60" cy="56" r="0" fill="#c9e4f2" data-agua/>
+                    <line x1="60" y1="56" x2="60" y2="56" stroke="#225c85" stroke-width="1" data-di-cota/>
+                    <text x="60" y="49" text-anchor="middle" font-size="10" font-weight="600" fill="#225c85">Ø<tspan baseline-shift="sub" font-size="7">i</tspan></text>
+                  </g>
+                  <text x="60" y="60" text-anchor="middle" font-size="10" fill="#526577" data-placeholder>—</text>
+                </svg>
+                <figcaption>Seção do tubo</figcaption>
+              </figure>
+              <dl class="dados173">
+                <div><dt>Espessura da parede</dt><dd data-out="eS">—</dd></div>
+                <div><dt>Diâmetro interno (Ø<sub>i</sub>)</dt><dd class="di173" data-out="diS">—</dd></div>
+                <div><dt>Diâmetro externo (Ø<sub>e</sub>)</dt><dd data-out="deS">—</dd></div>
+              </dl>
+            </div>
+            <div class="verificacao172 velocidade173" data-verifica="succao">
+              <small>Velocidade calculada</small><b data-v>—</b>
+              <div class="trilho172" aria-hidden="true"><span data-barra></span></div>
+              <p data-limite>—</p><p data-dmin>—</p>
+              <p data-status role="status">Aguardando dados.</p>
+            </div>
+          </div>
+        </section>
+        <section class="painel173" aria-labelledby="titulo-recalque">
+          <h4 id="titulo-recalque">Tubulação de recalque</h4>
+          <div class="seletores173">
+            <label>Bitola comercial <select data-campo="dnR"><option value="">Selecione a bitola</option></select></label>
+            <label>Schedule <select data-campo="schR"><option value="">Selecione o Schedule</option><option value="10">SCH 10</option><option value="40">SCH 40</option><option value="80">SCH 80</option></select></label>
+          </div>
+          <div class="resultado173">
+            <div class="dimensoes173">
+              <figure class="secao173">
+                <svg viewBox="0 0 120 128" role="img" aria-label="Seção transversal da tubulação; selecione bitola e Schedule" data-secao="R">
+                  <circle cx="60" cy="56" r="46" fill="none" stroke="#aab8c2" stroke-width="1.5" stroke-dasharray="4 3" data-placeholder/>
+                  <g data-desenho display="none">
+                    <circle cx="60" cy="56" r="46" fill="#64748b" stroke="#334155" stroke-width="1"/>
+                    <circle cx="60" cy="56" r="0" fill="#c9e4f2" data-agua/>
+                    <line x1="60" y1="56" x2="60" y2="56" stroke="#225c85" stroke-width="1" data-di-cota/>
+                    <text x="60" y="49" text-anchor="middle" font-size="10" font-weight="600" fill="#225c85">Ø<tspan baseline-shift="sub" font-size="7">i</tspan></text>
+                  </g>
+                  <text x="60" y="60" text-anchor="middle" font-size="10" fill="#526577" data-placeholder>—</text>
+                </svg>
+                <figcaption>Seção do tubo</figcaption>
+              </figure>
+              <dl class="dados173">
+                <div><dt>Espessura da parede</dt><dd data-out="eR">—</dd></div>
+                <div><dt>Diâmetro interno (Ø<sub>i</sub>)</dt><dd class="di173" data-out="diR">—</dd></div>
+                <div><dt>Diâmetro externo (Ø<sub>e</sub>)</dt><dd data-out="deR">—</dd></div>
+              </dl>
+            </div>
+            <div class="verificacao172 velocidade173" data-verifica="recalque">
+              <small>Velocidade calculada</small><b data-v>—</b>
+              <div class="trilho172" aria-hidden="true"><span data-barra></span></div>
+              <p data-limite>—</p><p data-dmin>—</p>
+              <p data-status role="status">Aguardando dados.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <p class="aviso" data-dn50 hidden>DN 50 (2″): permitido somente para Tipos 1 e 2, mediante laudo de laboratório oficial competente comprovando o desempenho hidráulico dos componentes e do sistema (IT 03 – Parte II, 5.11.6.2). A seleção e o atendimento à velocidade não comprovam essa condição.</p>
+            <p class="ajuda">Critérios de verificação adotados nesta etapa, com base na IT 03 – Parte II: velocidade máxima de 3 m/s na sucção com reservatório elevado, 2 m/s nas demais configurações de sucção e 5 m/s no recalque. O diâmetro mínimo calculado atende exclusivamente ao critério de velocidade, devendo ser confirmado nas demais verificações hidráulicas, normativas e executivas do sistema.</p>
+      <details class="memoria1742"><summary>Memória de cálculo desta etapa</summary>
+        <div class="equacao1742" data-formula="conversao"></div>
+        <div class="equacao1742" data-formula="diametro"></div>
+        <div class="equacao1742" data-formula="area"></div>
+        <div class="equacao1742" data-formula="velocidade"></div>
+        <div class="equacao1742" data-formula="minimo"></div>
+        <p class="ajuda">Na continuidade, utilize a vazão em m³/s e o diâmetro em metros. O diâmetro mínimo decorre apenas do limite de velocidade.</p>
+        <h4>Substituição dos valores</h4>
+        <div data-memoria="vazao"></div>
+        <h4>Sucção</h4><div data-memoria="S"></div>
+        <h4>Recalque</h4><div data-memoria="R"></div>
+      </details>
+      {[
+        {id:'succao',de:'da sucção',loc:'na sucção',indice:'s',transicao:'Redução gradual'},
+        {id:'recalque',de:'do recalque',loc:'no recalque',indice:'r',transicao:'Ampliação gradual'}
+      ].map(trecho=>(
+      <section class="painel173 perdas174" data-perdas={trecho.id} hidden aria-labelledby={`titulo-perdas-${trecho.id}`}>
+        <h3 id={`titulo-perdas-${trecho.id}`}>Perdas de carga {trecho.loc}</h3>
+        {trecho.id==='recalque' && <p class="ajuda">Método simplificado: adota a vazão total do cenário em todo o percurso até o hidrante de cálculo (opção de vazão em dobro para dois jatos simples). Informe apenas o percurso de cálculo, não a soma de toda a rede.</p>}
+        <div class="seletores173"><label>Material da tubulação <select data-material><option value="">Selecione o material</option></select></label><label>Comprimento real {trecho.de} (L<sub>r</sub>) (m) <input data-lr type="number" min="0" step="any" inputmode="decimal"/></label></div>
+        <div class="metricas"><div class="metrica"><small>Coeficiente C — tubos novos</small><strong data-pout="c">—</strong></div><div class="metrica"><small>Perda unitária J (m/m)</small><strong data-pout="j">—</strong></div></div>
+        <h4>Singularidades {trecho.de}</h4>
+        <div class="adicionar174"><div class="seletor-peca162" data-seletor-peca><label id={`rotulo-peca-${trecho.id}`}>Peça</label><button type="button" data-peca aria-expanded="false" aria-controls={`opcoes-peca-${trecho.id}`} aria-labelledby={`rotulo-peca-${trecho.id} valor-peca-${trecho.id}`}><span id={`valor-peca-${trecho.id}`} data-peca-texto>Selecione a peça</span><span data-peca-icone></span><span class="seta-peca162" aria-hidden="true">⌄</span></button><div class="opcoes-peca162" id={`opcoes-peca-${trecho.id}`} data-peca-opcoes role="group" aria-labelledby={`rotulo-peca-${trecho.id}`} hidden></div></div><button type="button" data-adicionar>+ Adicionar peça</button></div>
+        <p class="ajuda">Os comprimentos equivalentes unitários são obtidos pela bitola comercial na planilha de referência. {trecho.transicao}: cálculo automático. Para peças sem valor tabelado, informe o comprimento equivalente unitário e a referência técnica.</p>
+        <div data-lista class="lista174"></div>
+        <template data-template-peca><div class="linha174"><div class="linha-cab174"><strong data-nome></strong><span data-icone-peca class="peca-adicionada162"></span><button type="button" data-remover>Remover</button></div><div class="campos-peca174"><label>Quantidade <input type="number" min="1" step="1" inputmode="numeric" data-qtd/></label><div><small>L<sub>e</sub> unitário (m)</small><strong data-unitario>—</strong></div><div><small>L<sub>e</sub> total (m)</small><strong data-subtotal>—</strong></div></div><div data-manual hidden class="manual174"><label>L<sub>e</sub> unitário informado (m) <input type="number" min="0" step="any" data-le inputmode="decimal"/></label><label>Referência técnica / peça <input type="text" data-fonte maxlength="200"/></label></div></div></template>
+        <div class="metricas"><div class="metrica"><small>Comprimento real {trecho.de} (L<sub>r</sub>)</small><strong data-pout="lr">—</strong></div><div class="metrica"><small>Comprimento equivalente {trecho.de} (L<sub>e</sub>)</small><strong data-pout="le">—</strong></div><div class="metrica"><small>Comprimento total {trecho.de} (L<sub>t</sub>)</small><strong data-pout="lt">—</strong></div><div class="metrica"><small>Perda de carga distribuída</small><strong data-pout="dist">—</strong></div><div class="metrica"><small>Perda de carga localizada</small><strong data-pout="loc">—</strong></div><div class="metrica"><small>Perda de carga total {trecho.loc} (ΔH<sub>{trecho.indice}</sub>)</small><strong class="total174" data-pout="total">—</strong></div></div>
+        <p data-pstatus role="status" class="ajuda"></p>
+        <details class="memoria1742"><summary>Memória de cálculo e referências</summary>
+          <p class="ajuda">IT 03 – Parte II, item 5.8.7, Eq. 02 e Tabela 1. Na equação de Hazen-Williams, Q em L/min, Ø<sub>i</sub> em mm e J em m/m.</p>
+          <div class="equacao1742" data-formula="hazen"></div>
+          <div class="equacao1742" data-formula="equivalente"></div>
+          <div class="equacao1742" data-formula="total"></div>
+          <div class="equacao1742" data-formula={trecho.id==='succao'?'perda':'perdaR'}></div>
+          <h4>Substituição dos valores</h4>
+          <div data-memoria={`perdas-${trecho.id}`}></div>
+          <h4>Referências e hipóteses</h4>
+          <p>Comprimentos equivalentes: Planilha para cálculos de hidrantes.xlsx, aba Comp. Equivalente (LE), fórmulas C5:C14. Valores de referência por bitola, não por Schedule.</p>
+          <div class="equacao1742" data-formula={trecho.id==='succao'?'reducao':'ampliacao'}></div>
+          <p>{trecho.transicao}: Ø<sub>i</sub> {trecho.de} em metros, critério adotado nesta etapa de cálculo. Percurso único, com a mesma bitola, material e vazão; o comprimento real inclui trechos verticais e inclinados. Não some ramais paralelos como se fossem um único percurso. Confirme compatibilidade com as conexões reais. Cálculo por trechos, NPSH e verificação completa da instalação ficam para etapas específicas.</p>
+        </details>
+      </section>
+      ))}
+
+      <section class="painel173 perdas174 altura176" data-altura aria-labelledby="titulo-altura176">
+        <h3 id="titulo-altura176">Altura geométrica e manométrica</h3>
+        <label>Altura geométrica total (H<sub>g</sub>) — m
+          <input type="number" step="any" inputmode="decimal" data-hg aria-describedby="ajuda-hg176"/>
+        </label>
+        <p class="ajuda" id="ajuda-hg176">Diferença de cotas entre o hidrante de cálculo e o nível mínimo da água na RTI. Informe um valor positivo se o hidrante estiver acima, negativo se estiver abaixo, ou zero se estiver no mesmo nível. Não utilize o comprimento da tubulação.</p>
+        <div class="metricas">
+          <div class="metrica"><small>Altura geométrica (H<sub>g</sub>)</small><strong data-hout="hg">—</strong></div>
+          <div class="metrica"><small>Perda de carga na sucção (ΔH<sub>s</sub>)</small><strong data-hout="s">—</strong></div>
+          <div class="metrica"><small>Perda de carga no recalque (ΔH<sub>r</sub>)</small><strong data-hout="r">—</strong></div>
+          <div class="metrica"><small>Pressão normativa (P<sub>d</sub>)</small><strong data-hout="pd">—</strong></div>
+        </div>
+        <div class="metrica destaque176"><small>Altura manométrica requerida (H<sub>man</sub>)</small><strong data-hout="total" aria-live="polite">—</strong></div>
+        <p class="ajuda" data-hstatus role="status">Aguardando dados.</p>
+        <details class="memoria1742"><summary>Memória de cálculo e referências</summary>
+          <div class="equacao1742" data-formula="hg"></div>
+          <div class="equacao1742" data-formula="hman"></div>
+          <h4>Substituição dos valores</h4><div data-memoria="altura"></div>
+          <p class="ajuda">Balanço de energia simplificado adotado para esta etapa de pré-dimensionamento: reservatório aberto, pressão dinâmica de referência em mca e diferença de cargas cinéticas desprezada. As perdas consideradas são aquelas determinadas nas etapas anteriores, para o percurso e a vazão informados. O resultado subsidia a seleção preliminar da bomba e deve ser confirmado nas verificações hidráulicas, normativas, de NPSH e nas curvas dos equipamentos efetivamente adotados.</p>
+        </details>
+      </section>
+      <section class="painel173 perdas174 altura176" data-potencia aria-labelledby="titulo-potencia177">
+        <h3 id="titulo-potencia177">Potência da bomba</h3>
+        
+        <div class="metricas">
+          <div class="metrica"><small>Potência hidráulica útil</small><strong data-pout="hidraulica">—</strong><small data-pout="hidraulica-kw"></small><small>Potência transferida à água</small></div>
+          <div class="metrica"><small>Potência do motor</small><strong data-pout="eixo">—</strong><small data-pout="eixo-kw"></small><small>Potência mecânica estimada no eixo</small><small data-pout="rendimento-bomba"></small></div>
+          <div class="metrica"><small>Potência com margem de segurança</small><strong data-pout="projeto">—</strong></div>
+          <div class="metrica nominal1773"><small>Potência comercial</small><strong data-pout="referencia">—</strong><small class="equivalente1773" data-potkw></small></div>
+        </div>
+        <div class="faixa1773" data-faixa-pot hidden>
+          <p class="ajuda">Potências comerciais disponíveis na faixa</p>
+          <ol class="serie1773" data-serie-pot aria-label="Potências comerciais de referência em cv"></ol>
+          <p class="ajuda" data-folga-pot></p>
+        </div>
+        <details class="memoria1742"><summary>Memória de cálculo e referências</summary>
+          <div class="equacao1742" data-formula="potH"></div>
+          <div class="equacao1742" data-formula="potE"></div>
+          <div class="equacao1742" data-formula="potCv"></div>
+          <div class="equacao1742" data-formula="potProj"></div>
+          <h4>Substituição dos valores</h4><div data-memoria="potencia"></div>
+          <p class="ajuda" data-potcriterio></p>
+          <p class="ajuda">Referência: AZEVEDO NETTO et al., Manual de Hidráulica, 8ª edição, p. 271–272, itens 11.4 e 11.5. Rendimentos medianos de bombas centrífugas de 1.750 rpm; interpolação linear adotada pelo portal. Acréscimos recomendados, não exigências normativas. HP e cv são unidades distintas (1 HP ≈ 0,7457 kW; 1 cv = 0,73549875 kW). A série nominal em cv é a lista comercial fornecida pelo responsável pelo projeto (v0.17.7.2); não é um catálogo de fabricante. Seleciona-se o menor valor da lista maior ou igual à potência de projeto, sem arredondamento intermediário. O equivalente em HP é utilizado apenas para consultar a tabela de rendimento do motor. O rendimento do motor não é aplicado à potência mecânica requerida no eixo: serve apenas à estimativa elétrica em carga nominal. A seleção definitiva exige curvas Q × H, rendimento real, potência absorvida ao longo da faixa de operação, NPSH e demais verificações. Água: ρ = 1.000 kg/m³; g = 9,80665 m/s².</p>
+        </details>
+        <p class="ajuda" data-potstatus role="status">Aguardando dados.</p>
+      </section>
+      <section class="painel173 perdas174 altura176" data-selecao-bomba aria-labelledby="titulo178">
+        <h3 id="titulo178">Seleção da bomba comercial</h3>
+        <p class="ajuda">Escolha entre as opções de menor potência compatível de cada fabricante. A primeira colocada é sugerida inicialmente.</p>
+        <p class="ajuda" data-bstatus role="status">Aguardando conclusão das etapas anteriores.</p>
+        <div data-bresultado hidden>
+          <fieldset class="opcoes1791"><legend>Opções por fabricante — menor potência compatível</legend><div data-bopcoes></div></fieldset>
+          <div class="metrica destaque176"><small data-bfabricante></small><strong data-bmodelo>—</strong><small data-bfonte></small></div>
+          <div class="metricas" data-bmetricas></div>
+          <p class="ajuda">Potência do cálculo anterior: estimativa pelo manual. A seleção abaixo utiliza os dados hidráulicos do fabricante.</p>
+        </div>
+        <div data-bgrafico hidden>
+          <h4>Curva característica da bomba selecionada</h4>
+          <svg data-bsvg class="grafico178" viewBox="0 0 640 380" role="img" aria-label="Curva da bomba e ponto de projeto"></svg>
+          <div class="legenda178"><span><i></i> Curva da bomba selecionada</span><span><i></i> Ponto requerido</span></div>
+          <p class="ajuda" data-bponto></p>
+          <button type="button" data-brepetir>Repetir animação</button>
+          <p class="ajuda">O ponto requerido não é o ponto de operação real, que depende da interseção com a curva do sistema.</p>
+        </div>
+        <details class="memoria1742" data-bcomparativo hidden><summary>Ver comparação completa</summary>
+          <div class="tabela178"><table><thead><tr><th>Modelo / potência</th><th>Altura na vazão</th><th>Resultado</th></tr></thead><tbody data-btabela></tbody></table></div>
+          <p class="ajuda">Mostra-se uma opção econômica por fabricante; uma seleção anterior compatível pode ser preservada adicionalmente. Em empate de potência, prefere-se o menor excedente de altura; o desempate final é pelo identificador. A potência nominal é um indicador preliminar de economicidade, não uma cotação de preços. Não se extrapolam curvas nem se interpolam lacunas vedadas.</p>
+        </details>
+        <p class="ajuda">Banco de seleção: 41 configurações Schneider, 22 Thebe, 105 KSB e 50 Dancor. Fontes: Schneider 2025, p. 58–63 e 67; Thebe 2020A, p. 38, e Catálogo geral de curvas, p. 31, 32, 37, 64 e 66; KSB Linha Housing, p. 16, 18–20; Dancor Catálogo geral 60 Hz, p. 77–99 (impressas). KSB e Dancor: altura máxima como referência preliminar de shut-off, não confirmada. Para a Dancor, somente os trechos positivos tabulados, sem extensão às regiões de sobrecarga; confirmar BHP e fator de serviço do motor. Seleção hidráulica preliminar; confirmar disponibilidade comercial, potência absorvida, faixa de operação e condições de instalação.</p>
+      </section>
+      <section class="painel173 perdas174 altura176" data-sim-succao hidden aria-labelledby="titulo179">
+        <h3 id="titulo179">Verificação das condições de sucção</h3>
+        <p class="ajuda" data-sim-modelo></p>
+        <svg class="esquema179" viewBox="0 0 440 320" role="img" data-sim-svg aria-label="Esquema conceitual da sucção">
+          <defs><pattern id="grade179" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#dbe3ea" stroke-width=".45"/></pattern></defs>
+          <rect width="440" height="320" fill="#fff"/><rect width="440" height="320" fill="url(#grade179)"/>
+          <g data-sim-rti><rect x="34" y="-37" width="112" height="125" rx="2" fill="#fff" stroke="#10263e" stroke-width="2.3"/><rect x="36" y="0" width="108" height="86" fill="#c9e4f2"/><path d="M36 0 H144" stroke="#2980b9" stroke-width="2.4"/><text x="79" y="-9" text-anchor="middle" fill="#225c85" font-size="11">N.A. mínimo</text><text x="78" y="50" text-anchor="middle" fill="#225c85" font-weight="700" font-size="16">RTI</text></g>
+          <path d="M235 126 H415" stroke="#64748b" stroke-width="1.5"/><path d="M151 100 H423" stroke="#64748b" stroke-width=".85" stroke-dasharray="5 4"/>
+          <path data-sim-tubo class="tubo179" style="stroke-width:4.5"/>
+          <path data-sim-pe d="M115 72 H133 L124 61 Z" fill="#fff" stroke="#0d766e" stroke-width="2"/>
+          <path data-sim-cota fill="none" stroke="#98743b" stroke-width="1.2" stroke-dasharray="4 2"/>
+          <text data-sim-cota-texto x="194" y="133" fill="#98743b" font-weight="700" font-size="13"><tspan>H</tspan><tspan baseline-shift="sub" font-size="10">s</tspan><tspan data-sim-cota-valor></tspan></text>
+          <circle cx="284" cy="100" r="24" fill="#fff" stroke="#0d766e" stroke-width="2.5"/><path d="M274 85 L298 100 L274 115 Z" fill="#0d766e" fill-opacity=".85"/>
+          <path d="M308 100 H382 Q392 100 392 90 V58 M385 66 L392 57 L399 66" class="tubo179" style="stroke-width:4.5"/>
+          <text x="284" y="144" text-anchor="middle" fill="#10263e" font-weight="700" font-size="15">BOMBA</text>
+          <text x="205" y="88" text-anchor="middle" fill="#0d766e" font-size="12">Sucção</text><text x="381" y="80" text-anchor="end" fill="#0d766e" font-size="12">Recalque</text><text x="421" y="117" fill="#64748b" font-size="10" text-anchor="end">Eixo da bomba</text>
+        </svg>
+        <p class="ajuda">Esquema conceitual, sem escala. Simulação independente: variar H<sub>s</sub> não altera a geometria nem as perdas informadas anteriormente.</p>
+        <label for="hs179" class="rotulo179">Altura estática de sucção <strong data-sim-hs>—</strong></label>
+        <input id="hs179" data-sim-slider type="range" min="-5" max="10" step="0.5" value="0"/>
+        <div class="marcas179" aria-hidden="true"><span>−5 m</span><span>0 m</span><span>4 m</span><span>8 m</span><span>10 m</span></div>
+        <p class="ajuda" data-sim-pos></p>
+        <p class="ajuda" data-sim-criterio></p>
+        <div class="metricas">
+          <div class="metrica"><small>Altura máxima de sucção — catálogo</small><strong data-sim-out="max">—</strong></div>
+          <div class="metrica"><small>Perda na sucção a 150% da vazão</small><strong data-sim-out="perda">—</strong></div>
+          <div class="metrica"><small>NPSH disponível</small><strong data-sim-out="npshd">—</strong></div>
+          <div class="metrica"><small><span data-sim-limite-rotulo>Limite para NPSH requerido</span></small><strong data-sim-out="limite">—</strong></div>
+        </div>
+        <div data-npsh-ref hidden>
+          <div class="metricas">
+            <div class="metrica"><small>NPSH requerido — referência gráfica</small><strong data-npsh-out="r">—</strong></div>
+            <div class="metrica"><small>Margem de NPSH disponível − requerido</small><strong data-npsh-out="folga">—</strong></div>
+            <div class="metrica"><small>Altura limite de sucção pelo NPSH</small><strong data-npsh-out="hs">—</strong></div>
+            <div class="metrica"><small>Vazão de consulta à curva</small><strong data-npsh-out="q">—</strong></div>
+          </div>
+          <p class="ajuda" data-npsh-fonte></p>
+        </div>
+        <div class="diagnostico179" data-sim-diagnostico role="status"></div>
+        <p class="ajuda">Hipóteses: reservatório aberto, nível do mar, água a 25 °C. A referência gráfica, quando disponível, não certifica a bomba nem a instalação.</p>
+        <details class="memoria1742"><summary>Memória de cálculo e referências</summary><div data-memoria="sim-succao"></div>
+          <p class="ajuda">IT 03 – Parte II, 5.8.12: NPSH disponível ≥ requerido; perdas na sucção calculadas a 1,5 vez a vazão nominal. Item C.1.12: conferir a condição de sucção pela referência X e Figura C1. O limite geométrico do catálogo não substitui essa avaliação.</p>
+          <p class="ajuda">Política de projeto por marca: Schneider, NPSHd &gt; NPSHr + 0,6 mca (referência Schneider 2025 e documentação interna); Thebe, NPSHd &gt; NPSHr + 1,0 mca (Catálogo geral de curvas, p. 14); KSB, NPSHd ≥ NPSHr + 0,5 mca (Manual A2740/42/44.4 P/E/S/5, PDF p. 2). Aplicação geral por marca é decisão de projeto; confirmar validade da referência para a configuração comercial. Dancor, NPSHd &gt; NPSHr + 1,0 mca: critério conservador adotado pelo projeto, não recomendação publicada pela Dancor. A margem é aplicada ao limite admissível mesmo sem curva de NPSHr, mas a verificação permanece pendente. Não atribuir curvas de outro rotor, rotação ou modelo. Hipótese: água a 25 °C, pressão de vapor ≈ 0,323 mca. Perdas a 150% pela potência 1,85 de Hazen-Williams. O limite geométrico do catálogo não determina o NPSH requerido. Curvas de referência são consultadas somente para as configurações associadas, sem extrapolação.</p>
+        </details>
+      </section>
+      <section class="painel173 perdas174 altura176" data-jockey aria-labelledby="titulo1710">
+        <h3 id="titulo1710">Bomba de pressurização — Jockey</h3>
+        <p class="ajuda">Etapa v0.17.15.1</p>
+        <p class="ajuda">Implantação importada da seleção inicial do reservatório.</p>
+        <div class="metrica" data-j-implantacao-card><small>Posicionamento do reservatório</small><strong data-j-implantacao>—</strong><small data-j-implantacao-detalhe></small></div>
+        <div class="seletores173">
+          <label>Quantidade total de saídas de hidrantes ou mangotinhos <input type="number" min="1" step="1" inputmode="numeric" data-j-saidas placeholder="Informe a quantidade"/></label>
+          <label data-j-elev-wrap hidden>Reservatório elevado para fins da IT 03 – Parte II? <select data-j-elev><option value="">Selecione</option><option value="sim">Sim</option><option value="nao">Não</option></select></label>
+        </div>
+        <div class="diagnostico179" data-j-status role="status" aria-live="polite"><strong data-j-titulo></strong><p data-j-pratica></p><p data-j-normativa></p></div>
+        <p class="ajuda" data-j-nivel hidden>Confirme também a manutenção da rede cheia no nível mínimo da RTI. A comparação com o nível máximo, isoladamente, não garante essa condição.</p>
+        <div data-j-dimensionamento hidden>
+          <div class="metricas">
+            <div class="metrica"><small>Vazão máxima normativa</small><strong>20 L/min</strong></div>
+            <div class="metrica"><small>Pressão de referência — shut-off da principal</small><strong data-j-pressao>—</strong><small data-j-bomba></small></div>
+            <div class="metrica"><small>Diferencial recomendado entre acionamentos</small><strong>≈ 10 mca</strong></div>
+          </div>
+          <section class="painel173 perdas174" data-j-comercial aria-label="Sugestão comercial da jockey">
+            <h4>Sugestão de bomba jockey</h4>
+            <p class="ajuda">Escolha entre as opções de menor potência compatível de cada fabricante na faixa de referência. A primeira colocada é sugerida inicialmente.</p>
+            <p class="ajuda" data-j-com-status role="status"></p>
+            <fieldset class="opcoes1791" data-j-opcoes-wrap hidden><legend>Opções por fabricante — menor potência compatível</legend><div data-j-opcoes></div></fieldset>
+            <div data-j-com-result hidden>
+              <div class="metrica destaque176"><small data-j-com-fabricante></small><strong data-j-com-modelo>—</strong><small data-j-com-fonte></small></div>
+              <div class="metricas">
+                <div class="metrica"><small>Potência comercial</small><strong data-j-com-pot>—</strong></div>
+                <div class="metrica"><small>Shut-off da jockey</small><strong data-j-com-shut>—</strong></div>
+                <div class="metrica"><small>Vazão na pressão de referência</small><strong data-j-com-q>—</strong></div>
+                <div class="metrica"><small>Vazão a 10 mca abaixo da referência</small><strong data-j-com-q10>—</strong></div>
+                <div class="metrica"><small>Altura máxima de sucção — catálogo</small><strong data-j-com-suc>—</strong></div>
+                <div class="metrica"><small>Estágios · bocais sucção/recalque</small><strong data-j-com-dados>—</strong></div>
+              </div>
+              <p class="ajuda" data-j-com-scenario></p>
+              <p class="ajuda">Vazões interpoladas entre pontos publicados; para Thebe, KSB e Dancor, a altura máxima é adotada como shut-off de referência, a confirmar. O trecho final até vazão zero adotado nas bases anteriores é hipótese linear. Para a Dancor (CAP 1.1, p. 111), as duas pressões de triagem devem estar dentro do intervalo de pontos tabulados, sem utilizar esse trecho hipotético. Para Schneider, tabela de sucção de 0 mca. Faixa ilustrativa de 10 mca, não é regulagem de pressostato. Conferir vazão ≤ 20 L/min na faixa efetiva, perdas, cotas, escorva e NPSH da jockey antes da adoção.</p>
+            </div>
+          </section>
+          <p class="ajuda">O limite de 20 L/min não é uma vazão de projeto automática. O shut-off é a altura diferencial da bomba sem vazão; a pressão no pressostato depende também da condição estática e de sua cota. A etapa seguinte demonstra a lógica dos pressostatos com valores de referência; a regulagem de campo exige dados da instalação.</p>
+        </div>
+        <details class="memoria1742"><summary>Critérios e referências</summary><p class="ajuda">IT 03 – Parte II, C.1.15: mais de seis saídas exigem jockey, com dispensa para reservatório elevado. C.1.15.1: pressão máxima de operação igual à pressão de shut-off da principal e diferencial recomendado de aproximadamente 10 mca. C.1.15.2: automatização por pressostatos. A posição em relação à bomba não comprova, por si só, a dispensa normativa.</p></details>
+      </section>
+      <section class="painel173 perdas174 altura176" data-automacao aria-labelledby="titulo1711">
+        <h3 id="titulo1711">Automatização das bombas</h3>
+        <p class="ajuda">Etapa v0.17.11 · simulação didática de pressostatos e retenção do comando.</p>
+        <p class="diagnostico179" data-auto-pendente role="status">Aguardando os critérios da jockey e a bomba principal.</p>
+        <div data-auto-conteudo hidden>
+          <p class="ajuda" data-auto-modelo></p>
+          <div class="metricas">
+            <div class="metrica"><small>Desligamento da jockey — referência</small><strong data-auto-off>—</strong></div>
+            <div class="metrica"><small>Acionamento da jockey — simulação</small><strong data-auto-on>—</strong></div>
+            <div class="metrica"><small>Acionamento da principal — simulação</small><strong data-auto-main>—</strong></div>
+            <div class="metrica"><small>Diferencial entre acionamentos</small><strong>10 mca</strong></div>
+          </div>
+          <p class="ajuda" data-auto-comercial></p>
+          <svg viewBox="0 0 340 255" class="manometro1711" role="img" aria-label="Manômetro do simulador de automatização" data-auto-gauge>
+<circle cx="170" cy="128" r="115" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/><circle cx="170" cy="128" r="105" fill="white" stroke="#cbd5e1" stroke-width="2"/><path d="M170 29 V42" transform="rotate(-135.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(-129.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-124.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-118.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-113.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(-108.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(-102.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-97.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-91.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-86.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(-81.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(-75.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-70.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-64.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-59.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(-54.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(-48.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-43.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-37.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-32.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(-27.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(-21.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-16.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-10.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(-5.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(0.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(5.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(10.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(16.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(21.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(27.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(32.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(37.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(43.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(48.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(54.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(59.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(64.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(70.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(75.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(81.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(86.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(91.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(97.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(102.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(108.00 170 128)" stroke="#334155" stroke-width="2"/><path d="M170 29 V35" transform="rotate(113.40 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(118.80 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(124.20 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V35" transform="rotate(129.60 170 128)" stroke="#334155" stroke-width="1"/><path d="M170 29 V42" transform="rotate(135.00 170 128)" stroke="#334155" stroke-width="2"/><text data-auto-tick="0" x="115.55" y="186.45" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">0</text><text data-auto-tick="1" x="96.77" y="155.79" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">10</text><text data-auto-tick="2" x="93.95" y="119.95" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">20</text><text data-auto-tick="3" x="107.71" y="86.74" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">30</text><text data-auto-tick="4" x="135.04" y="63.39" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">40</text><text data-auto-tick="5" x="170.00" y="55.00" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">50</text><text data-auto-tick="6" x="204.96" y="63.39" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">60</text><text data-auto-tick="7" x="232.29" y="86.74" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">70</text><text data-auto-tick="8" x="246.05" y="119.95" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">80</text><text data-auto-tick="9" x="243.23" y="155.79" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">90</text><text data-auto-tick="10" x="224.45" y="186.45" text-anchor="middle" font-size="11" font-weight="600" fill="#10263e">100</text><text x="170" y="96" text-anchor="middle" font-size="11" fill="#64748b">PRESSÃO</text><g data-auto-needle transform="rotate(83.7 170 128)"><path d="M166 146 L170 42 L174 146 Z" fill="#b91c1c"/></g><circle cx="170" cy="128" r="7" fill="#334155"/><rect x="128" y="162" width="84" height="37" rx="5" fill="#10263e"/><text x="170" y="179" text-anchor="middle" fill="white" font-size="16" font-weight="bold" data-auto-digital>—</text><text x="170" y="192" text-anchor="middle" fill="white" font-size="10">mca</text></svg>
+          <label class="auto-label1711" for="pressao1711">Pressão na rede (cenário didático) <strong data-auto-valor>—</strong></label>
+          <input id="pressao1711" data-auto-slider type="range" min="0" max="100" step="0.1" value="81"/>
+          <div class="auto-escala1711"><span>0 mca</span><span data-auto-max>100 mca</span></div>
+          <div class="auto-botoes1711">
+            <button type="button" data-auto-evento="vazamento">Pequeno vazamento</button>
+            <button type="button" data-auto-evento="repor">Recompor pressão</button>
+            <button type="button" data-auto-evento="hidrante">Abrir hidrante</button>
+          </div>
+          <div class="metricas auto-bombas1711">
+            <div class="metrica auto-bomba1711" data-auto-jockey data-ligada="false"><svg viewBox="0 0 100 65" aria-hidden="true"><rect x="10" y="50" width="80" height="6" rx="2" fill="#64748b"/><rect x="10" y="20" width="43" height="29" rx="4" fill="currentColor"/><path d="M18 24V45M25 24V45M32 24V45M39 24V45" stroke="white" stroke-opacity=".5" stroke-width="2"/><path d="M53 34H65" stroke="#64748b" stroke-width="6"/><circle cx="72" cy="35" r="17" fill="currentColor"/><path d="M67 18V7H84V20" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="72" cy="35" r="8" fill="none" stroke="white" stroke-width="2"/></svg><strong>Bomba jockey</strong><span data-auto-estado-jockey>Desligada</span></div>
+            <div class="metrica auto-bomba1711" data-auto-principal data-ligada="false"><svg viewBox="0 0 100 65" aria-hidden="true"><rect x="10" y="50" width="80" height="6" rx="2" fill="#64748b"/><rect x="10" y="20" width="43" height="29" rx="4" fill="currentColor"/><path d="M18 24V45M25 24V45M32 24V45M39 24V45" stroke="white" stroke-opacity=".5" stroke-width="2"/><path d="M53 34H65" stroke="#64748b" stroke-width="6"/><circle cx="72" cy="35" r="17" fill="currentColor"/><path d="M67 18V7H84V20" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="72" cy="35" r="8" fill="none" stroke="white" stroke-width="2"/></svg><strong>Bomba principal</strong><span data-auto-estado-principal>Desligada</span></div>
+          </div>
+          <button type="button" class="auto-parar1711" data-auto-parar disabled>Desligar principal manualmente</button>
+          <p class="diagnostico179" data-auto-aviso role="status" aria-live="polite"></p>
+          <p class="ajuda">Os botões e o slider impõem a pressão do cenário, não simulam vazão, tempo de recuperação ou pressão efetiva. A jockey mantém seu estado entre os limiares; a principal não desliga automaticamente. A simulação não representa um comando de equipamento real.</p>
+          <details class="memoria1742"><summary>Critérios, hipóteses e referências</summary><p class="ajuda">IT 03 – Parte II: C.1.6 (desligamento manual da principal no painel), C.1.15.1 (referência de shut-off e diferencial de aproximadamente 10 mca entre partidas), C.1.15.2 (pressostatos). Adotou-se, apenas para a demonstração, histerese da jockey de 10 mca e referência de pressão equivalente à altura diferencial da bomba, com carga estática nula no pressostato. A regulagem de campo exige considerar cota do pressostato, níveis mínimo e máximo da RTI, pressão estática, curvas, limites de pressão e vazão, condições de sucção e ensaios. Quando a rede exigir partida, a parada manual não elimina a demanda de partida automática. Não constitui aprovação do sistema nem valida a seleção comercial da jockey.</p></details>
+        </div>
+      </section>
+      <a class="retorno" href="#resumo-dimensionamento">Ir para o resumo geral do dimensionamento</a>
+    </section>
+    <section class="reservatorio geometria painel-resumo1712" id="resumo-dimensionamento" data-resumo aria-labelledby="titulo1712" hidden>
+        <h3 id="titulo1712">Resumo geral do dimensionamento</h3>
+        <p class="ajuda">Atualização automática. Resultados e verificações de projeto.</p>
+        <div class="diagnostico179" data-resumo-status role="status">Aguardando os dados.</div>
+        <div data-resumo-secoes class="resumo1712-secoes"></div>
+        <h4>Verificações e pendências técnicas</h4>
+        <ul data-resumo-pendencias class="resumo1712-pendencias"></ul>
+        <p class="ajuda">Resultados consolidados automaticamente a partir dos parâmetros informados e dos critérios de dimensionamento adotados. Recomenda-se conferência final pelo responsável técnico, com validação das curvas e catálogos dos equipamentos selecionados.</p>
+        <div class="acoes-relatorio17171"><button type="button" data-relatorio-pdf>Gerar relatório técnico em PDF</button><p class="ajuda" data-relatorio-status role="status" aria-live="polite"></p></div>
+    </section>
+    <a href="/enquadramento/" class="retorno">Voltar ao enquadramento</a>
+  </section>
+</Base>
+<script>
+  import {render,renderToString} from 'katex';
+  import {criarRelatorio} from '../../../lib/hidraulica/relatorio-tecnico.mjs';
+  import {criarArquivo,abrirPersistencia,armazenamentoNavegador,CHAVE_COMPLEMENTOS,CHAVE_RASCUNHO,LIMITE_ARQUIVO,lerComplementos,lerArquivo,exemploReferencia} from '../../../lib/hidraulica/persistencia.mjs';
+  import {montarResumo} from '../../../lib/hidraulica/resumo-dimensionamento.mjs';
+  import type {EntradaResumo,TrechoResumo} from '../../../lib/hidraulica/resumo-dimensionamento.mjs';
+  import {referenciasAutomacao,iniciarAutomacao,simularAutomacao} from '../../../lib/hidraulica/automacao-bombas.mjs';
+  import type {ReferenciasAutomacao,EstadoAutomacao,EventoAutomacao} from '../../../lib/hidraulica/automacao-bombas.mjs';
+  import {selecionarJockey,idJockey} from '../../../lib/hidraulica/selecao-jockey.mjs';
+  import bancoJockey from '../../../data/bombas/schneider-bt4-jockey-2025.piloto.json';
+  import bancoJockeyThebe from '../../../data/bombas/thebe-jockey.curvas.json';
+  import bancoJockeyKsb from '../../../data/bombas/ksb-housing.jockey.json';
+  import bancoJockeyDancor from '../../../data/bombas/dancor-jockey.json';
+  const jockeyCompleto=[...bancoJockey.configuracoes.map(b=>({...b,fabricante:'Schneider',catalogo:'Tabela de seleção 2025',pagina:61})),...bancoJockeyThebe.configuracoes,...bancoJockeyKsb.configuracoes,...bancoJockeyDancor.configuracoes];
+  import {avaliarJockey} from '../../../lib/hidraulica/jockey.mjs';
+  import type {TuboSelecionado} from '../../../lib/hidraulica/tubulacoes.mjs';
+  import {CHAVE_HIDRAULICA,lerContextoHidraulico,criarContextoDireto} from '../../../lib/enquadramento/transicao-hidraulica.mjs';
+  import type {OpcaoDireta} from '../../../lib/enquadramento/transicao-hidraulica.mjs';
+  import {CHAVE_RESERVATORIO,criarConfiguracaoReservatorio,lerConfiguracaoReservatorio} from '../../../lib/hidraulica/reservatorio.mjs';
+  import {CHAVE_GEOMETRIA,calcularDiametros} from '../../../lib/hidraulica/geometria.mjs';
+  import {bitolasPermitidas,selecionarTubo,lerTubulacoes} from '../../../lib/hidraulica/tubulacoes.mjs';
+  import {PECAS,MATERIAIS,CHAVE_SUCCAO,CHAVE_RECALQUE,calcularSuccao,calcularRecalque} from '../../../lib/hidraulica/perdas-succao.mjs';
+  import {pecasSelecionaveis,pecaLegada,svgPeca} from '../../../lib/hidraulica/catalogo-visual.mjs';
+  import type {PecaEntrada,TuboSuccao} from '../../../lib/hidraulica/perdas-succao.mjs';
+  import {calcularAlturaManometrica,CHAVE_ALTURA,lerAlturaGeometrica} from '../../../lib/hidraulica/altura-manometrica.mjs';
+  import {calcularPotenciaReferencia,POTENCIAS_CV,CV_KW} from '../../../lib/hidraulica/potencia-referencia.mjs';
+  import bancoBombas from '../../../data/bombas/schneider-bpi-2025.piloto.json';
+  import bancoThebe from '../../../data/bombas/thebe-p18-2020a.piloto.json';
+  import schAmpliacao from '../../../data/bombas/schneider-bpi-2025.ampliacao.json';
+  import thebeAmpliacao from '../../../data/bombas/thebe-curvas.ampliacao.json';
+  import thebeNpsh from '../../../data/bombas/thebe-npsh.ampliacao.json';
+  import bancoKsb from '../../../data/bombas/ksb-housing.principal.json';
+  import bancoDancor from '../../../data/bombas/dancor-principal.json';
+  import ksbNpsh from '../../../data/bombas/ksb-npsh.referencia.json';
+  import folhaNpsh from '../../../data/bombas/schneider-bc23-npsh-2012.piloto.json';
+  import {avaliarNpshReferencia,localizarFolhaNpsh} from '../../../lib/hidraulica/npsh-curva.mjs';
+  import {selecionar,adotarCandidataPreservada,opcoesParaEscolha,nomeFabricante,rotulosRotores,referenciaShutoff} from '../../../lib/hidraulica/selecao-bombas.mjs';
+  import type {Selecao} from '../../../lib/hidraulica/selecao-bombas.mjs';
+  import {CHAVE_SIM_SUCCAO,simularSuccaoBomba,rotuloCriterioNpsh,alturaInicial,lerAlturaSimulada} from '../../../lib/hidraulica/simulador-succao.mjs';
+  import {desenharCurva} from '../../../lib/hidraulica/curva-bomba.mjs';
+  import type {Verificacao} from '../../../lib/hidraulica/geometria.mjs';
+  const fmt=(n:number)=>n.toLocaleString('pt-BR');
+  const el=(tag:string,t:string,cls='')=>{const e=document.createElement(tag);e.textContent=t;if(cls)e.className=cls;return e;};
+  // Somente apresentação: os resultados numéricos vêm dos motores existentes.
+  const formulas:Record<string,string>={
+    conversao:String.raw`Q_{\mathrm{m^3/s}}=\frac{Q_{\mathrm{L/min}}}{60\,000}`,
+    diametro:String.raw`\text{Ø}_i=\text{Ø}_e-2e`,
+    area:String.raw`A=\frac{\pi\,\text{Ø}_i^2}{4}`,
+    velocidade:String.raw`v=\frac{Q}{A}=\frac{4Q}{\pi\,\text{Ø}_i^2}`,
+    minimo:String.raw`\text{Ø}_{\min}=\sqrt{\frac{4Q}{\pi v_{\max}}}`,
+    hazen:String.raw`J=6{,}05\times10^6\,\frac{Q^{1{,}85}}{C^{1{,}85}\,\text{Ø}_i^{4{,}87}}`,
+    equivalente:String.raw`L_e=\sum_{k=1}^{n}N_k\,L_{e,k}`,
+    total:String.raw`L_t=L_r+L_e`,
+    perda:String.raw`\Delta H_s=J\,L_t`,
+    reducao:String.raw`L_{e,\mathrm{red}}=6\,\text{Ø}_i`,
+    perdaR:String.raw`\Delta H_r=J\,L_t`,
+    ampliacao:String.raw`L_{e,\mathrm{amp}}=12\,\text{Ø}_i`,
+    hg:String.raw`H_g=z_{\mathrm{hidrante}}-z_{NA}`,
+    hman:String.raw`H_{\mathrm{man}}=H_g+\Delta H_s+\Delta H_r+P_d`,
+    potH:String.raw`P_{\mathrm{hid}}=\rho g Q H_{\mathrm{man}}`,
+    potE:String.raw`P_{\mathrm{eixo}}=\frac{P_{\mathrm{hid}}}{\eta_b}`,
+    potCv:String.raw`P_{\mathrm{eixo}}\,(\mathrm{cv})=\frac{1000QH_{\mathrm{man}}}{75\eta_b}`,
+    potProj:String.raw`P_{\mathrm{proj}}=P_{\mathrm{eixo}}\left(1+\frac{m}{100}\right)`
+  };
+  const texNum=(n:number,d=6)=>n.toLocaleString('pt-BR',{useGrouping:false,maximumFractionDigits:d}).replace(',', '{,}');
+  const equacao=(e:Element,tex:string)=>{
+    // KaTeX recebe exclusivamente fórmulas fixas e números formatados pelo motor.
+    render(tex,e as HTMLElement,{displayMode:true,throwOnError:false,trust:false});
+  };
+  const memoria=(e:Element,linhas:string[],pendencia='Informe os parâmetros para obter a memória numérica.')=>{
+    e.replaceChildren();
+    if(!linhas.length){e.append(el('p',pendencia,'ajuda'));return;}
+    for(const linha of linhas){const div=el('div','','equacao1742');equacao(div,linha);e.append(div);}
+  };
+  const memoriaTubo=(t:TuboSelecionado|null,v:Verificacao,qSI:number|null):string[]=>{
+    if(!t)return [];
+    const a=[String.raw`\text{Ø}_i=${texNum(t.de,2)}-2\times${texNum(t.espessura,2)}=${texNum(t.di,2)}\,\mathrm{mm}`];
+    if(v.areaM2!==null)a.push(String.raw`A\approx ${texNum(v.areaM2,10)}\,\mathrm{m^2}`);
+    if(v.velocidade!==null&&qSI!==null&&v.areaM2!==null)a.push(String.raw`v=\frac{${texNum(qSI,10)}}{${texNum(v.areaM2,10)}}\approx${texNum(v.velocidade,3)}\,\mathrm{m/s}`);
+    if(v.diametroMinMm!==null&&v.limite!==null&&qSI!==null)a.push(String.raw`\text{Ø}_{\min}=\sqrt{\frac{4\times${texNum(qSI,10)}}{\pi\times${texNum(v.limite,2)}}}\approx${texNum(v.diametroMinMm/1000,6)}\,\mathrm{m}`);
+    return a;
+  };
+  const nomePeca=(id:string,nome:string,trecho:string)=>id==='reducao'?(trecho==='succao'?'Redução gradual — 6 × Øᵢ da sucção':'Redução gradual — valor informado'):id==='ampliacao'?(trecho==='recalque'?'Ampliação gradual — 12 × Øᵢ do recalque':'Ampliação gradual — valor informado'):nome.replace('R/D','R/Ø').replace('Válvula de retenção leve','Válvula de retenção leve (horizontal)').replace('Válvula de retenção pesada','Válvula de retenção pesada (vertical)');
+  document.querySelectorAll<HTMLElement>('[data-dh]').forEach(root=>{
+    const dados=root.querySelector<HTMLElement>('[data-dados]')!,vazio=root.querySelector<HTMLElement>('[data-vazio]')!;
+    const persist=abrirPersistencia(armazenamentoNavegador('localStorage'),armazenamentoNavegador('sessionStorage'));
+    const ps=root.querySelector<HTMLElement>('[data-persist-status]')!;
+    const exportar=root.querySelector<HTMLButtonElement>('[data-exportar]')!;
+    const arquivo=root.querySelector<HTMLInputElement>('[data-arquivo]')!;
+    let encerrando=false,agendado=false;
+    const mostrarPersistencia=()=>{
+      exportar.disabled=!persist.temDados;
+      ps.dataset.estado=persist.estado;
+      ps.textContent=persist.estado==='local'?'Dimensionamento salvo automaticamente neste navegador'+(persist.atualizadoEm?' · '+new Date(persist.atualizadoEm).toLocaleString('pt-BR'):'')+'.':persist.estado==='sessao'?'Armazenamento permanente indisponível. Dados mantidos somente nesta sessão; exporte um arquivo JSON.':persist.estado==='conflito'?'Outro separador alterou o rascunho. Exporte os dados desta página antes de atualizar; o outro rascunho não foi sobrescrito.':persist.estado==='falha'?'Não foi possível salvar todas as entradas. Exporte o arquivo e verifique o armazenamento do navegador.':persist.temDados?'Dados disponíveis para salvamento.':'Nenhum dimensionamento armazenado.';
+    };
+    const flush=()=>{if(!encerrando){persist.flush();mostrarPersistencia();}};
+    const agendarPersistencia=()=>{if(agendado||encerrando)return;agendado=true;queueMicrotask(()=>{agendado=false;flush();});};
+    const armazenamento={getItem:(k:string)=>persist.getItem(k),setItem:(k:string,v:string)=>{try{persist.setItem(k,v);}finally{agendarPersistencia();}},removeItem:(k:string)=>{persist.removeItem(k);agendarPersistencia();}};
+    const substituir=(raw:string)=>{try{lerArquivo(raw);if(persist.temDados&&!window.confirm('Substituir o dimensionamento atual? Exporte uma cópia antes de continuar, se desejar preservá-lo.'))return;const estado=persist.substituir(raw);mostrarPersistencia();if(estado==='local'||estado==='sessao'){encerrando=true;window.location.reload();}else ps.textContent='Não foi possível carregar o arquivo sem risco de perda. Exporte os dados atuais e tente novamente.';}catch(e){ps.textContent='Arquivo não carregado: '+(e instanceof Error?e.message:'dados inválidos.');}};
+    exportar.addEventListener('click',()=>{const raw=persist.exportar();if(!raw)return;const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='SCI-dimensionamento-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+    root.querySelector('[data-importar]')!.addEventListener('click',()=>arquivo.click());
+    arquivo.addEventListener('change',async()=>{const f=arquivo.files?.[0];arquivo.value='';if(!f)return;if(f.size>LIMITE_ARQUIVO){ps.textContent='Arquivo acima do limite de 2 MB.';return;}try{substituir(await f.text());}catch{ps.textContent='Não foi possível ler o arquivo.';}});
+    root.querySelector('[data-exemplo]')!.addEventListener('click',()=>{try{substituir(JSON.stringify(exemploReferencia()));}catch{ps.textContent='Não foi possível carregar o exemplo.';}});
+    const inicioDireto=root.querySelector<HTMLElement>('[data-inicio-direto]')!;
+    const formDireto=root.querySelector<HTMLFormElement>('[data-form-direto]')!;
+    const statusDireto=root.querySelector<HTMLElement>('[data-status-direto]')!;
+    const cancelarDireto=root.querySelector<HTMLButtonElement>('[data-cancelar-direto]')!;
+    const mostrarInicio=()=>{inicioDireto.hidden=false;cancelarDireto.hidden=!persist.temDados;statusDireto.textContent='';inicioDireto.querySelector<HTMLElement>('h2')!.focus();};
+    root.querySelector('[data-novo]')!.addEventListener('click',mostrarInicio);
+    cancelarDireto.addEventListener('click',()=>{inicioDireto.hidden=true;formDireto.reset();statusDireto.textContent='';});
+    formDireto.addEventListener('submit',e=>{e.preventDefault();if(!formDireto.reportValidity())return;try{const entradas=new FormData(formDireto);const ctxDireto=criarContextoDireto(Number(entradas.get('area')),String(entradas.get('tipo')) as OpcaoDireta);statusDireto.textContent='';substituir(JSON.stringify(criarArquivo(ctxDireto)));}catch(e){statusDireto.textContent=e instanceof Error?e.message:'Dados inválidos.';}});
+    window.addEventListener('pagehide',flush);
+    window.addEventListener('storage',e=>{if(e.key===CHAVE_RASCUNHO&&!encerrando){ps.dataset.estado='conflito';ps.textContent='O rascunho foi alterado em outra aba. Exporte os dados desta página antes de recarregar.';}});
+    const ctx=lerContextoHidraulico(armazenamento.getItem(CHAVE_HIDRAULICA));
+    mostrarPersistencia();if(!ctx){vazio.hidden=true;inicioDireto.hidden=false;return;}
+    const complementos=lerComplementos(armazenamento.getItem(CHAVE_COMPLEMENTOS),ctx);
+    vazio.hidden=true;dados.hidden=false;
+    const metrica=(k:string,v:string)=>{const card=el('div','','metrica');card.append(el('small',k),el('strong',v));return card;};
+    const grid=(pares:string[][])=>{const g=el('div','','metricas');for(const [k,v] of pares)g.append(metrica(k,v));return g;};
+    dados.append(el('h2',`Sistema tipo ${ctx.tipo}${ctx.tipo===1?' — Mangotinhos':ctx.tipo===2?' — Hidrantes':''}`),el('p',ctx.atividade+(ctx.cnae?' · '+ctx.cnae:'')),grid(ctx.origem==='direto'?[['Origem','Seleção direta — enquadramento não verificado'],['Área',fmt(ctx.areaM2)+' m²'],['Coluna A2',ctx.opcaoDireta==='4-especial'||ctx.opcaoDireta==='5'?'I-3/J-4':'Geral'],['RTI de referência',fmt(ctx.rtiM3)+' m³']]:[['Ocupação',ctx.divisao],['Carga de incêndio',fmt(ctx.ciMJm2)+' MJ/m²'],['Área',fmt(ctx.areaM2)+' m²'],['Altura normativa',fmt(ctx.alturaM)+' m'],['Pavimentos',fmt(ctx.pavimentos)],['RTI mínima de referência',fmt(ctx.rtiM3)+' m³']]));
+    if(ctx.origem==='direto')dados.append(el('p',ctx.pendencias[0],'aviso'));
+    if(ctx.configuracoes.length>1)dados.append(el('p','Configurações alternativas do tipo escolhido. Selecione a configuração na etapa de diâmetros; não foram combinados parâmetros de alternativas distintas.','aviso'));
+    ctx.configuracoes.forEach((c,i)=>{const sec=el('section','','config');sec.append(el('h3',ctx.configuracoes.length>1?`Configuração ${i+1}`:'Parâmetros normativos'),grid([['Mangueira',`DN ${c.dn} · ${c.mangueiraM} m`],[c.expedicoes==='dupla'?'Vazão mínima na válvula':'Vazão por saída',fmt(c.vazaoLmin)+' L/min'],['Pressão mínima',fmt(c.pressaoMca)+' mca'],[c.expedicoes==='dupla'?'Expedições':'Dois jatos (cenário)',c.vazaoDoisJatosLmin===null?'Dupla · análise hidráulica':fmt(c.vazaoDoisJatosLmin)+' L/min']]));dados.append(sec);});
+    const observacaoNormativa='A vazão de cálculo foi definida conforme a IT 03 – Parte II e, quando aplicável, considera o cenário simultâneo de dois jatos previsto no item 5.8.3 para hidrantes simples.';
+    dados.append(el('p',ctx.origem==='direto'?'Parâmetros tabelados para o tipo previamente selecionado. A exigência do sistema e a demanda final não foram verificadas.':observacaoNormativa,'muted'),el('p',ctx.origem==='direto'?'Base de parâmetros: IT 03 – Parte II, item 5.8.3 e Tabelas A1/A2.':'Base normativa: IT 03 – Parte II, item 5.8.3, Tabela 4C e Tabelas A1 e A2.','muted'));
+    const reservatorio=root.querySelector<HTMLElement>('[data-reservatorio]')!;
+    const status=root.querySelector<HTMLElement>('[data-estado-posicao]')!;
+    const geo=root.querySelector<HTMLElement>('[data-geometria]')!;
+    geo.querySelectorAll<HTMLElement>('[data-formula]').forEach(e=>equacao(e,formulas[e.dataset.formula!]));
+    const mem=(k:string,linhas:string[])=>memoria(geo.querySelector(`[data-memoria="${k}"]`)!,linhas);
+    const radios=Array.from(reservatorio.querySelectorAll<HTMLInputElement>('input[name="posicaoReservatorio"]'));
+    const campo=(k:string)=>geo.querySelector<HTMLInputElement|HTMLSelectElement>(`[data-campo="${k}"]`)!;
+    const campos=Array.from(geo.querySelectorAll<HTMLInputElement|HTMLSelectElement>('[data-campo]'));
+    const valor=(k:string)=>campo(k).value;
+    const num=(k:string)=>{const v=valor(k);return v.trim()!==''&&Number.isFinite(Number(v))?Number(v):null;};
+    const f=(n:number|null,unidade:string,dec=2)=>n===null?'—':n.toLocaleString('pt-BR',{maximumFractionDigits:dec,minimumFractionDigits:dec})+' '+unidade;
+    const txt=(k:string,v:string)=>{geo.querySelectorAll(`[data-out="${k}"]`).forEach(e=>e.textContent=v);};
+    const ocultar=(sel:string,hidden:boolean)=>{geo.querySelector(sel)!.toggleAttribute('hidden',hidden);};
+    let posAtual='';
+    let resumoDiam:EntradaResumo['diametros']=null,resumoAlt:EntradaResumo['altura']=null,resumoPot:EntradaResumo['potencia']=null,resumoSim:EntradaResumo['succao']=null,resumoNpsh:EntradaResumo['npsh']=null,resumoJ:EntradaResumo['jockey']=null,resumoJC:EntradaResumo['jockeyComercial']=null;
+    const resumoTrechos:{s:TrechoResumo;r:TrechoResumo}={s:{tubo:null,material:'',perdas:null},r:{tubo:null,material:'',perdas:null}};
+    const painelResumo=root.querySelector<HTMLElement>('[data-resumo]')!;
+    let resumoAgendado=false;
+    const agendarResumo=()=>{if(resumoAgendado)return;resumoAgendado=true;queueMicrotask(()=>{resumoAgendado=false;try{atualizarResumo();}catch(erro){painelResumo.querySelector('[data-resumo-secoes]')!.replaceChildren();painelResumo.querySelector('[data-resumo-pendencias]')!.replaceChildren();const st=painelResumo.querySelector<HTMLElement>('[data-resumo-status]')!;st.dataset.estado='desfavoravel';st.textContent='Não foi possível consolidar os resultados. Altere um parâmetro para tentar novamente; se persistir, consulte o console do navegador.';console.error('[SCI resumo v0.17.15.1]',erro);}});};
+    const atualizarResumo=()=>{
+      const r=montarResumo({ctx,posicao:posAtual,hidrantesAcima:hidrantesAcima(),saidas:quantidadeSaidas(),config:indice.value===''?null:ctx.configuracoes[Number(indice.value)]??null,diametros:resumoDiam,trechos:resumoTrechos,altura:resumoAlt,potencia:resumoPot,bomba:ultimaSelecao?.candidata??null,succao:resumoSim,npsh:resumoNpsh,jockey:resumoJ,jockeyComercial:resumoJC,automacao:autoRef});
+      const st=painelResumo.querySelector<HTMLElement>('[data-resumo-status]')!;st.dataset.estado=r.estado==='revisar'?'desfavoravel':'pendente';st.textContent=r.estado==='revisar'?'Revisão necessária — há condições desfavoráveis.':'Resultados preliminares — verificações complementares pendentes.';
+      const linhas=(titulo:string)=>r.secoes.find(s=>s.titulo===titulo)?.linhas??[];
+      const buscar=(pares:string[][],k:string)=>pares.find(a=>a[0]===k)?.[1]??'—';
+      const sem=(pares:string[][],...ks:string[])=>pares.filter(a=>!ks.includes(a[0]));
+      const bloco=(titulo:string)=>{const e=el('section','','resumo123-bloco');e.append(el('h4',titulo));return e;};
+      const cards=(pares:string[][],compacto=false)=>{const e=el('div','',compacto?'resumo123-grid resumo123-compacto':'resumo123-grid');for(const [k,v] of pares){const c=el('div','','resumo123-metrica');c.dataset.campoResumo=k;c.append(el('small',k),el('strong',v));e.append(c);}return e;};
+      const destaque=(rotulo:string,valor:string,nota='')=>{const e=el('div','','resumo123-destaque');e.append(el('small',rotulo),el('strong',valor));if(nota)e.append(el('small',nota));return e;};
+      const enquad=bloco(ctx.origem==='direto'?'Parâmetros de partida — enquadramento não verificado':'Enquadramento normativo');const eq=linhas('Enquadramento e demanda');
+      const ordem=[ctx.origem==='direto'?'Origem':'Ocupação','Área construída','Sistema','RTI mínima de referência','Vazão total de cálculo','Pressão mínima'];
+      const nomes:Record<string,string>={'Sistema':'Sistema de hidrantes','Vazão total de cálculo':'Vazão requerida'};
+      enquad.append(cards(ordem.map(k=>[nomes[k]??k,buscar(eq,k)])),cards(sem(eq,...ordem,'Implantação','Hidrantes acima do nível máximo da RTI'),true));
+      const tubos=bloco('Reservatório e tubulações');tubos.append(el('p',buscar(eq,'Implantação'),'resumo123-implantacao'));
+      if(posAtual==='nivel')tubos.append(el('p','Hidrantes acima do nível máximo da RTI: '+buscar(eq,'Hidrantes acima do nível máximo da RTI'),'resumo123-nota'));
+      const sl=linhas('Sucção'),rl=linhas('Recalque');const wrap=el('div','','resumo123-tabela');const tabela=document.createElement('table');tabela.setAttribute('aria-label','Comparação das tubulações de sucção e recalque');const thead=document.createElement('thead'),tr=document.createElement('tr');for(const k of ['Parâmetro','Sucção','Recalque']){const th=el('th',k) as HTMLTableCellElement;th.scope='col';tr.append(th);}thead.append(tr);tabela.append(thead);const tbody=document.createElement('tbody');for(const [k,v] of sl){const tr=document.createElement('tr');const th=el('th',k) as HTMLTableCellElement;th.scope='row';tr.append(th,el('td',v),el('td',buscar(rl,k)));tbody.append(tr);}tabela.append(tbody);wrap.append(tabela);tubos.append(wrap);
+      const alt=bloco('Altura manométrica e potência'),al=linhas('Altura manométrica e potência');alt.append(cards(sem(al,'Potência comercial')),destaque('Potência comercial',buscar(al,'Potência comercial'),'Referência do cálculo de potência; seleção da bomba abaixo.'));
+      const principal=bloco('Bomba principal'),pl=linhas('Bomba principal');const bp=ultimaSelecao?.candidata;
+      if(bp){const modelo=buscar(pl,'Candidata selecionada').split(' · ').slice(1).join(' · ');principal.append(destaque(bp.fabricante||'Schneider',modelo,'Ø do rotor / rotores: '+buscar(pl,'Ø do rotor / rotores')+' · '+buscar(pl,'Fonte')),cards(sem(pl,'Candidata selecionada','Ø do rotor / rotores','Fonte','Compatibilidade hidráulica'),true),el('p',buscar(pl,'Compatibilidade hidráulica'),'resumo123-nota'));}else principal.append(cards(pl,true));
+      const ns=bloco('Condições de sucção e NPSH'),nl=linhas('Sucção e NPSH — cenário independente');ns.append(cards(sem(nl,'Resultado'),true),el('p',buscar(nl,'Resultado'),'resumo123-nota'),el('p','Cenário independente da geometria real. NPSH requerido, quando disponível, obtido por leitura gráfica aproximada; confirmar curva aplicável.','resumo123-nota'));
+      const jockey=bloco('Bomba jockey'),jl=linhas('Jockey e automatização');const autoKeys=['Desligamento da jockey (referência)','Partida da jockey (simulação)','Partida da principal (simulação)','Desligamento da principal após partida automática'];
+      jockey.append(cards(jl.filter(a=>['Necessidade da jockey','Verificação normativa'].includes(a[0])),true));
+      if(resumoJ?.estado==='adotar'){const modelo=buscar(jl,'Sugestão comercial');jockey.append(destaque('Sugestão comercial',modelo),cards(sem(jl,'Necessidade da jockey','Verificação normativa','Sugestão comercial',...autoKeys),true));}
+      const auto=bloco('Automatização');auto.append(cards(jl.filter(a=>autoKeys.includes(a[0])),true));if(resumoJ?.estado==='adotar')auto.append(el('p','Pressões de referência, sujeitas à confirmação das condições estáticas e à regulagem definitiva dos pressostatos.','resumo123-nota'));
+      painelResumo.querySelector('[data-resumo-secoes]')!.replaceChildren(enquad,tubos,alt,principal,ns,jockey,auto);
+      painelResumo.querySelector('[data-resumo-pendencias]')!.replaceChildren(...r.pendencias.map(p=>{const li=el('li',p.texto);li.dataset.nivel=p.nivel;return li;}));
+    };
+    const indice=campo('indice') as HTMLSelectElement;
+    if(ctx.configuracoes.length>1){const o=document.createElement('option');o.value='';o.textContent='Selecione a configuração';indice.append(o);}
+    ctx.configuracoes.forEach((c,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=`DN ${c.dn} · ${c.vazaoLmin} L/min · ${c.pressaoMca} mca`;indice.append(o);});
+    ocultar('[data-alternativas]',ctx.configuracoes.length===1);ocultar('[data-tipo5]',ctx.tipo!==5);
+    for(const lado of ['S','R']){const sel=campo('dn'+lado) as HTMLSelectElement;for(const t of bitolasPermitidas(ctx.tipo)){const o=document.createElement('option');o.value=String(t.dn);o.textContent=`${t.nps}″ · DN ${t.dn}${t.dn===50?' (condicional)':''}`;sel.append(o);}}
+    const padrao=()=>{for(const c of campos)c.value='';indice.value=ctx.configuracoes.length===1?'0':'';};
+    const mostrarVerificacao=(k:string,v:Verificacao)=>{
+      const e=geo.querySelector<HTMLElement>(`[data-verifica="${k}"]`)!;e.dataset.estado=v.atende===null?'pendente':v.atende?'ok':'erro';
+      e.querySelector('[data-v]')!.textContent=f(v.velocidade,'m/s',3);
+      e.querySelector('[data-limite]')!.textContent='Limite: '+f(v.limite,'m/s',1);
+      e.querySelector('[data-dmin]')!.replaceChildren(document.createTextNode('Diâmetro interno mínimo (Ø'),el('sub','min'),document.createTextNode('): '+f(v.diametroMinMm,'mm',3)));
+      e.querySelector('[data-status]')!.textContent=v.atende===null?'Aguardando dados.':v.atende?'Dentro do limite de velocidade adotado.':'Acima do limite de velocidade.';
+      e.querySelector<HTMLElement>('[data-barra]')!.style.width=v.velocidade!==null&&v.limite!==null?Math.min(100,100*v.velocidade/v.limite)+'%':'0%';
+    };
+    const painelAltura=geo.querySelector<HTMLElement>('[data-altura]')!;
+    const campoHg=painelAltura.querySelector<HTMLInputElement>('[data-hg]')!;
+    let perdaS:number|null=null,perdaR:number|null=null,pdAtual:number|null=null;
+    let velocidadeInadequada=false;
+    const painelPot=geo.querySelector<HTMLElement>('[data-potencia]')!;
+    let qPot:number|null=null,hPot:number|null=null;
+    const painelB=geo.querySelector<HTMLElement>('[data-selecao-bomba]')!;
+    const bstatus=painelB.querySelector<HTMLElement>('[data-bstatus]')!;
+    const bresultado=painelB.querySelector<HTMLElement>('[data-bresultado]')!;
+    const bgrafico=painelB.querySelector<HTMLElement>('[data-bgrafico]')!;
+    const bcomparativo=painelB.querySelector<HTMLDetailsElement>('[data-bcomparativo]')!;
+    const bsvg=painelB.querySelector<SVGSVGElement>('[data-bsvg]')!;
+    const btabela=painelB.querySelector<HTMLElement>('[data-btabela]')!;
+    const bopcoes=painelB.querySelector<HTMLElement>('[data-bopcoes]')!;
+    let ultimaSelecao:Selecao|null=null, assinaturaB='', idEscolhido:string|null=null;
+    const bancoCompleto=[...bancoBombas.configuracoes,...schAmpliacao.configuracoes,...bancoThebe.configuracoes,...thebeAmpliacao.configuracoes,...bancoKsb.configuracoes,...bancoDancor.configuracoes];
+    const folhasNpsh=[folhaNpsh,...thebeNpsh.folhas,...ksbNpsh.folhas];
+    painelB.querySelector('[data-brepetir]')!.addEventListener('click',()=>{if(ultimaSelecao?.candidata)desenharCurva(bsvg,ultimaSelecao);});
+    const renderSelecao=(r:Selecao)=>{
+      ultimaSelecao=r;const b=r.candidata;btabela.replaceChildren();bcomparativo.hidden=false;
+      for(const item of r.resultados){const tr=el('tr','');tr.append(el('td',nomeFabricante(item)+' '+item.modelo+' · '+fmt(item.potenciaCv)+' cv · '+rotulosRotores(item)),el('td',f(item.hNaVazaoMca,'mca',2)),el('td',item.id===b?.id?'Selecionada':item.status==='candidata'?(r.opcoesEconomicas.some(x=>x.id===item.id)?'Opção econômica':'Compatível — não priorizada'):item.status==='altura-insuficiente'?'Altura insuficiente':'Fora da faixa'));if(item.id===b?.id)tr.dataset.escolhida='true';btabela.append(tr);}
+      bresultado.hidden=!b;bgrafico.hidden=!b;
+      if(!b){bstatus.textContent='Nenhuma configuração compatível no banco de bombas. Consulte outros modelos ou fabricantes.';return;}
+      bstatus.textContent=b.id===r.recomendada?.id?'Sugestão econômica — menor potência nominal compatível; menor excedente em caso de empate.':!r.opcoesEconomicas.some(x=>x.id===b.id)?'Seleção anterior preservada: compatível, mas não é a opção de menor potência atualmente priorizada.':'Alternativa escolhida pelo usuário — compatibilidade hidráulica preliminar.';
+      bopcoes.querySelectorAll<HTMLInputElement>('input').forEach(input=>{input.checked=input.value===b.id;});
+      painelB.querySelector('[data-bfabricante]')!.textContent=nomeFabricante(b);
+      painelB.querySelector('[data-bmodelo]')!.textContent=b.modelo+' · '+fmt(b.potenciaCv)+' cv';
+      painelB.querySelector('[data-bfonte]')!.textContent=b.fonte.catalogo+' · p. '+(b.fonte.paginas?.join('–')??b.fonte.pagina)+(b.shutoffInferido?' · altura máxima como shut-off de referência':'');
+      painelB.querySelector('[data-bmetricas]')!.replaceChildren(...[
+        ['Vazão requerida',f(qPot,'L/min',2)+' · '+f(r.qM3h,'m³/h',2)],['Altura manométrica requerida',f(hPot,'mca',3)],
+        ['Altura fornecida na vazão requerida',f(b.hNaVazaoMca,'mca',2)],['Excedente de altura',f(b.folgaMca,'mca',3)],
+        [b.rotoresMm?'Ø dos rotores':'Ø do rotor',rotulosRotores(b)],['Potência comercial da candidata',fmt(b.potenciaCv)+' cv']
+      ].map(([k,v])=>metrica(k,v)));
+      painelB.querySelector('[data-bponto]')!.textContent='Ponto requerido: '+f(r.qM3h,'m³/h',2)+' × '+f(r.hRequerida,'mca',3)+'.';
+      desenharCurva(bsvg,r);
+    };
+    const atualizarSelecao=()=>{
+      const assinatura=JSON.stringify([qPot,hPot,velocidadeInadequada]);
+      if(assinatura===assinaturaB)return;assinaturaB=assinatura;
+      ultimaSelecao=null;bresultado.hidden=true;bgrafico.hidden=true;bcomparativo.hidden=true;bsvg.replaceChildren();btabela.replaceChildren();bopcoes.replaceChildren();
+      if(velocidadeInadequada){bstatus.textContent='Revise as velocidades das tubulações antes da seleção.';return;}
+      if(qPot===null||hPot===null||!Number.isFinite(qPot)||!Number.isFinite(hPot)||qPot<=0||hPot<=0){bstatus.textContent=hPot!==null&&hPot<=0?'Altura não positiva: avaliar alimentação por gravidade.':'Aguardando vazão e altura manométrica positiva.';return;}
+      const r=adotarCandidataPreservada(selecionar(bancoCompleto,qPot,hPot),idEscolhido);
+      const substituida=!!idEscolhido&&r.candidata?.id!==idEscolhido;
+      if(substituida)idEscolhido=null;
+      renderOpcoes(r);
+      renderSelecao(r);
+      if(substituida)bstatus.textContent+=' A seleção anterior não atende aos parâmetros atuais; revise a nova indicação.';
+    };
+    const renderOpcoes=(r:Selecao)=>{
+      bopcoes.replaceChildren();
+      for(const item of opcoesParaEscolha(r)){
+        const label=el('label','','opcao1791'),input=document.createElement('input');input.type='radio';input.name='bomba1791';input.value=item.id;
+        const info=el('span','','opcao-info1791');info.append(el('strong',nomeFabricante(item)+' · '+item.modelo+' · '+fmt(item.potenciaCv)+' cv'),el('small',rotulosRotores(item)+' · '+f(item.hNaVazaoMca,'mca',2)+(item.id===r.recomendada?.id?' · Sugestão econômica':!r.opcoesEconomicas.some(x=>x.id===item.id)?' · Seleção anterior preservada':'')));
+        input.addEventListener('change',()=>{if(!input.checked||!ultimaSelecao)return;idEscolhido=item.id;const atual=adotarCandidataPreservada(ultimaSelecao,idEscolhido);renderOpcoes(atual);renderSelecao(atual);atualizarSim();atualizarJockey();});label.append(input,info);bopcoes.append(label);
+      }
+    };
+    const painelJ=geo.querySelector<HTMLElement>('[data-jockey]')!;
+    const jSaidas=painelJ.querySelector<HTMLInputElement>('[data-j-saidas]')!;
+    const quantidadeSaidas=()=>{const n=jSaidas.valueAsNumber;return Number.isSafeInteger(n)&&n>0?n:null;};
+    const nivelJ=reservatorio.querySelector<HTMLFieldSetElement>('[data-nivel-jockey]')!;
+    const hidrantesJ=Array.from(nivelJ.querySelectorAll<HTMLInputElement>('input[name="hidrantesAcimaRTI"]'));
+    const hidrantesAcima=()=>posAtual==='nivel'?(hidrantesJ.find(r=>r.checked)?.value==='sim'?true:hidrantesJ.find(r=>r.checked)?.value==='nao'?false:null):null;
+    const sincronizarNivel=()=>{nivelJ.hidden=posAtual!=='nivel';nivelJ.disabled=posAtual!=='nivel';};
+    const jElev=painelJ.querySelector<HTMLSelectElement>('[data-j-elev]')!;
+    let jPos='',idJockeyEscolhida:string|null=null;
+    const salvarComplementos=()=>{if(!posAtual||encerrando)return;armazenamento.setItem(CHAVE_COMPLEMENTOS,JSON.stringify({contexto:JSON.stringify(ctx),posicao:posAtual,saidas:jSaidas.value,hidrantes:posAtual==='nivel'?(hidrantesJ.find(r=>r.checked)?.value??''):'',elevado:posAtual==='superior'?jElev.value:'',bomba:idEscolhido,jockey:idJockeyEscolhida}));};
+    const auto=geo.querySelector<HTMLElement>('[data-automacao]')!;
+    const autoSlider=auto.querySelector<HTMLInputElement>('[data-auto-slider]')!;
+    const autoParar=auto.querySelector<HTMLButtonElement>('[data-auto-parar]')!;
+    const autoTexto=(sel:string,t:string)=>{auto.querySelector(sel)!.textContent=t;};
+    let autoRef:ReferenciasAutomacao|null=null, autoEstado:EstadoAutomacao|null=null, autoChave='';
+    const renderAuto=()=>{
+      if(!autoRef||!autoEstado)return;
+      const r=autoRef,e=autoEstado;
+      autoSlider.value=String(e.pressao);autoSlider.setAttribute('aria-valuetext',f(e.pressao,'mca',1));
+      autoTexto('[data-auto-valor]',f(e.pressao,'mca',1));autoTexto('[data-auto-digital]',fmt(e.pressao));
+      auto.querySelector('[data-auto-needle]')!.setAttribute('transform',`rotate(${-135+270*e.pressao/r.escalaMax} 170 128)`);
+      for(const [sel,on] of [['jockey',e.jockey],['principal',e.principal]] as const){auto.querySelector<HTMLElement>('[data-auto-'+sel+']')!.dataset.ligada=String(on);autoTexto('[data-auto-estado-'+sel+']',on?'Ligada':'Desligada');}
+      autoParar.disabled=!e.principal;
+      autoTexto('[data-auto-aviso]',e.aviso||(e.principal?'Principal ligada: a recuperação da pressão não desliga a bomba. Utilize o comando manual.':e.jockey?'Jockey ligada: permanece ligada até atingir a pressão de desligamento.':'Bombas desligadas no cenário atual.'));
+    };
+    const aplicarAuto=(evento:EventoAutomacao)=>{if(autoRef&&autoEstado){autoEstado=simularAutomacao(autoRef,autoEstado,evento);renderAuto();}};
+    autoSlider.addEventListener('input',()=>aplicarAuto({tipo:'pressao',valor:autoSlider.valueAsNumber}));
+    autoParar.addEventListener('click',()=>aplicarAuto({tipo:'parar-principal'}));
+    for(const botao of auto.querySelectorAll<HTMLButtonElement>('[data-auto-evento]'))botao.addEventListener('click',()=>{if(!autoRef)return;const r=autoRef;const valor=botao.dataset.autoEvento==='vazamento'?r.ligaJockey:botao.dataset.autoEvento==='repor'?r.desligaJockey:r.ligaPrincipal;aplicarAuto({tipo:'pressao',valor});});
+    const atualizarAutomacao=(estado:string,id:string|null,ref:number|null,modelo:string,candidata:boolean)=>{
+      const r=estado==='adotar'&&id?referenciasAutomacao(ref):null;
+      const conteudo=auto.querySelector<HTMLElement>('[data-auto-conteudo]')!,pendente=auto.querySelector<HTMLElement>('[data-auto-pendente]')!;
+      conteudo.hidden=!r;pendente.hidden=!!r;
+      if(!r){autoRef=null;autoEstado=null;autoChave='';pendente.textContent=estado==='nao-indicada'?'Jockey não indicada: a forma de acionamento da principal deve ser definida conforme o projeto e a IT.':estado==='pendente'?'Aguardando a definição da necessidade da jockey.':'Aguardando bomba principal com shut-off suficiente para a faixa didática de 20 mca.';return;}
+      autoTexto('[data-auto-modelo]',modelo);
+      autoTexto('[data-auto-comercial]',candidata?'Simulação da lógica de comando; a candidata comercial ainda depende das verificações de instalação.':'Sem sugestão comercial na faixa de referência. A demonstração da lógica de comando permanece disponível, sem validar equipamento.');
+      const chave=JSON.stringify([posAtual,id,ref]);
+      if(chave===autoChave)return;
+      autoChave=chave;autoRef=r;autoEstado=iniciarAutomacao(r);
+      autoSlider.max=String(r.escalaMax);autoTexto('[data-auto-max]',f(r.escalaMax,'mca',0));
+      autoTexto('[data-auto-off]',f(r.desligaJockey,'mca',1));autoTexto('[data-auto-on]',f(r.ligaJockey,'mca',1));autoTexto('[data-auto-main]',f(r.ligaPrincipal,'mca',1));
+      auto.querySelectorAll('[data-auto-tick]').forEach((t,i)=>{t.textContent=fmt(r.escalaMax*i/10);});renderAuto();
+    };
+    const atualizarJockey=()=>{
+      if(jPos!==posAtual){jPos=posAtual;jElev.value='';}
+      const jAcima=hidrantesAcima();
+      const set=(sel:string,t:string)=>{painelJ.querySelector(sel)!.textContent=t;};
+      const vis=(sel:string,show:boolean)=>painelJ.querySelector(sel)!.toggleAttribute('hidden',!show);
+      const bool=(v:string)=>v==='sim'?true:v==='nao'?false:null;
+      const b=ultimaSelecao?.candidata;
+      const n=quantidadeSaidas();
+      const x=avaliarJockey({posicao:posAtual,saidas:n,hidrantesAcima:jAcima,elevado:bool(jElev.value),shutoffMca:referenciaShutoff(b)});
+      jSaidas.setAttribute('aria-invalid',String(jSaidas.value!==''&&n===null));
+      set('[data-j-implantacao]',posAtual==='superior'?'Reservatório elevado':posAtual==='nivel'?'Reservatório ao nível do solo':posAtual==='inferior'?'Reservatório enterrado':'—');
+      set('[data-j-implantacao-detalhe]',posAtual!=='nivel'?'':jAcima===true?'Com hidrantes acima do nível do reservatório':jAcima===false?'Sem hidrantes acima do nível do reservatório':'Aguardando resposta na configuração inicial.');
+      vis('[data-j-elev-wrap]',posAtual==='superior');vis('[data-j-nivel]',posAtual==='nivel'&&jAcima===false);
+      set('[data-j-titulo]',x.estado==='adotar'?'Adotar bomba jockey':x.estado==='pendente'?'Aguardando confirmação dos critérios':'Jockey não indicada pelos critérios avaliados');
+      const diag=painelJ.querySelector<HTMLElement>('[data-j-status]')!;diag.dataset.jEstado=x.estado;
+      set('[data-j-pratica]','Critério de projeto: '+(x.pratica==='adotar'?'adotar.':x.pratica==='dispensar'?'não indicada.':'informe se há hidrantes acima do nível máximo da RTI.'));
+      set('[data-j-normativa]','IT 03 – Parte II, C.1.15: '+(x.normativa==='exigida'?'exigida (mais de seis saídas, sem dispensa).':x.normativa==='dispensada-elevado'?'dispensada para reservatório elevado confirmado.':x.normativa==='nao-exigida-pelo-item'?'não exigida por este item (até seis saídas).':'verificação pendente — confirme quantidade de saídas e, quando aplicável, reservatório elevado.'));
+      vis('[data-j-dimensionamento]',x.estado==='adotar');
+      set('[data-j-pressao]',x.pressaoReferenciaMca===null?(b&&referenciaShutoff(b)===null?'Shut-off inconsistente — confirmar catálogo':'Aguardando bomba principal'):f(x.pressaoReferenciaMca,'mca',1));
+      set('[data-j-bomba]',!b?'':x.pressaoReferenciaMca===null?(referenciaShutoff(b)===null?'Há vazão positiva na altura de fechamento cadastrada; jockey e pressostatos pendentes.':''):nomeFabricante(b)+' · '+b.modelo+' · '+fmt(b.potenciaCv)+' cv · '+b.fonte.catalogo+' p. '+(b.fonte.paginas?.join('–')??b.fonte.pagina)+(b.shutoffInferido?' · altura máxima, shut-off a confirmar':''));
+      const escolha=selecionarJockey(jockeyCompleto,x.pressaoReferenciaMca,idJockeyEscolhida);
+      const opcoes=painelJ.querySelector('[data-j-opcoes]')!;
+      // Recriar somente se conjunto/seleção mudou; preserva foco durante alterações do slider.
+      const assinatura=JSON.stringify([escolha.opcoes.map(a=>idJockey(a.bomba)),escolha.candidata?idJockey(escolha.candidata.bomba):null]);
+      if(opcoes.getAttribute('data-assinatura')!==assinatura){opcoes.setAttribute('data-assinatura',assinatura);opcoes.replaceChildren();for(const a of escolha.opcoes){const m=a.bomba;const label=el('label','','opcao1791');const input=document.createElement('input');input.type='radio';input.name='jockeyComercial';input.value=idJockey(m);input.checked=!!escolha.candidata&&idJockey(escolha.candidata.bomba)===input.value;input.addEventListener('change',()=>{if(input.checked){idJockeyEscolhida=input.value;const tinhaFoco=document.activeElement===input;atualizarJockey();if(tinhaFoco)opcoes.querySelector<HTMLInputElement>('input:checked')?.focus();salvarComplementos();}});const info=el('span','','opcao-info1791');info.append(el('strong',(m.fabricante??'Schneider')+' · '+m.modelo+' · '+fmt(m.potenciaCv)+' cv'),el('small','Shut-off'+(m.shutoffInferido?' de referência':'')+' · '+f(m.shutoffMca,'mca',1)+(a===escolha.opcoes[0]?' · Sugestão econômica':'')));label.append(input,info);opcoes.append(label);}}
+      
+      const c=escolha.candidata;resumoJ=x;resumoJC=x.estado==='adotar'?c:null;
+      vis('[data-j-opcoes-wrap]',escolha.opcoes.length>0);
+      vis('[data-j-com-result]',!!c);
+      set('[data-j-com-status]',escolha.estado==='pendente'?(b&&referenciaShutoff(b)===null?'Shut-off inconsistente; confirmar o dado da bomba principal.':'Aguardando a pressão de shut-off da bomba principal.'):!c?'Nenhuma configuração cadastrada atende à faixa de pressão e vazão. Consulte outras curvas e a faixa de operação.':(c===escolha.opcoes[0]?'Candidata preliminar de menor potência — confirmação da instalação necessária.':'Alternativa escolhida pelo usuário — confirmação da instalação necessária.'));
+      if(c){
+        const m=c.bomba;
+        set('[data-j-com-fabricante]',m.fabricante??'Schneider');
+        set('[data-j-com-fonte]',(m.fabricante??'Schneider')+' · '+(m.catalogo??'Tabela de seleção 2025')+' p. '+(m.pagina??61)+(m.shutoffInferido?' · altura máxima como shut-off de referência':''));
+        set('[data-j-com-modelo]',m.modelo+' · '+fmt(m.potenciaCv)+' cv');set('[data-j-com-pot]',f(m.potenciaCv,'cv',2));set('[data-j-com-shut]',f(m.shutoffMca,'mca',1));set('[data-j-com-q]', '≈ '+f(c.qReferenciaLmin,'L/min',2));set('[data-j-com-q10]','≈ '+f(c.qInferiorLmin,'L/min',2));set('[data-j-com-suc]',m.succaoMaxMca===null?'Não informado':f(m.succaoMaxMca,'m',1));set('[data-j-com-dados]',(m.estagios??'Não informado')+' · '+m.bocalSuccao+' / '+m.bocalRecalque);
+        const hs=painelJ.closest('[data-geometria]')?.querySelector<HTMLInputElement>('[data-sim-slider]')?.valueAsNumber;
+        set('[data-j-com-scenario]',m.succaoMaxMca===null?'Limite de sucção não informado no catálogo consultado. Confirmar escorva, cotas e NPSH da jockey.':typeof hs==='number'&&Number.isFinite(hs)&&hs>m.succaoMaxMca?'Atenção: cenário independente de Hₛ = '+f(hs,'m',1)+' supera o limite de '+f(m.succaoMaxMca,'m',1)+' da jockey se ela estiver na mesma cota. Rever implantação da jockey; não validada.':'Confirmar altura real de sucção da jockey (limite de catálogo: '+f(m.succaoMaxMca,'m',1)+'). O slider da principal não define a implantação da jockey.');
+      }
+      atualizarAutomacao(x.estado,b?.id??null,x.pressaoReferenciaMca,b?nomeFabricante(b)+' · '+b.modelo+' · '+fmt(b.potenciaCv)+' cv'+(b.shutoffInferido?' · altura máxima usada como shut-off de referência; confirmar':''):'',!!c);agendarResumo();
+    };
+    const atualizarSaidas=()=>{agendarResumo();atualizarJockey();};
+    jSaidas.addEventListener('input',atualizarSaidas);jSaidas.addEventListener('change',atualizarSaidas);jElev.addEventListener('change',atualizarJockey);
+    for(const r of hidrantesJ)r.addEventListener('change',()=>{if(posAtual==='nivel'&&r.checked)atualizarJockey();});
+    const painelSim=geo.querySelector<HTMLElement>('[data-sim-succao]')!;
+    const sliderSim=painelSim.querySelector<HTMLInputElement>('[data-sim-slider]')!;
+    let posSim='';
+    const atualizarSim=()=>{
+      const b=ultimaSelecao?.candidata;
+      const x=simularSuccaoBomba(b,{hs:sliderSim.valueAsNumber,qLmin:qPot,perdaNominal:perdaS});
+      resumoSim=x;resumoNpsh=null; painelSim.hidden=!x;if(!x||!b)return;
+      const set=(sel:string,v:string)=>{painelSim.querySelector(sel)!.textContent=v;};
+      const hs=x.hs, y=100+hs*12;
+      const svg=painelSim.querySelector<SVGSVGElement>('[data-sim-svg]')!;
+      svg.querySelector('[data-sim-rti]')!.setAttribute('transform',`translate(0 ${y})`);
+      svg.querySelector('[data-sim-tubo]')!.setAttribute('d',hs<=0?`M124 ${y+30} H156 Q166 ${y+30} 166 ${y+40} V100 H260`:`M124 ${y+65} V110 Q124 100 134 100 H260`);
+      const pe=svg.querySelector<SVGElement>('[data-sim-pe]')!;pe.style.display=hs>0?'':'none';pe.setAttribute('transform',`translate(0 ${y})`);
+      svg.querySelector('[data-sim-cota]')!.setAttribute('d',hs===0?'M176 100 H190':`M147 ${y} H190 M180 ${y} H192 M186 100 V${y} M180 100 H192`);
+      svg.querySelector('[data-sim-cota-texto]')!.setAttribute('y',String(hs===0?119:hs>0?((y+100)/2<143?116:(y+100)/2+5):Math.min(76,(y+100)/2-6)));
+      set('[data-sim-cota-valor]',' = '+f(hs,'m',1));svg.setAttribute('aria-label','Esquema conceitual da sucção; altura estática '+f(hs,'m',1));
+      set('[data-sim-modelo]',nomeFabricante(b)+' '+b.modelo+' · '+fmt(b.potenciaCv)+' cv');set('[data-sim-hs]',f(hs,'m',1));
+      sliderSim.setAttribute('aria-valuetext',f(hs,'metros',1));
+      const pos=hs<0?'superior':hs>0?'inferior':'nivel';
+      set('[data-sim-pos]',(hs<0?'Nível mínimo acima do eixo — condição estática favorável.':hs>0?'Nível mínimo abaixo do eixo.':'Nível mínimo alinhado ao eixo.')+(pos!==posAtual?' Cenário diferente da configuração inicial; revise a implantação se pretender adotá-lo.':''));
+      set('[data-sim-criterio]',rotuloCriterioNpsh(x.criterio));
+      set('[data-sim-out="max"]',x.limite===null?'Não cadastrado':f(x.limite,'m',3));set('[data-sim-limite-rotulo]',x.margem===null?'Limite de NPSHr — critério normativo':'Limite de NPSHr — margem adotada');set('[data-sim-out="perda"]',f(x.perda150,'mca',3));set('[data-sim-out="npshd"]',f(x.npshd,'mca',3));
+      set('[data-sim-out="limite"]',x.limiteNpshr>0?(x.margem===null||x.margemInclusiva?'Até ':'Inferior a ')+f(x.limiteNpshr,'mca',3):'Sem margem positiva');
+      const diag=painelSim.querySelector<HTMLElement>('[data-sim-diagnostico]')!;diag.dataset.estado=x.estado;
+      diag.textContent=x.geometria==='excedida'?'Condição desfavorável: altura estática acima do limite geométrico informado no catálogo.':x.limiteNpshr<=0?'Condição desfavorável: não há margem positiva para o NPSH requerido pelo critério aplicado.':x.geometria==='limite'?'Atenção: altura no limite geométrico do catálogo. NPSH requerido ainda precisa ser confirmado.':x.geometria==='desconhecida'?'Atenção: limite geométrico não cadastrado. NPSH requerido pendente.':'Dentro do limite geométrico de referência. Verificação de NPSH pendente: consultar a curva da bomba na vazão de '+f(x.qVerificacao,'L/min',2)+' ('+f(x.qVerificacao*.06,'m³/h',2)+').';
+      const folha=localizarFolhaNpsh(folhasNpsh,b.id);
+      const ref=folha?avaliarNpshReferencia(folha,b.id,x):null;resumoNpsh=ref;
+      if(nomeFabricante(b)==='KSB'&&!folha&&x.estado!=='desfavoravel')diag.textContent='NPSH requerido pendente: não há curva confirmada para este modelo, rotação e rotor KSB. Margem de projeto de 0,5 mca aplicada ao limite; confirmar aplicabilidade com fabricante.';
+      if(nomeFabricante(b)==='Dancor'&&!folha&&x.estado!=='desfavoravel')diag.textContent='NPSH requerido pendente: o catálogo Dancor apresenta gráficos por família sem identificar o rotor da curva. Aplicada margem conservadora do projeto de 1,0 mca; confirmar curva e recomendação com fabricante.';
+      const bloco=painelSim.querySelector<HTMLElement>('[data-npsh-ref]')!;bloco.hidden=!ref;
+      if(ref&&folha){
+        set('[data-npsh-fonte]',folha.fonte+'. '+folha.associacao);
+        set('[data-npsh-out="r"]','≈ '+f(ref.requerido,'mca',1));
+        set('[data-npsh-out="folga"]','≈ '+f(ref.folga,'mca',2));
+        set('[data-npsh-out="hs"]','≈ '+f(ref.hsLimite,'m',2));
+        set('[data-npsh-out="q"]',f(ref.q,'m³/h',2));
+        diag.dataset.estado=ref.atende?'referencia':'desfavoravel';
+        diag.textContent=ref.atende?'Atende preliminarmente ao critério de NPSH da curva de referência. '+(nomeFabricante(b)==='Schneider'?'Confirmar equivalência BC/BPI e dados reais da instalação.':'Confirmar versão comercial e condições reais da instalação; limite geométrico não cadastrado.'):'Não atende ao critério de NPSH ou limite geométrico de referência. Revisar sucção e confirmar a curva aplicável.';
+      }else if(folha&&x.estado!=='desfavoravel'){
+        diag.textContent='Vazão de consulta fora do recorte digitalizado do NPSH ('+fmt(folha.pontos[0][0])+'–'+fmt(folha.pontos[folha.pontos.length-1][0])+' m³/h). Consultar fabricante; sem extrapolação.';
+      }
+      mem('sim-succao',[
+        String.raw`Q_{\mathrm{ver}}=1{,}5Q=${texNum(x.qVerificacao,3)}\,\mathrm{L/min}`,
+        String.raw`\Delta H_{s,150}=1{,}5^{1{,}85}\Delta H_s\approx${texNum(x.perda150,3)}\,\mathrm{mca}`,
+        String.raw`NPSH_d=H_{atm}-H_{vap}-H_s-\Delta H_{s,150}`,
+        String.raw`NPSH_d\approx10{,}33-0{,}323-(${texNum(hs,3)})-${texNum(x.perda150,3)}=${texNum(x.npshd,3)}\,\mathrm{mca}`,
+        x.margem===null?String.raw`NPSH_r\leq NPSH_d\approx${texNum(x.limiteNpshr,3)}\,\mathrm{mca}`:String.raw`NPSH_r${x.margemInclusiva?'\\leq':'<'}NPSH_d-${texNum(x.margem,1)}\approx${texNum(x.limiteNpshr,3)}\,\mathrm{mca}`,
+        ...(ref?[String.raw`NPSH_{r,\mathrm{ref}}\approx${texNum(ref.requerido,1)}\,\mathrm{mca}`,String.raw`H_{s,\lim}\approx H_{atm}-H_{vap}-\Delta H_{s,150}-NPSH_{r,\mathrm{ref}}-${texNum(ref.adicional,1)}=${texNum(ref.hsLimite,2)}\,\mathrm{m}`]:[])]);
+    };
+    sliderSim.addEventListener('input',()=>{try{armazenamento.setItem(CHAVE_SIM_SUCCAO,JSON.stringify({contexto:JSON.stringify(ctx),posicao:posAtual,hs:sliderSim.valueAsNumber}));}catch{/* simulação continua */}atualizarSim();atualizarJockey();});
+    const prepararSim=()=>{if(posSim!==posAtual){posSim=posAtual;let hs=alturaInicial(posAtual);try{hs=lerAlturaSimulada(armazenamento.getItem(CHAVE_SIM_SUCCAO),JSON.stringify(ctx),posAtual)??hs;}catch{/* cenário inicial */}sliderSim.value=String(hs);}atualizarSim();};
+    const atualizarPotencia=()=>{
+      const x=calcularPotenciaReferencia({qLmin:qPot,hman:hPot});resumoPot=x;
+      const put=(k:string,v:string)=>{painelPot.querySelector(`[data-pout="${k}"]`)!.textContent=v;};
+      const formatarCv=(n:number)=>n===1/3?'1/3':n.toLocaleString('pt-BR',{maximumFractionDigits:3});
+      put('hidraulica',f(x.hidraulicaKw===null?null:x.hidraulicaKw/CV_KW,'cv',2));put('hidraulica-kw',x.hidraulicaKw===null?'':f(x.hidraulicaKw,'kW',3));
+      put('eixo',f(x.eixoCv,'cv',2));put('eixo-kw',x.eixoKw===null?'':f(x.eixoKw,'kW',2));
+      put('rendimento-bomba',x.rendimento===null?'':'Rendimento da bomba (estimado): '+f(x.rendimento,'%',1));put('projeto',f(x.projetoCv,'cv',3));
+      const nominal=x.completo&&!velocidadeInadequada?x.referenciaCv:null;
+      put('referencia',velocidadeInadequada?'Revisar tubulações':nominal===null?'—':formatarCv(nominal)+' cv');
+      painelPot.querySelector('[data-potkw]')!.textContent=nominal!==null&&x.referenciaKw!==null?'Equivalente a '+f(x.referenciaKw,'kW',3):'';
+      const faixa=painelPot.querySelector<HTMLElement>('[data-faixa-pot]')!;
+      const lista=painelPot.querySelector<HTMLOListElement>('[data-serie-pot]')!;
+      const folga=painelPot.querySelector<HTMLElement>('[data-folga-pot]')!;
+      lista.replaceChildren();folga.textContent='';faixa.hidden=true;
+      if(nominal!==null&&x.projetoCv!==null&&x.projetoCv>0){
+        const indice=POTENCIAS_CV.indexOf(nominal);
+        if(indice>=0){
+          const inicio=Math.max(0,Math.min(indice-3,POTENCIAS_CV.length-7));
+          for(const valor of POTENCIAS_CV.slice(inicio,inicio+7)){
+            const item=el('li','','opcao1773');
+            item.append(el('strong',formatarCv(valor)),el('small','cv'));
+            if(valor===nominal){item.dataset.selecionado='true';item.setAttribute('aria-current','true');const marca=el('span','✓','marca1773');marca.setAttribute('aria-hidden','true');item.append(marca);}
+            lista.append(item);
+          }
+          folga.textContent='Folga adicional decorrente da seleção comercial: '+f((nominal/x.projetoCv-1)*100,'%',3)+'.';
+          faixa.hidden=false;
+        }
+      }
+      const eq:string[]=[];
+      if(x.completo&&qPot!==null&&hPot!==null&&x.rendimento!==null&&x.margem!==null&&x.eixoCv!==null&&x.projetoCv!==null&&x.hidraulicaKw!==null&&x.eixoKw!==null&&x.eixoHp!==null&&x.projetoHp!==null){
+        eq.push(String.raw`Q=\frac{${texNum(qPot,8)}}{60}\,\mathrm{L/s},\quad\eta_b=${texNum(x.rendimento,6)}\%`);
+        eq.push(String.raw`P_{\mathrm{hid}}\approx${texNum(x.hidraulicaKw,3)}\,\mathrm{kW}`);
+        eq.push(String.raw`P_{\mathrm{eixo}}=\frac{1000\times(${texNum(qPot,8)}/60\,000)\times${texNum(hPot,6)}}{75\times(${texNum(x.rendimento,6)}/100)}`);
+        eq.push(String.raw`P_{\mathrm{eixo}}\approx${texNum(x.eixoCv,3)}\,\mathrm{cv}\approx${texNum(x.eixoHp,3)}\,\mathrm{HP}`);
+        eq.push(String.raw`P_{\mathrm{proj}}\approx${texNum(x.eixoCv,6)}\left(1+\frac{${texNum(x.margem,6)}}{100}\right)`);
+        eq.push(String.raw`\boxed{P_{\mathrm{proj}}\approx${texNum(x.projetoCv,3)}\,\mathrm{cv}\approx${texNum(x.projetoHp,3)}\,\mathrm{HP}}`);
+        if(x.referenciaCv!==null&&!velocidadeInadequada)eq.push(String.raw`P_{\mathrm{nom}}=${x.referenciaCv===1/3?String.raw`\frac{1}{3}`:texNum(x.referenciaCv,2)}\,\mathrm{cv}\geq P_{\mathrm{proj}}`);
+        if(x.rendimentoMotor!==null&&x.entradaNominalKw!==null&&!velocidadeInadequada){eq.push(String.raw`\eta_m\approx${texNum(x.rendimentoMotor,3)}\%`);eq.push(String.raw`P_{\mathrm{el,nom}}\approx\frac{P_{\mathrm{nom}}\, (\mathrm{kW})}{\eta_m}\approx${texNum(x.entradaNominalKw,3)}\,\mathrm{kW}`);}
+      }
+      mem('potencia',eq);
+      painelPot.querySelector('[data-potcriterio]')!.textContent=x.faixa==='abaixo'?'Vazão abaixo de 5 L/s: 52% é apenas o primeiro valor publicado, usado como hipótese ilustrativa sem extrapolação ou garantia de conservadorismo.':x.faixa==='acima'?'Vazão acima de 200 L/s: rendimento fora da faixa do manual. Consultar curva de fabricante.':x.completo?'Rendimento da bomba interpolado pela vazão; margem determinada pela potência no eixo em HP. A estimativa elétrica nominal, quando disponível, usa o rendimento interpolado do motor pela potência nominal em HP. Não representa consumo no ponto de operação.':'Aguardando dados das etapas anteriores.';
+      painelPot.querySelector('[data-potstatus]')!.textContent=hPot!==null&&hPot<=0?'Altura manométrica não positiva: avaliar alimentação por gravidade. Não selecionar bomba.':x.faixa==='acima'?'Vazão fora da faixa do manual: consultar curva de fabricante.':!x.completo?'Aguardando vazão e altura manométrica positiva.':velocidadeInadequada?'Velocidade acima do limite: revise as tubulações antes de selecionar a bomba.':x.faixa==='abaixo'?'Estimativa ilustrativa: vazão abaixo da faixa do manual. Confirmar rendimento real pela curva da bomba.':x.referenciaCv===null?'Potência acima da série comercial cadastrada (200 cv); consultar fabricante.':'Estimativa preliminar segundo o manual. Confirmar potência e rendimento pela curva da bomba e verificar NPSH.';
+    };
+    const atualizarAltura=()=>{
+      const hg=campoHg.value.trim()!==''&&Number.isFinite(campoHg.valueAsNumber)?campoHg.valueAsNumber:null;
+      const x=calcularAlturaManometrica({hg,perdaS,perdaR,pd:pdAtual});resumoAlt=x;
+      const hout=(k:string,v:number|null,u:string,d=3)=>{painelAltura.querySelector(`[data-hout="${k}"]`)!.textContent=f(v,u,d);};
+      hPot=x.total;atualizarPotencia();atualizarSelecao();prepararSim();atualizarJockey();
+      hout('hg',x.hg,'m');hout('s',x.perdaS,'mca');hout('r',x.perdaR,'mca');hout('pd',x.pd,'mca',0);hout('total',x.total,'mca');
+      const equacoes:string[]=[];
+      if(x.total!==null&&x.hg!==null&&x.perdaS!==null&&x.perdaR!==null&&x.pd!==null){
+        const signed=x.hg<0?`(${texNum(x.hg,6)})`:texNum(x.hg,6);
+        equacoes.push(String.raw`H_{\mathrm{man}}\approx ${signed}+${texNum(x.perdaS,6)}+${texNum(x.perdaR,6)}+${texNum(x.pd,6)}`);
+        equacoes.push(String.raw`\boxed{H_{\mathrm{man}}\approx${texNum(x.total,3)}\,\mathrm{mca}}`);
+      }
+      memoria(painelAltura.querySelector('[data-memoria="altura"]')!,equacoes,'Informe a altura geométrica e complete as perdas de carga para obter a memória numérica.');
+      painelAltura.querySelector('[data-hstatus]')!.textContent=x.total===null?'Aguardando a altura geométrica, as perdas de carga e a pressão normativa.':x.total<=0?'Resultado não positivo: avalie alimentação por gravidade e limites de pressão; não selecione uma bomba a partir deste resultado.':velocidadeInadequada?'Altura calculada para o cenário informado. Há velocidade acima do limite adotado; revise as tubulações antes de prosseguir com a seleção da bomba.':'Altura manométrica determinada com base nos parâmetros informados. A seleção e a validação final da bomba devem ser confirmadas nas etapas subsequentes do dimensionamento.';
+    };
+    campoHg.addEventListener('input',()=>{
+      try{armazenamento.setItem(CHAVE_ALTURA,JSON.stringify({contexto:JSON.stringify(ctx),posicao:posAtual,hg:campoHg.value}));}catch{/* cálculo disponível */}
+      atualizarAltura();
+    });
+    const registrarPerda=(trecho:'succao'|'recalque',total:number|null)=>{
+      if(trecho==='succao')perdaS=total;else perdaR=total;
+      atualizarAltura();
+    };
+    const criarPainelPerdas=(trecho:'succao'|'recalque')=>{
+    const perdas=geo.querySelector<HTMLElement>(`[data-perdas="${trecho}"]`)!;
+    const chave=trecho==='succao'?CHAVE_SUCCAO:CHAVE_RECALQUE;
+    const motor=trecho==='succao'?calcularSuccao:calcularRecalque;
+    const sub=trecho==='succao'?'s':'r';
+    const material=perdas.querySelector<HTMLSelectElement>('[data-material]')!,lr=perdas.querySelector<HTMLInputElement>('[data-lr]')!,peca=perdas.querySelector<HTMLButtonElement>('[data-peca]')!,lista=perdas.querySelector<HTMLElement>('[data-lista]')!,adicionar=perdas.querySelector<HTMLButtonElement>('[data-adicionar]')!;
+    const template=perdas.querySelector<HTMLTemplateElement>('[data-template-peca]')!;
+    let tuboAtual:TuboSuccao|null=null,qAtual:number|null=null,assinatura='',restaurado=false;
+    for(const m of MATERIAIS)material.add(new Option(m.nome,m.id));
+    const seletor=perdas.querySelector<HTMLElement>('[data-seletor-peca]')!,opcoes=perdas.querySelector<HTMLElement>('[data-peca-opcoes]')!;
+    const texto=peca.querySelector<HTMLElement>('[data-peca-texto]')!,icone=peca.querySelector<HTMLElement>('[data-peca-icone]')!;
+    let pecaEscolhida='';
+    const escolher=(id:string)=>{const m=pecasSelecionaveis.find(x=>x.id===id);pecaEscolhida=m?.id??'';texto.textContent=m?nomePeca(m.id,m.nome,trecho):'Selecione a peça';icone.innerHTML=m?svgPeca(m.id):'';adicionar.disabled=!m;for(const btn of opcoes.querySelectorAll<HTMLButtonElement>('button'))btn.setAttribute('aria-pressed',String(btn.dataset.pecaId===pecaEscolhida));};
+    const fechar=(foco=false)=>{opcoes.hidden=true;peca.setAttribute('aria-expanded','false');if(foco)peca.focus();};
+    const abrir=(ultimo=false)=>{opcoes.hidden=false;peca.setAttribute('aria-expanded','true');const botoes=Array.from(opcoes.querySelectorAll<HTMLButtonElement>('button'));(ultimo?botoes.at(-1):botoes.find(b=>b.dataset.pecaId===pecaEscolhida)??botoes[0])?.focus();};
+    for(const m of pecasSelecionaveis){const btn=document.createElement('button');btn.type='button';btn.dataset.pecaId=m.id;btn.setAttribute('aria-pressed','false');const nome=document.createElement('span');nome.textContent=nomePeca(m.id,m.nome,trecho);btn.append(nome);const svg=svgPeca(m.id);if(svg){const desenho=document.createElement('span');desenho.innerHTML=svg;btn.append(desenho);}btn.addEventListener('click',()=>{escolher(m.id);fechar(true);});opcoes.append(btn);}
+    escolher('');
+    peca.addEventListener('click',()=>{if(opcoes.hidden)abrir();else fechar(true);});
+    peca.addEventListener('keydown',ev=>{if(ev.key==='ArrowDown'||ev.key==='ArrowUp'){ev.preventDefault();ev.stopPropagation();abrir(ev.key==='ArrowUp');}});
+    seletor.addEventListener('keydown',ev=>{if(opcoes.hidden)return;if(ev.key==='Escape'){ev.preventDefault();fechar(true);return;}const botoes=Array.from(opcoes.querySelectorAll<HTMLButtonElement>('button'));const i=botoes.indexOf(document.activeElement as HTMLButtonElement);let j=i;if(ev.key==='ArrowDown')j=Math.min(i+1,botoes.length-1);else if(ev.key==='ArrowUp')j=Math.max(i-1,0);else if(ev.key==='Home')j=0;else if(ev.key==='End')j=botoes.length-1;else return;ev.preventDefault();botoes[j]?.focus();});
+    seletor.addEventListener('focusout',ev=>{if(!seletor.contains(ev.relatedTarget as Node|null))fechar();});
+    document.addEventListener('pointerdown',ev=>{if(!seletor.contains(ev.target as Node))fechar();});
+    const nval=(e:HTMLInputElement)=>e.value.trim()!==''&&Number.isFinite(e.valueAsNumber)?e.valueAsNumber:null;
+    const entradas=():PecaEntrada[]=>Array.from(lista.querySelectorAll<HTMLElement>('[data-id]')).map(e=>({id:e.dataset.id!,qtd:nval(e.querySelector<HTMLInputElement>('[data-qtd]')!),le:nval(e.querySelector<HTMLInputElement>('[data-le]')!),fonte:e.querySelector<HTMLInputElement>('[data-fonte]')!.value}));
+    const pout=(k:string,v:string)=>{perdas.querySelector(`[data-pout="${k}"]`)!.textContent=v;};
+    const calcularPerdas=()=>{
+      const tResumo=resumoTrechos[trecho==='succao'?'s':'r'];
+      tResumo.material=MATERIAIS.find(m=>m.id===material.value)?.nome??'';tResumo.perdas=null;
+      if(!tuboAtual||qAtual===null){registrarPerda(trecho,null);return;}
+      const ps=entradas();try{armazenamento.setItem(chave,JSON.stringify({contexto:JSON.stringify(ctx),assinatura,material:material.value,lr:lr.value,pecas:ps}));}catch{/* cálculo permanece disponível */}
+      const x=motor({qLmin:qAtual,tubo:tuboAtual,material:material.value,lr:nval(lr),pecas:ps});
+      tResumo.perdas=x;registrarPerda(trecho,x.total);
+      for(const [k,v,u,d] of [['c',x.c,'',0],['j',x.j,'m/m',6],['lr',x.lr,'m',2],['le',x.le,'m',2],['lt',x.lt,'m',2],['dist',x.distribuida,'mca',3],['loc',x.localizada,'mca',3],['total',x.total,'mca',3]] as const)pout(k,f(v,u,d));
+      Array.from(lista.querySelectorAll<HTMLElement>('[data-id]')).forEach((e,i)=>{const l=x.linhas[i];e.querySelector('[data-manual]')!.toggleAttribute('hidden',!l.manual);e.querySelector('[data-unitario]')!.textContent=f(l.le,'m');e.querySelector('[data-subtotal]')!.textContent=f(l.total,'m');});
+      const equacoes:string[]=[];
+      if(x.j!==null&&x.c!==null)equacoes.push(String.raw`J=6{,}05\times10^6\,\frac{${texNum(qAtual,8)}^{1{,}85}}{${texNum(x.c,4)}^{1{,}85}\times${texNum(tuboAtual.di,4)}^{4{,}87}}\approx${texNum(x.j,6)}\,\mathrm{m/m}`);
+      if(x.le!==null)equacoes.push(String.raw`L_e\approx${texNum(x.le,3)}\,\mathrm{m}`);
+      if(x.lt!==null&&x.lr!==null&&x.le!==null)equacoes.push(String.raw`L_t\approx${texNum(x.lr,3)}+${texNum(x.le,3)}\approx${texNum(x.lt,3)}\,\mathrm{m}`);
+      if(x.total!==null&&x.j!==null&&x.lt!==null)equacoes.push(String.raw`\Delta H_${sub}\approx${texNum(x.j,6)}\times${texNum(x.lt,3)}\approx${texNum(x.total,3)}\,\mathrm{mca}`);
+      mem('perdas-'+trecho,equacoes);
+      perdas.querySelector('[data-pstatus]')!.textContent=x.total===null?'Dados incompletos: informe material, comprimento e valores de todas as peças.':ps.length===0?'Nenhuma singularidade adicionada: perda localizada considerada zero. Confira o percurso real.':'Perda calculada para o percurso declarado. Verificações restantes continuam pendentes.';
+
+    };
+    const novaPeca=(p:PecaEntrada)=>{const m=PECAS.find(x=>x.id===p.id);if(!m)return;const e=template.content.firstElementChild!.cloneNode(true) as HTMLElement;e.dataset.id=p.id;const nome=e.querySelector('[data-nome]')!;if((m.id==='reducao'&&trecho==='succao')||(m.id==='ampliacao'&&trecho==='recalque')){nome.append(document.createTextNode(trecho==='succao'?'Redução gradual — 6 × Ø':'Ampliação gradual — 12 × Ø'),el('sub','i'),document.createTextNode(trecho==='succao'?' da sucção':' do recalque'));}else nome.textContent=nomePeca(m.id,m.nome,trecho);if(pecaLegada(m.id)){const nota=document.createElement('small');nota.className='peca-legada162';nota.textContent=' · peça de dimensionamento anterior';nome.append(nota);}e.querySelector<HTMLElement>('[data-icone-peca]')!.innerHTML=svgPeca(m.id);e.querySelector<HTMLInputElement>('[data-qtd]')!.value=p.qtd===null?'':String(p.qtd);e.querySelector<HTMLInputElement>('[data-le]')!.value=p.le===null?'':String(p.le);e.querySelector<HTMLInputElement>('[data-fonte]')!.value=typeof p.fonte==='string'?p.fonte:'';e.querySelector('button')!.addEventListener('click',()=>{e.remove();calcularPerdas();});e.addEventListener('input',()=>{calcularPerdas();});lista.append(e);};
+    adicionar.addEventListener('click',()=>{if(!pecaEscolhida)return;if(entradas().length>=200){perdas.querySelector('[data-pstatus]')!.textContent='Limite de 200 linhas de singularidades por trecho; agrupe peças iguais pela quantidade.';return;}novaPeca({id:pecaEscolhida,qtd:1,le:null,fonte:''});escolher('');calcularPerdas();});
+    for(const e of [material,lr])e.addEventListener('input',()=>{if(e===material)for(const f of lista.querySelectorAll<HTMLInputElement>('[data-le],[data-fonte]'))f.value='';calcularPerdas();});
+    return (t:TuboSelecionado|null,q:number|null)=>{
+      resumoTrechos[trecho==='succao'?'s':'r']={tubo:t,material:'',perdas:null};
+      perdas.hidden=!t||q===null;tuboAtual=t;qAtual=q;
+      const nova=t&&q!==null?JSON.stringify([t.dn,t.di,q,posAtual]):null;
+      if(!restaurado){restaurado=true;try{const a=JSON.parse(armazenamento.getItem(chave)??'null');if(a?.contexto===JSON.stringify(ctx)&&Array.isArray(a.pecas)){assinatura=a.assinatura;material.value=typeof a.material==='string'?a.material:'';lr.value=typeof a.lr==='string'?a.lr:'';for(const p of a.pecas.slice(0,200))if(p&&typeof p.id==='string')novaPeca(p);}}catch{/* dados inválidos descartados */}}
+      if(nova===null){registrarPerda(trecho,null);return;}
+      if(assinatura&&assinatura!==nova){for(const f of lista.querySelectorAll<HTMLInputElement>('[data-le],[data-fonte]'))f.value='';}
+      assinatura=nova;calcularPerdas();
+    };
+    };
+    const atualizarSuccao=criarPainelPerdas('succao'),atualizarRecalque=criarPainelPerdas('recalque');
+    const atualizar=()=>{
+      if(!posAtual)return;
+      for(const c of campos)if(c instanceof HTMLInputElement&&c.type==='number'){const inválido=c.value!==''&&(!Number.isFinite(c.valueAsNumber)||c.valueAsNumber<=0);c.setAttribute('aria-invalid',String(inválido));}
+      const s=selecionarTubo(ctx.tipo,valor('dnS'),valor('schS')),rT=selecionarTubo(ctx.tipo,valor('dnR'),valor('schR'));
+      for(const [lado,t] of [['S',s],['R',rT]] as const){
+        txt('de'+lado,f(t?.de??null,'mm'));txt('e'+lado,f(t?.espessura??null,'mm'));txt('di'+lado,f(t?.di??null,'mm'));
+        const svg=geo.querySelector<SVGSVGElement>(`[data-secao="${lado}"]`)!;
+        const desenho=svg.querySelector('[data-desenho]')!;
+        if(t)desenho.removeAttribute('display');else desenho.setAttribute('display','none');
+        svg.querySelectorAll('[data-placeholder]').forEach(e=>{if(t)e.setAttribute('display','none');else e.removeAttribute('display');});
+        const raio=t?46*t.di/t.de:0;
+        svg.querySelector('[data-agua]')!.setAttribute('r',String(raio));
+        const cota=svg.querySelector('[data-di-cota]')!;
+        cota.setAttribute('x1',String(60-raio));cota.setAttribute('x2',String(60+raio));
+        svg.setAttribute('aria-label',t?`Seção transversal: ${t.nps} polegadas, SCH ${t.sch}, diâmetro interno ${f(t.di,'mm')}, parede ${f(t.espessura,'mm')}.`:'Seção transversal da tubulação; selecione bitola e Schedule');
+      }
+      ocultar('[data-dn50]',valor('dnS')!=='50'&&valor('dnR')!=='50');
+      const camposSalvos=Object.fromEntries(campos.map(c=>[c.dataset.campo!,c.value]));
+      try{armazenamento.setItem(CHAVE_GEOMETRIA,JSON.stringify({schema:3,contexto:JSON.stringify(ctx),posicao:posAtual,campos:camposSalvos}));}catch{/* aviso central */}
+      const r=calcularDiametros(ctx,{posicao:posAtual,indice:valor('indice')===''?-1:Number(valor('indice')),diametroS:s?.di??null,diametroR:rT?.di??null,vazaoTipo5:num('vazaoTipo5')});
+      resumoDiam=r;txt('q',f(r.qLmin,'L/min',2));txt('pd',f(r.pressaoMca,'mca',0));mem('vazao',r.qSI!==null&&r.qLmin!==null?[String.raw`Q=\frac{${texNum(r.qLmin,8)}}{60\,000}\approx${texNum(r.qSI,8)}\,\mathrm{m^3/s}`]:[]);
+      mem('S',memoriaTubo(s,r.succao,r.qSI));mem('R',memoriaTubo(rT,r.recalque,r.qSI));
+      mostrarVerificacao('succao',r.succao);mostrarVerificacao('recalque',r.recalque);
+      qPot=r.qLmin;pdAtual=r.pressaoMca;velocidadeInadequada=r.succao.atende===false||r.recalque.atende===false;
+      atualizarSuccao(s,r.qLmin);atualizarRecalque(rT,r.qLmin);atualizarAltura();agendarResumo();
+      salvarComplementos();
+    };
+    for(const c of campos)c.addEventListener(c instanceof HTMLSelectElement?'change':'input',atualizar);
+    const exibir=(posicao:string,salvo:boolean)=>{
+      for(const r of radios)r.checked=r.value===posicao;
+      status.textContent=salvo?'Configuração selecionada.':'Configuração selecionada; não foi possível registrar a escolha.';
+      if(posAtual!==posicao){const primeira=!posAtual;posAtual=posicao;campoHg.value='';try{armazenamento.removeItem('sci:hidrantes:potencia:v1');}catch{/* cálculo automático */}try{if(primeira){campoHg.value=lerAlturaGeometrica(armazenamento.getItem(CHAVE_ALTURA),JSON.stringify(ctx),posicao)??'';}else armazenamento.removeItem(CHAVE_ALTURA);}catch{/* seleção disponível */}if(primeira){if(complementos){jSaidas.value=complementos.saidas;if(complementos.posicao===posicao){idEscolhido=complementos.bomba;idJockeyEscolhida=complementos.jockey??null;jPos=posicao;jElev.value=complementos.elevado;for(const r of hidrantesJ)r.checked=r.value===complementos.hidrantes;}}padrao();try{const anterior=lerTubulacoes(armazenamento.getItem(CHAVE_GEOMETRIA),ctx,posicao);if(anterior)for(const c of campos)c.value=anterior[c.dataset.campo!]??'';}catch{/* formulário permanece disponível */}}}
+      sincronizarNivel();geo.hidden=false;painelResumo.hidden=false;agendarResumo();atualizarJockey();atualizar();
+    };
+    for(const evento of ['input','change','click'])root.addEventListener(evento,e=>{if(e.target instanceof Element&&e.target.closest('[data-reservatorio],[data-geometria]')){try{salvarComplementos();}catch{/* aviso central */}agendarPersistencia();}});
+    reservatorio.hidden=false;
+    try{const anterior=lerConfiguracaoReservatorio(armazenamento.getItem(CHAVE_RESERVATORIO),ctx);if(anterior)exibir(anterior.posicao,true);else armazenamento.removeItem(CHAVE_RESERVATORIO);}catch{/* seleção ainda disponível sem armazenamento */}
+    for(const r of radios)r.addEventListener('change',()=>{
+      if(!r.checked)return;
+      const escolha=criarConfiguracaoReservatorio(ctx,r.value);
+      let salvo=false;try{armazenamento.setItem(CHAVE_RESERVATORIO,JSON.stringify(escolha));salvo=true;}catch{/* informa falha sem ocultar a escolha */}
+      exibir(escolha.posicao,salvo);
+    });
+    const statusRelatorio=root.querySelector<HTMLElement>('[data-relatorio-status]')!;
+    root.querySelector<HTMLButtonElement>('[data-relatorio-pdf]')!.addEventListener('click',()=>{
+      statusRelatorio.textContent='';
+      let janela:Window|null=null;
+      try{
+        if(!posAtual){statusRelatorio.textContent='Selecione a implantação do reservatório antes de gerar o relatório.';return;}
+        // Atualizar o resumo no momento do clique e usar os mesmos resultados dos motores.
+        atualizarResumo();
+        const dados:EntradaResumo={ctx,posicao:posAtual,hidrantesAcima:hidrantesAcima(),saidas:quantidadeSaidas(),config:indice.value===''?null:ctx.configuracoes[Number(indice.value)]??null,diametros:resumoDiam,trechos:resumoTrechos,altura:resumoAlt,potencia:resumoPot,bomba:ultimaSelecao?.candidata??null,succao:resumoSim,npsh:resumoNpsh,jockey:resumoJ,jockeyComercial:resumoJC,automacao:autoRef};
+        const fontes=(chave:string):{fonte?:string}[]=>{try{const a=JSON.parse(armazenamento.getItem(chave)??'null');return a?.contexto===JSON.stringify(ctx)&&Array.isArray(a.pecas)?a.pecas:[];}catch{return [];}};
+        const html=criarRelatorio(dados,{math:tex=>renderToString(tex,{output:'mathml',displayMode:true,throwOnError:true,trust:false}),selecao:ultimaSelecao,folhaNpsh:dados.bomba?localizarFolhaNpsh(folhasNpsh,dados.bomba.id):null,jockeyOpcoes:resumoJ?.estado==='adotar'?selecionarJockey(jockeyCompleto,resumoJ.pressaoReferenciaMca,idJockeyEscolhida).opcoes:[],fontesPecas:{s:fontes(CHAVE_SUCCAO),r:fontes(CHAVE_RECALQUE)}});
+        janela=window.open('','_blank');
+        if(!janela){statusRelatorio.textContent='Permita a abertura de uma nova aba para visualizar o relatório.';return;}
+        janela.document.open();janela.document.write(html);janela.document.close();janela.opener=null;
+        statusRelatorio.textContent='Relatório aberto em nova aba. Use Imprimir / Salvar como PDF.';
+      }catch(erro){janela?.close();statusRelatorio.textContent='Não foi possível gerar o relatório. Verifique os dados do dimensionamento e tente novamente.';console.error('[SCI relatório v0.17.17.1]',erro);}
+    });
+    agendarPersistencia();
+  });
+</script>
+<style>
+.acoes-relatorio17171{margin-top:1rem}.acoes-relatorio17171 button{width:100%;border:1px solid #aab8c2;border-radius:7px;background:white;color:#0d766e;padding:.8rem;font:inherit;font-size:.95rem;font-weight:600;cursor:pointer}.acoes-relatorio17171 button:focus-visible{outline:2px solid #225c85;outline-offset:2px}.acoes-relatorio17171 [data-relatorio-status]:empty{display:none}
+.persistencia1714{background:#fff;border:1px solid #dbe3ea;border-radius:12px;padding:1rem;margin:1rem 0}.persistencia1714 h2{font-size:1.08rem;margin:0 0 .5rem}.acoes1714{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.acoes1714 button{border:1px solid #aab8c2;border-radius:7px;background:#fff;color:#0d766e;padding:.7rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}.acoes1714 button:disabled{opacity:.5;cursor:default}.persistencia1714 [data-estado="local"]{color:#0d766e;font-weight:600}.persistencia1714 [data-estado="falha"],.persistencia1714 [data-estado="sessao"],.persistencia1714 [data-estado="conflito"]{color:#98743b;font-weight:600}@media(max-width:480px){.acoes1714{grid-template-columns:1fr}}
+.dh{max-width:850px;margin:2rem auto;padding:0 1rem;color:#10263e}.dh [hidden]{display:none!important}.dh h1{font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.2}.kicker{font-size:.8rem;letter-spacing:.08em;font-weight:700;color:#0d766e}.aviso{background:#fff8e8;border-left:3px solid #b7791f;padding:.8rem 1rem;color:#664410;border-radius:4px}.retorno{display:inline-block;margin-top:1rem;color:#0d766e;font-weight:600}.dh :global(.metricas){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.dh :global(.metrica){background:white;border:1px solid #dbe3ea;border-radius:8px;padding:.85rem;overflow-wrap:anywhere}.dh :global(.metrica strong){display:block;margin-top:.35rem;font-size:1.18rem}.dh :global(.metrica small),.dh :global(.muted){color:#526577}.dh :global(.config){border:1px solid #dbe3ea;border-radius:8px;padding:.85rem;margin:.75rem 0}.dh :global(.aviso){background:#fff8e8;border-left:3px solid #b7791f;padding:.8rem 1rem;color:#664410}.dh :global(details){border:1px solid #dbe3ea;padding:.75rem;border-radius:6px}.dh :global(summary){cursor:pointer}@media(max-width:420px){.dh :global(.metricas){grid-template-columns:1fr}}
+
+.reservatorio{margin:1.6rem 0;background:white;border:1px solid #dbe3ea;border-radius:12px;padding:clamp(.8rem,2.5vw,1.4rem)}
+.reservatorio h2{margin-top:0;font-size:1.3rem}.posicoes{border:0;padding:0;margin:1rem 0;min-inline-size:0;display:grid;grid-template-columns:1fr;gap:.85rem}
+.posicao{display:flex;flex-direction:column;gap:.6rem;border:1px solid #dbe3ea;border-radius:10px;padding:.75rem;background:white;cursor:pointer;min-width:0}
+.posicao:has(input:checked){border-color:#0d766e;background:#edf9f6;box-shadow:0 0 0 1px #0d766e}.posicao:focus-within{outline:2px solid #225c85;outline-offset:2px}
+.posicao-titulo{display:flex;align-items:center;gap:.5rem;line-height:1.4}.posicao input{accent-color:#0d766e;flex:none;width:1.15rem;height:1.15rem;margin:0}.posicao img{display:block;width:100%;height:auto;border-radius:4px;max-width:440px;align-self:center}.posicao-desc{color:#526577;font-size:.9rem;line-height:1.45}.estado-posicao{font-size:.92rem;color:#0d766e;font-weight:600}.etapa-pendente{color:#526577;font-size:.9rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(min-width:720px){.posicao{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);grid-template-rows:auto 1fr;column-gap:1rem;align-items:start}.posicao-titulo{grid-column:1;grid-row:1;align-items:flex-start;margin-top:.5rem}.posicao-titulo input{margin-top:.15rem}.posicao img{grid-column:2;grid-row:1 / span 2;justify-self:center}.posicao-desc{grid-column:1;grid-row:2}}
+
+.geometria h3{margin:1.2rem 0 .65rem;font-size:1.1rem}.campos172{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:.6rem 0}.geometria label{display:block;font-weight:600;font-size:.92rem;min-width:0}.geometria input,.geometria select{display:block;width:100%;box-sizing:border-box;min-width:0;font:inherit;border:1px solid #aab8c2;border-radius:6px;padding:.75rem;margin-top:.35rem;background:#fff;color:#10263e}.geometria input[aria-invalid="true"]{border-color:#b91c1c}.geometria input:focus,.geometria select:focus{outline:2px solid #225c85;outline-offset:2px}.ajuda{font-size:.86rem;color:#526577;line-height:1.5}.resumo172{margin:.8rem 0}.esquema172{width:100%;height:auto;max-height:470px;display:block;margin:.75rem auto;background:white;border:1px solid #dbe3ea;border-radius:6px;font-family:Arial,sans-serif}.tubo172{fill:none;stroke:#0d766e;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.cota172{fill:none;stroke:#b28c44;stroke-width:1.4;stroke-dasharray:4 2}.cotaTexto172{font-size:12px;fill:#98743b;font-weight:700}.agua172{font-size:10px;fill:#225c85}.rti172{font-size:16px;font-weight:700;fill:#225c85}.verificacao172{border:1px solid #dbe3ea;border-radius:8px;padding:1rem;min-width:0}.verificacao172 b{display:block;font-size:1.6rem;margin:.4rem 0}.verificacao172 p{font-size:.84rem;margin:.5rem 0;color:#526577}.trilho172{height:8px;border-radius:5px;background:#e5e7eb;overflow:hidden}.trilho172 span{display:block;width:0;height:100%;background:#64748b}.verificacao172[data-estado="ok"] b,.verificacao172[data-estado="ok"] [data-status]{color:#0d766e}.verificacao172[data-estado="ok"] .trilho172 span{background:#0d766e}.verificacao172[data-estado="erro"] b,.verificacao172[data-estado="erro"] [data-status]{color:#b91c1c}.verificacao172[data-estado="erro"] .trilho172 span{background:#b91c1c}@media(max-width:520px){.campos172{grid-template-columns:1fr}}
+
+/* v0.17.3 — cada trecho ocupa uma linha; resultados reunidos no próprio cartão. */
+.paineis173{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin:.75rem 0}
+.painel173{border:1px solid #dbe3ea;border-radius:10px;padding:clamp(.8rem,2vw,1.15rem);min-width:0;background:#fff}
+.painel173 h4{margin:0 0 .9rem;font-size:1.1rem;color:#10263e}
+.seletores173{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.resultado173{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1rem;align-items:center;margin-top:1rem}
+.dimensoes173{display:grid;grid-template-columns:minmax(72px,112px) minmax(0,1fr);gap:.75rem;align-items:center;min-width:0}
+.secao173{margin:0;text-align:center;min-width:0}.secao173 svg{display:block;width:100%;height:auto;margin:auto}.secao173 figcaption{font-size:.75rem;color:#526577;margin-top:-.3rem}
+.dados173{margin:0;display:grid;gap:.65rem;min-width:0}.dados173 dt{font-size:.8rem;color:#526577}.dados173 dd{margin:.15rem 0 0;font-weight:700;font-size:1rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.dados173 .di173{font-size:1.25rem;color:#10263e}
+.velocidade173{padding:.75rem 0 .75rem 1rem;border:0;border-left:1px solid #dbe3ea;border-radius:0}.velocidade173 small{color:#526577}.velocidade173 [data-status]{font-weight:600;line-height:1.4}.velocidade173 b{font-variant-numeric:tabular-nums}
+@media(max-width:620px){.resultado173{grid-template-columns:minmax(0,1fr);gap:.65rem}.velocidade173{border-left:0;border-top:1px solid #dbe3ea;padding:.75rem 0 0}.dimensoes173{grid-template-columns:minmax(75px,105px) minmax(0,1fr)}}
+@media(max-width:380px){.seletores173{grid-template-columns:minmax(0,1fr)}}
+
+.perdas174{margin-top:1.3rem}.perdas174 h3{margin-top:0}.perdas174 .metricas{margin:.8rem 0}.adicionar174{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:.65rem}.perdas174 button{font:inherit;font-weight:600;cursor:pointer;border:1px solid #0d766e;color:#0d766e;background:white;border-radius:6px;padding:.6rem .75rem}.perdas174 button[data-adicionar]{background:#0d766e;color:white;min-height:44px}.perdas174 button:disabled{opacity:.5;cursor:default}.perdas174 .lista174{display:grid;gap:.65rem}.lista174 :global(.linha174){border:1px solid #dbe3ea;border-radius:8px;padding:.7rem;min-width:0}.lista174 :global(.linha-cab174){display:flex;align-items:center;justify-content:space-between;gap:.6rem}.lista174 :global(.campos-peca174){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;align-items:center;margin-top:.5rem}.lista174 :global(.campos-peca174 small){color:#526577;display:block}.lista174 :global(.campos-peca174 strong){display:block;margin-top:.3rem}.lista174 :global(.manual174){display:grid;grid-template-columns:1fr 2fr;gap:.65rem;margin-top:.6rem}.lista174 :global(input){width:100%;min-width:0;box-sizing:border-box;padding:.65rem;border:1px solid #aab8c2;border-radius:6px;font:inherit}.lista174 :global(button){font:inherit;color:#0d766e;border:1px solid #aab8c2;background:white;border-radius:6px;padding:.4rem .6rem;cursor:pointer}.total174{color:#0d766e;font-size:1.4rem!important}@media(max-width:480px){.adicionar174{grid-template-columns:1fr}.lista174 :global(.manual174){grid-template-columns:1fr}.lista174 :global(.campos-peca174){gap:.35rem}.lista174 :global(.linha-cab174){align-items:flex-start}}
+/* v0.17.4.2 — equações em bloco, sem expandir a página em telas estreitas. */
+.memoria1742{min-width:0}.memoria1742 h4{margin:.9rem 0 .35rem;font-size:.96rem}.memoria1742 :global(.equacao1742){max-width:100%;min-width:0;overflow-x:auto;padding:.1rem 0}.memoria1742 :global(.katex-display){margin:.65rem 0}.memoria1742 :global(.katex){font-size:1.05em}.dh :global(sub){font-size:.75em;vertical-align:sub;line-height:0}.memoria1742 :global(.katex-html){white-space:nowrap}
+/* v0.17.6 — resultado destacado e memória em KaTeX */
+.altura176 .destaque176{border-color:#0d766e;margin:.85rem 0}.altura176 .destaque176 strong{font-size:clamp(1.6rem,4vw,2rem);color:#0d766e;font-variant-numeric:tabular-nums}.altura176 .metricas{margin:.8rem 0}
+/* v0.17.7.3 — painel de potência e faixa comercial informativa. */
+.nominal1773 strong{color:#0d766e;font-size:1.5rem!important}.equivalente1773{display:block;margin-top:.45rem}.equivalente1773:empty{display:none}
+.faixa1773{margin:.9rem 0}.faixa1773[hidden]{display:none}.faixa1773 p{margin:.5rem 0}
+.serie1773{list-style:none;padding:0;margin:.6rem 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.4rem}
+.serie1773 :global(.opcao1773){box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.35rem;min-width:0;min-height:88px;padding:.65rem .15rem;border:1px solid #dbe3ea;border-radius:8px;color:#526577;font-variant-numeric:tabular-nums;text-align:center;background:#fff}
+.serie1773 :global(.opcao1773 strong){font-size:1rem;font-weight:500}.serie1773 :global(.opcao1773 small){font-size:.75rem}.serie1773 :global(.opcao1773[data-selecionado="true"]){background:#e5f5f2;border:2px solid #0d766e;color:#0d766e;padding:calc(.65rem - 1px) calc(.15rem - 1px)}.serie1773 :global(.opcao1773[data-selecionado="true"] strong){font-weight:700}.serie1773 :global(.marca1773){font-size:.8rem;line-height:1;border:1px solid currentColor;border-radius:50%;width:1rem;height:1rem;display:grid;place-items:center}
+@media(max-width:600px){.serie1773{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:360px){.serie1773{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* v0.17.8 — apenas a curva selecionada; animação SVG de apresentação. */
+.grafico178{display:block;width:100%;height:auto;font-family:system-ui,sans-serif;color:#10263e;border:1px solid #dbe3ea;border-radius:8px;background:white;margin:.65rem 0}
+.legenda178{display:flex;flex-wrap:wrap;gap:.6rem 1rem;font-size:.82rem;color:#526577}.legenda178 span{display:flex;align-items:center;gap:.4rem}.legenda178 i{display:inline-block;width:1.3rem;height:3px;background:#0d766e}.legenda178 span+span i{width:9px;height:9px;border-radius:50%;background:#10263e}
+.tabela178{overflow:auto;margin:.65rem 0}.tabela178 table{width:100%;border-collapse:collapse;font-size:.85rem}.tabela178 th,.tabela178 td{padding:.6rem;text-align:left;border-bottom:1px solid #dbe3ea}.tabela178 :global(tr[data-escolhida=true]){font-weight:700;color:#0d766e}.dh [data-selecao-bomba] [hidden]{display:none!important}.dh [data-bcomparativo]{margin-top:1rem}.grafico178 :global(.curva178){stroke-dasharray:1;stroke-dashoffset:0;animation:tracar178 .85s ease-out both}.grafico178 :global(.guias178){stroke-dasharray:6 5;animation:revelar178 .45s .65s both}.grafico178 :global(.ponto178){animation:revelar178 .45s 1s both}
+@keyframes tracar178{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes revelar178{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.grafico178 :global(.curva178),.grafico178 :global(.guias178),.grafico178 :global(.ponto178){animation:none!important}}
+/* v0.17.9 — simulador de sucção */
+.dh [data-sim-succao][hidden]{display:none!important}.esquema179{display:block;width:100%;height:auto;max-height:420px;background:#fff;border:1px solid #dbe3ea;border-radius:8px;font-family:system-ui,sans-serif}.tubo179{fill:none;stroke:#0d766e;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}.rotulo179{display:flex!important;justify-content:space-between;gap:.6rem;align-items:center}.geometria input[data-sim-slider]{accent-color:#0d766e;padding:0;cursor:pointer;border:0;height:36px;background:transparent}.marcas179{position:relative;height:1.5rem;font-size:.75rem;color:#526577;margin:0 .5rem}.marcas179 span{position:absolute;transform:translateX(-50%);white-space:nowrap}.marcas179 span:nth-child(1){left:0;transform:none}.marcas179 span:nth-child(2){left:33.333%}.marcas179 span:nth-child(3){left:60%}.marcas179 span:nth-child(4){left:86.667%}.marcas179 span:nth-child(5){right:0;transform:none}.diagnostico179{border-left:3px solid #b28c44;padding:.8rem;background:#fdf7e8;color:#76591f;font-size:.9rem;line-height:1.5;margin:.8rem 0}.diagnostico179[data-estado="desfavoravel"]{border-color:#b91c1c;background:#fff1f1;color:#991b1b}
+
+.opcoes1791{border:0;padding:0;margin:0 0 1rem;min-width:0}.opcoes1791 legend{font-weight:700;margin-bottom:.5rem;color:#10263e}.opcoes1791 :global(.opcao1791){display:flex!important;align-items:center;gap:.7rem;border:1px solid #dbe3ea;padding:.75rem;border-radius:8px;margin:.35rem 0;cursor:pointer}.opcoes1791 :global(.opcao1791:has(input:checked)){background:#eaf7f4;border-color:#0d766e}.opcoes1791 :global(.opcao1791 input[type=radio]){width:auto!important;flex:none;accent-color:#0d766e;margin:0}.opcoes1791 :global(.opcao-info1791){display:grid;gap:.25rem;min-width:0}.opcoes1791 :global(.opcao-info1791 small){color:#526577;font-weight:400}.opcoes1791 :global(.opcao1791:focus-within){outline:2px solid #0d766e;outline-offset:2px}
+
+.posicao-nivel-principal{display:contents;cursor:pointer}.nivel-j102{border:0;border-top:1px solid #dbe3ea;padding:.7rem 0 0;margin:.1rem 0 0;min-width:0;display:grid;gap:.55rem;cursor:default}.nivel-j102 legend{font-size:.86rem;font-weight:600;color:#10263e;padding:0 .3rem 0 0}.nivel-j102 label{display:flex;gap:.55rem;align-items:flex-start;font-size:.86rem;line-height:1.4;cursor:pointer}.nivel-j102 input{margin-top:.1rem}.nivel-j102 p{margin:0}.posicao-nivel-j102:has(input[name="posicaoReservatorio"]:checked){border-color:#0d766e;background:#edf9f6}.posicao-nivel-j102:has(input[name="posicaoReservatorio"]:not(:checked)){border-color:#dbe3ea;background:white;box-shadow:none}@media(min-width:720px){.posicao-nivel-j102{grid-template-rows:auto auto 1fr}.posicao-nivel-j102 img{grid-row:1 / span 3}.nivel-j102{grid-column:1;grid-row:3;align-self:start}}
+
+.manometro1711{display:block;width:100%;max-width:420px;height:auto;margin:1rem auto;font-family:Arial,sans-serif}.auto-label1711{display:flex!important;justify-content:space-between;gap:.6rem;align-items:center}.dh [data-auto-slider]{padding:0;margin:.65rem 0;accent-color:#0d766e;cursor:pointer}.auto-escala1711{display:flex;justify-content:space-between;color:#526577;font-size:.8rem}.auto-botoes1711{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.auto-botoes1711 button,.auto-parar1711{font:inherit;font-size:.88rem;border:1px solid #aab8c2;background:#fff;color:#10263e;border-radius:6px;padding:.6rem .8rem;cursor:pointer}.auto-botoes1711 button:hover{border-color:#0d766e;color:#0d766e;background:#edf9f6}.auto-bomba1711{text-align:center;color:#94a3b8}.auto-bomba1711 svg{display:block;width:100px;max-width:100%;margin:auto}.auto-bomba1711 strong{color:#10263e}.auto-bomba1711 span{display:block;margin:.45rem 0;color:#526577;font-size:.9rem}.auto-bomba1711 span:before{content:'';display:inline-block;width:.65rem;height:.65rem;border-radius:50%;background:currentColor;margin-right:.4rem}.auto-bomba1711[data-ligada="true"]{color:#0d9488;border-color:#0d766e;background:#f3fbf9}.auto-bomba1711[data-ligada="true"] span{color:#0d766e;font-weight:600}.auto-parar1711{margin:.8rem 0;width:100%;border-color:#b91c1c;color:#b91c1c}.auto-parar1711:disabled{opacity:.55;cursor:not-allowed;border-color:#aab8c2;color:#526577}
+ .form-direto161{display:grid;gap:.7rem}.form-direto161>label:not(.confirmacao-direto161){display:grid;gap:.3rem;max-width:36rem;font-weight:600}.form-direto161 input[type=number],.form-direto161 select{width:100%;padding:.6rem;border:1px solid #aab8c2;border-radius:7px;font:inherit}.confirmacao-direto161{display:flex;align-items:flex-start;gap:.5rem}.confirmacao-direto161 input{margin-top:.25rem}.form-direto161 [data-status-direto]{color:#93430b}.dh [data-inicio-direto][hidden],.dh [data-cancelar-direto][hidden]{display:none!important}
+</style>
+
+<style>
+.dh [data-npsh-ref][hidden]{display:none!important}.diagnostico179[data-estado="referencia"]{border-color:#0d766e;background:#edf8f5;color:#135e58}
+
+.dh [data-jockey] [hidden]{display:none!important}.dh [data-jockey] .diagnostico179 p{margin:.35rem 0 0}.dh [data-jockey] .diagnostico179[data-j-estado="nao-indicada"]{border-color:#0d766e;background:#ecfdf5;color:#115e59}.dh [data-jockey] .diagnostico179[data-j-estado="adotar"]{border-color:#0d766e;background:#eef6f6;color:#134e4a}
+
+.manometro1711{display:block;width:100%;max-width:420px;height:auto;margin:1rem auto;font-family:Arial,sans-serif}.auto-label1711{display:flex!important;justify-content:space-between;gap:.6rem;align-items:center}.dh [data-auto-slider]{padding:0;margin:.65rem 0;accent-color:#0d766e;cursor:pointer}.auto-escala1711{display:flex;justify-content:space-between;color:#526577;font-size:.8rem}.auto-botoes1711{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}.auto-botoes1711 button,.auto-parar1711{font:inherit;font-size:.88rem;border:1px solid #aab8c2;background:#fff;color:#10263e;border-radius:6px;padding:.6rem .8rem;cursor:pointer}.auto-botoes1711 button:hover{border-color:#0d766e;color:#0d766e;background:#edf9f6}.auto-bomba1711{text-align:center;color:#94a3b8}.auto-bomba1711 svg{display:block;width:100px;max-width:100%;margin:auto}.auto-bomba1711 strong{color:#10263e}.auto-bomba1711 span{display:block;margin:.45rem 0;color:#526577;font-size:.9rem}.auto-bomba1711 span:before{content:'';display:inline-block;width:.65rem;height:.65rem;border-radius:50%;background:currentColor;margin-right:.4rem}.auto-bomba1711[data-ligada="true"]{color:#0d9488;border-color:#0d766e;background:#f3fbf9}.auto-bomba1711[data-ligada="true"] span{color:#0d766e;font-weight:600}.auto-parar1711{margin:.8rem 0;width:100%;border-color:#b91c1c;color:#b91c1c}.auto-parar1711:disabled{opacity:.55;cursor:not-allowed;border-color:#aab8c2;color:#526577}
+</style>
+
+<style>
+/* Resumo v0.17.12.4: seções em largura total, cartões e tabela comparativa. */
+.dh .resumo1712-secoes{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:.8rem}
+.dh :global(.resumo123-bloco){min-width:0;border-top:1px solid #dbe3ea;padding:1.25rem 0;background:#fff}
+.dh :global(.resumo123-bloco h4){margin:0 0 .85rem;color:#0d766e;font-size:1.02rem}
+.dh :global(.resumo123-grid){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.65rem 0;min-width:0}
+.dh :global(.resumo123-metrica){min-width:0;border:1px solid #dbe3ea;border-radius:8px;padding:.8rem;background:#fff;overflow-wrap:anywhere}
+.dh :global(.resumo123-metrica small),.dh :global(.resumo123-destaque small){display:block;font-size:.83rem;line-height:1.4;color:#526577;font-weight:400}
+.dh :global(.resumo123-metrica strong){display:block;color:#10263e;font-size:1.1rem;margin-top:.32rem;font-variant-numeric:tabular-nums;line-height:1.4}
+.dh :global(.resumo123-compacto .resumo123-metrica){border:0;padding:.3rem .05rem}
+.dh :global(.resumo123-compacto .resumo123-metrica strong){font-size:.96rem}
+.dh :global(.resumo123-destaque){border:1px solid #0d766e;border-radius:8px;padding:.85rem;margin:.7rem 0;overflow-wrap:anywhere}
+.dh :global(.resumo123-destaque strong){display:block;color:#0d766e;font-size:1.25rem;margin:.35rem 0;line-height:1.35}
+.dh :global(.resumo123-implantacao){font-size:1rem;font-weight:700;color:#10263e;margin:.35rem 0 .8rem}
+.dh :global(.resumo123-nota){font-size:.85rem;color:#526577;line-height:1.5;margin:.6rem 0 0}
+.dh :global(.resumo123-tabela){max-width:100%;overflow-x:auto}
+.dh :global(.resumo123-tabela table){width:100%;border-collapse:collapse;table-layout:fixed;font-size:.85rem;min-width:0}
+.dh :global(.resumo123-tabela th),.dh :global(.resumo123-tabela td){text-align:left;padding:.65rem .45rem;border-bottom:1px solid #e5ebef;vertical-align:top;overflow-wrap:anywhere}
+.dh :global(.resumo123-tabela thead th){color:#526577;font-weight:500}
+.dh :global(.resumo123-tabela tbody th){color:#526577;font-weight:400;width:42%}
+.dh :global(.resumo123-tabela tbody td){font-weight:600;color:#10263e;font-variant-numeric:tabular-nums}
+.dh .resumo1712-pendencias{padding-left:1.3rem;font-size:.88rem}.dh .resumo1712-pendencias :global(li){margin:.45rem 0}.dh .resumo1712-pendencias :global(li[data-nivel="revisar"]){color:#a12828;font-weight:600}
+@media(max-width:480px){.dh :global(.resumo123-metrica){padding:.55rem}.dh :global(.resumo123-metrica strong){font-size:.96rem}.dh :global(.resumo123-tabela th),.dh :global(.resumo123-tabela td){padding:.45rem .2rem;font-size:.75rem}}
+@media(max-width:340px){.dh :global(.resumo123-grid){grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<style>
+/* v0.17.16.2 — seletor ilustrado; mantém o padrão de botões da ferramenta. */
+.seletor-peca162{position:relative;min-width:0}.seletor-peca162 [data-peca]{display:flex;align-items:center;gap:.6rem;width:100%;text-align:left;min-height:50px;margin-top:.35rem;border-color:#aab8c2;color:#10263e;font-weight:400}.seletor-peca162 [data-peca-texto]{flex:1;min-width:0;overflow-wrap:anywhere}.seta-peca162{font-size:1.1rem;flex:none}.seletor-peca162 [data-peca][aria-expanded="true"] .seta-peca162{transform:rotate(180deg)}.opcoes-peca162{position:absolute;top:100%;left:0;right:0;z-index:20;max-height:min(390px,55vh);overflow-y:auto;background:#fff;border:1px solid #aab8c2;border-radius:6px;box-shadow:0 5px 15px #10263e20;overscroll-behavior:contain}.opcoes-peca162 :global(button){display:flex;align-items:center;justify-content:space-between;gap:.6rem;width:100%;min-height:48px;border:0;border-bottom:1px solid #e3e9ee;border-radius:0;background:#fff;color:#10263e;text-align:left;font:inherit;font-size:.9rem;padding:.35rem .65rem;cursor:pointer}.opcoes-peca162 :global(button:last-child){border-bottom:0}.opcoes-peca162 :global(button:hover),.opcoes-peca162 :global(button[aria-pressed="true"]){background:#e7f3f1}.opcoes-peca162 :global(button:focus-visible),.seletor-peca162 [data-peca]:focus-visible{outline:2px solid #225c85;outline-offset:-2px}.opcoes-peca162 :global(button span:first-child){min-width:0;overflow-wrap:anywhere}.dh :global(.icone-peca162){display:block;width:68px;height:40px;flex:none}.dh :global([data-peca-icone]:empty),.dh :global(.peca-adicionada162:empty){display:none}.lista174 :global(.linha-cab174 [data-nome]){flex:1;min-width:0;overflow-wrap:anywhere}.lista174 :global(.linha-cab174 [data-remover]){flex:none}.lista174 :global(.peca-legada162){display:block;font-weight:400;font-size:.75rem;color:#526577}.lista174 :global(.peca-adicionada162){flex:none}.lista174 :global(.peca-adicionada162 svg){width:78px;height:45px}@media(max-width:480px){.dh :global(.icone-peca162){width:54px;height:34px}.lista174 :global(.peca-adicionada162 svg){width:58px;height:34px}.lista174 :global(.linha-cab174){gap:.35rem}.lista174 :global(.linha-cab174 [data-remover]){padding:.4rem .45rem;font-size:.8rem}}
+</style>

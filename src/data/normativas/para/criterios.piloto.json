@@ -1,0 +1,4693 @@
+{
+  "versao": "0.15.1",
+  "fontes": {
+    "legal": [
+      "Lei 9.234/2021, arts. 52 e 54",
+      "Decreto 2.247/2022, arts. 3, 7 e 45"
+    ],
+    "ocupacao": "IT 01 Parte I (2019), Tabela 1, pp. PDF 6–10",
+    "risco": "IT 01 Parte I (2019), Tabela 3, p. PDF 12",
+    "altura": "IT 01 Parte I (2019), colunas de altura das tabelas específicas",
+    "pequena": "IT 01 Parte I (2019), Tabela 4, p. PDF 13",
+    "comercial": "IT 01 Parte I (2019), Tabela 4C, pp. PDF 18–19",
+    "tipos": "IT 03 Parte II (2019), Tabela A1, p. PDF 12",
+    "rti": "IT 03 Parte II (2019), Tabela A2 e notas, pp. PDF 12–13",
+    "simultaneidade": "IT 03 Parte II (2019), item 5.8.3, p. PDF 8",
+    "similaridade": "IT 02 Parte IV (2019), item 5.3, p. PDF 4",
+    "residencial": "IT 01 Parte I (2019), Tabela 4A, pp. PDF 14–15, notas específicas 1–6 e gerais a–c",
+    "hospedagem": "IT 01 Parte I (2019), Tabela 4B, pp. PDF 16–17, notas 1–11 e gerais a–c",
+    "leitos": "IT 01 Parte I (2019), Tabela 1, A-3 até 16 leitos; B-1 inclui A-3 acima de 16 leitos",
+    "grupoA": "IT 03 Parte II (2019), Tabela A2, nota 3, p. PDF 13; IT 01 Parte I, Tabela 4A, nota geral a: áreas comuns",
+    "opcaoTipos12": "IT 03 Parte II (2019), A1/A2, p. PDF 12; escolha entre 1 e 2 para a coluna compartilhada conforme critério operacional do portal, inclusive Grupo A (Tabela 4A denomina mangotinhos).",
+    "profissional": "IT 01 Parte I (2019), Tabela 4D, pp. PDF 20–21, notas 1–8 e geral a",
+    "educacional": "IT 01 Parte I (2019), Tabela 4E, pp. PDF 22–23, notas 1–7 e geral a",
+    "depositos": "IT 02 Parte IV, item 5.4 e Anexo B pp. PDF 59–61; IT 01 Parte I, Tabela 1 pp. PDF 9–10."
+  },
+  "divisoes": {
+    "C-1": "Comércio com baixa carga de incêndio",
+    "C-2": "Comércio com média e alta carga de incêndio",
+    "A-2": "Habitação multifamiliar",
+    "A-3": "Habitação coletiva (até 16 leitos)",
+    "B-1": "Hotel e assemelhado",
+    "B-2": "Hotel residencial",
+    "C-3": "Centro de compras",
+    "D-1": "Local para prestação de serviço profissional ou condução de negócios",
+    "D-2": "Agência bancária",
+    "D-3": "Serviço de reparação",
+    "D-4": "Laboratório",
+    "E-1": "Escola em geral",
+    "E-2": "Escola especial",
+    "E-3": "Espaço para cultura física",
+    "E-4": "Centro de treinamento profissional",
+    "E-5": "Pré-escola",
+    "E-6": "Escola para portadores de necessidades especiais",
+    "F-2": "Local religioso e velório",
+    "F-5": "Arte cênica e auditório",
+    "F-6": "Clubes sociais e diversão",
+    "F-8": "Local para refeição",
+    "G-1": "Garagem sem acesso de público e sem abastecimento",
+    "G-2": "Garagem com acesso de público e sem abastecimento",
+    "G-4": "Serviços de conservação, manutenção e reparos",
+    "H-1": "Hospital veterinário e assemelhados",
+    "H-2": "Cuidados especiais",
+    "H-3": "Hospital e assemelhados",
+    "H-4": "Repartições públicas e forças armadas/policiais",
+    "H-5": "Local com restrição de liberdade",
+    "H-6": "Clínicas sem internação",
+    "I-1": "Indústria até 300 MJ/m²",
+    "I-2": "Indústria acima de 300 até 1.200 MJ/m²",
+    "I-3": "Indústria acima de 1.200 MJ/m²",
+    "J-1": "Depósito de material incombustível sem embalagem",
+    "J-2": "Depósito até 300 MJ/m²",
+    "J-3": "Depósito acima de 300 até 1.200 MJ/m²",
+    "J-4": "Depósito acima de 1.200 MJ/m²",
+    "F-1": "Local onde há objeto de valor inestimável",
+    "F-3": "Centro esportivo e de exibição",
+    "F-4": "Estação e terminal de passageiro",
+    "F-9": "Recreação pública"
+  },
+  "faixasCiMax": [
+    300,
+    1200
+  ],
+  "faixasPopMax": [
+    500,
+    1000
+  ],
+  "matrizRisco": [
+    [
+      "baixo",
+      "medio",
+      "alto"
+    ],
+    [
+      "medio",
+      "medio",
+      "alto"
+    ],
+    [
+      "alto",
+      "alto",
+      "alto"
+    ]
+  ],
+  "limitesTabela4": {
+    "area": 750,
+    "altura": 12
+  },
+  "areaMaxPiloto": 20000,
+  "faixasAreaMax": [
+    2500,
+    5000,
+    10000,
+    20000
+  ],
+  "rtiPorTipo": {
+    "1": [
+      5,
+      8,
+      12,
+      18
+    ],
+    "2": [
+      8,
+      12,
+      18,
+      25
+    ],
+    "3": [
+      12,
+      18,
+      25,
+      35
+    ],
+    "4": [
+      28,
+      32,
+      48,
+      64
+    ]
+  },
+  "limiteTipo3C2": 1000,
+  "configuracoes": {
+    "1": [
+      {
+        "dn": 25,
+        "mangueiraM": 30,
+        "vazaoLmin": 100,
+        "pressaoMca": 80
+      }
+    ],
+    "2": [
+      {
+        "dn": 40,
+        "mangueiraM": 30,
+        "vazaoLmin": 150,
+        "pressaoMca": 30
+      }
+    ],
+    "3": [
+      {
+        "dn": 40,
+        "mangueiraM": 30,
+        "vazaoLmin": 200,
+        "pressaoMca": 40
+      }
+    ],
+    "4": [
+      {
+        "dn": 40,
+        "mangueiraM": 30,
+        "vazaoLmin": 300,
+        "pressaoMca": 65
+      },
+      {
+        "dn": 65,
+        "mangueiraM": 30,
+        "vazaoLmin": 300,
+        "pressaoMca": 30
+      }
+    ],
+    "5": [
+      {
+        "dn": 65,
+        "mangueiraM": 30,
+        "vazaoLmin": 600,
+        "pressaoMca": 60,
+        "expedicoes": "dupla"
+      }
+    ]
+  },
+  "medidasTabela4": [
+    "extintores",
+    "saidas",
+    "iluminacao",
+    "sinalizacao"
+  ],
+  "medidas4CSemNota": [
+    "extintores",
+    "hidrantes",
+    "saidas",
+    "iluminacao",
+    "seguranca_estrutural",
+    "brigada"
+  ],
+  "medidas4CRevisar": [
+    "compartimentacao_horizontal",
+    "compartimentacao_vertical",
+    "CMAR",
+    "SPDA",
+    "chuveiros",
+    "deteccao",
+    "alarme",
+    "sinalizacao",
+    "acesso_viatura",
+    "brigada_profissional",
+    "PSIE",
+    "plano_emergencia",
+    "controle_fumaca"
+  ],
+  "tabelasPorGrupo": {
+    "A": {
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "N3",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N1"
+      ],
+      "CMAR": [
+        "-",
+        "-",
+        "-",
+        "N2",
+        "N2"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N4"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrante_publico": [
+        "N5",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "acesso_viatura": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "PSIE": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N4"
+      ],
+      "plano_emergencia": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N4"
+      ]
+    },
+    "B": {
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "N8",
+        "N8",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "N1",
+        "N1",
+        "N2",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N3",
+        "E"
+      ],
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "N4+5",
+        "N4+5",
+        "N5"
+      ],
+      "alarme": [
+        "N6",
+        "N6",
+        "N7",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "N9",
+        "N9"
+      ],
+      "acesso_viatura": [
+        "N10",
+        "N10",
+        "N10",
+        "N10",
+        "N10"
+      ],
+      "plano_emergencia": [
+        "-",
+        "-",
+        "E",
+        "E",
+        "E"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N11"
+      ]
+    },
+    "C": {
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "N1",
+        "N1",
+        "N2",
+        "N2",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N3",
+        "E"
+      ],
+      "CMAR": [
+        "N4",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "chuveiros": [
+        "N5",
+        "N5",
+        "N6",
+        "N6",
+        "E"
+      ],
+      "deteccao": [
+        "N7",
+        "N7",
+        "N7",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "N5",
+        "N6",
+        "N6",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N8",
+        "N8",
+        "N8",
+        "N8",
+        "N8"
+      ],
+      "acesso_viatura": [
+        "N9",
+        "N9",
+        "N9",
+        "N9",
+        "N9"
+      ],
+      "brigada_profissional": [
+        "N10",
+        "N10",
+        "N10",
+        "N10",
+        "N10"
+      ],
+      "PSIE": [
+        "N10",
+        "N10",
+        "N10",
+        "N10",
+        "E"
+      ],
+      "plano_emergencia": [
+        "N11",
+        "N11",
+        "N11",
+        "N11",
+        "N11"
+      ],
+      "controle_fumaca": [
+        "E",
+        "N12",
+        "N12",
+        "N12",
+        "N12"
+      ]
+    },
+    "D": {
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "N1",
+        "N1",
+        "N2",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N3",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "N4",
+        "N4",
+        "N4",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ],
+      "acesso_viatura": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "brigada_profissional": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N7"
+      ],
+      "PSIE": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N7"
+      ],
+      "plano_emergencia": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N7"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N8"
+      ]
+    },
+    "E": {
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N2"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "acesso_viatura": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "brigada_profissional": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N5"
+      ],
+      "PSIE": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "plano_emergencia": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N7"
+      ]
+    },
+    "F-2": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N2"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "N3"
+      ],
+      "acesso_viatura": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "plano_emergencia": [
+        "N5",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N6"
+      ]
+    },
+    "F-5": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N2",
+        "E"
+      ],
+      "chuveiros": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "E"
+      ],
+      "deteccao": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "E"
+      ],
+      "alarme": [
+        "N5",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "acesso_viatura": [
+        "N7",
+        "N7",
+        "N7",
+        "N7",
+        "N7"
+      ],
+      "brigada_profissional": [
+        "N8",
+        "N8",
+        "N8",
+        "N8",
+        "N8"
+      ],
+      "PSIE": [
+        "N9",
+        "N9",
+        "N9",
+        "N9",
+        "N9"
+      ],
+      "plano_emergencia": [
+        "N9",
+        "N9",
+        "N9",
+        "N9",
+        "N9"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N10"
+      ]
+    },
+    "F-6": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N2",
+        "E"
+      ],
+      "chuveiros": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "E"
+      ],
+      "deteccao": [
+        "N4",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "N5",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N7",
+        "N7",
+        "N7",
+        "N7",
+        "N7"
+      ],
+      "acesso_viatura": [
+        "N8",
+        "N8",
+        "N8",
+        "N8",
+        "N8"
+      ],
+      "brigada_profissional": [
+        "N9",
+        "N9",
+        "N9",
+        "N9",
+        "N9"
+      ],
+      "PSIE": [
+        "N10",
+        "N10",
+        "N10",
+        "N10",
+        "N10"
+      ],
+      "plano_emergencia": [
+        "N11",
+        "N11",
+        "N11",
+        "N11",
+        "N11"
+      ],
+      "controle_fumaca": [
+        "N1+12",
+        "N1+12",
+        "N1+12",
+        "N1+12",
+        "N1+12"
+      ]
+    },
+    "F-8": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N2",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "N3",
+        "N3",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "acesso_viatura": [
+        "N5",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ],
+      "PSIE": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "plano_emergencia": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N7"
+      ]
+    },
+    "G-1": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N1"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "-",
+        "N2",
+        "N2"
+      ],
+      "acesso_viatura": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "brigada": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ]
+    },
+    "G-2": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N1"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "-",
+        "N2",
+        "N2"
+      ],
+      "acesso_viatura": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "brigada": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ]
+    },
+    "G-4": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N2",
+        "N2"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "acesso_viatura": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "N1",
+        "N1",
+        "N1",
+        "N1",
+        "N1"
+      ]
+    },
+    "H-1": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N1"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "N2",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "brigada": [
+        "-",
+        "E",
+        "E",
+        "E",
+        "E"
+      ]
+    },
+    "H-2": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N1"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "alarme": [
+        "N3",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ]
+    },
+    "H-3": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "alarme": [
+        "N3",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "PSIE": [
+        "-",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "N5",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N6"
+      ]
+    },
+    "H-4": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N2"
+      ]
+    },
+    "H-5": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "N1",
+        "N1",
+        "N1"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N2",
+        "N2",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N3"
+      ]
+    },
+    "H-6": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N1",
+        "N1",
+        "N1",
+        "N1",
+        "N1"
+      ],
+      "brigada": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ]
+    },
+    "I-1": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "-",
+        "N1",
+        "N1",
+        "N1"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "N2",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "brigada": [
+        "N4",
+        "E",
+        "E",
+        "E",
+        "E"
+      ]
+    },
+    "I-2": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "N1",
+        "N1",
+        "N1",
+        "N1"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "N2",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "brigada": [
+        "N4",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "N4",
+        "E",
+        "E",
+        "E",
+        "E"
+      ]
+    },
+    "I-3": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "N1",
+        "N1",
+        "N1",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "chuveiros": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N2",
+        "N2",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada_profissional": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "PSIE": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "plano_emergencia": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ]
+    },
+    "J-1": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "E"
+      ],
+      "supressao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N2",
+        "N2",
+        "N2",
+        "N2",
+        "N2"
+      ]
+    },
+    "J-2": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "N1",
+        "N1",
+        "N1",
+        "N1",
+        "N1"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "supressao": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ],
+      "deteccao": [
+        "-",
+        "-",
+        "E",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N2",
+        "N2",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "brigada": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ]
+    },
+    "J-3": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "N1",
+        "N1",
+        "N1",
+        "N1",
+        "N1"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "supressao": [
+        "N2",
+        "N2",
+        "N2",
+        "E",
+        "E"
+      ],
+      "deteccao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "N4",
+        "E",
+        "E",
+        "E",
+        "E"
+      ]
+    },
+    "J-4": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_horizontal": [
+        "N1",
+        "N1",
+        "N1",
+        "N1",
+        "N1"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "supressao": [
+        "N2",
+        "N2",
+        "N2",
+        "E",
+        "E"
+      ],
+      "deteccao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "acesso_viatura": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "plano_emergencia": [
+        "N4",
+        "E",
+        "E",
+        "E",
+        "E"
+      ]
+    },
+    "F-1": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N1"
+      ],
+      "SPDA": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "N2",
+        "N2",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "supressao": [
+        "N3",
+        "N3",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "deteccao": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "alarme": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N5",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ],
+      "acesso_viatura": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "brigada_profissional": [
+        "N7",
+        "N7",
+        "N7",
+        "N7",
+        "N7"
+      ],
+      "plano_emergencia": [
+        "N8",
+        "N8",
+        "N8",
+        "N8",
+        "N8"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "N9"
+      ]
+    },
+    "F-3": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N1"
+      ],
+      "SPDA": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "acesso_viatura": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "brigada_profissional": [
+        "N5",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ],
+      "PSIE": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "plano_emergencia": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ]
+    },
+    "F-9": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N1"
+      ],
+      "SPDA": [
+        "-",
+        "-",
+        "-",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "alarme": [
+        "-",
+        "-",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "sinalizacao": [
+        "E",
+        "E",
+        "N3",
+        "N3",
+        "N3"
+      ],
+      "acesso_viatura": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "brigada_profissional": [
+        "N5",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ],
+      "PSIE": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "plano_emergencia": [
+        "N6",
+        "N6",
+        "N6",
+        "N6",
+        "N6"
+      ],
+      "controle_fumaca": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "E"
+      ]
+    },
+    "F-4": {
+      "CMAR": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "hidrantes": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "saidas": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "iluminacao": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "seguranca_estrutural": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "brigada": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "compartimentacao_vertical": [
+        "-",
+        "-",
+        "-",
+        "N1",
+        "N1"
+      ],
+      "SPDA": [
+        "-",
+        "-",
+        "E",
+        "E",
+        "E"
+      ],
+      "extintores": [
+        "E",
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "deteccao": [
+        "N2",
+        "N2",
+        "N2",
+        "N2",
+        "N2"
+      ],
+      "alarme": [
+        "N3",
+        "N3",
+        "E",
+        "E",
+        "E"
+      ],
+      "sinalizacao": [
+        "N4",
+        "N4",
+        "N4",
+        "N4",
+        "N4"
+      ],
+      "acesso_viatura": [
+        "N5",
+        "N5",
+        "N5",
+        "N5",
+        "N5"
+      ]
+    }
+  },
+  "limitesTabela4A": {
+    "area": 1200,
+    "altura": 12
+  },
+  "medidasTabela4AB": [
+    "CMAR",
+    "extintores",
+    "saidas",
+    "iluminacao",
+    "sinalizacao"
+  ],
+  "tiposPorDivisao": {
+    "A-2": [
+      1,
+      2
+    ],
+    "A-3": [
+      1,
+      2
+    ],
+    "B-1": [
+      3
+    ],
+    "B-2": [
+      3
+    ],
+    "C-1": [
+      1,
+      2
+    ],
+    "C-3": [
+      3
+    ],
+    "D-2": [
+      1,
+      2
+    ],
+    "E-1": [
+      1,
+      2
+    ],
+    "E-2": [
+      1,
+      2
+    ],
+    "E-3": [
+      1,
+      2
+    ],
+    "E-4": [
+      1,
+      2
+    ],
+    "E-5": [
+      1,
+      2
+    ],
+    "E-6": [
+      1,
+      2
+    ],
+    "F-2": [
+      1,
+      2
+    ],
+    "F-8": [
+      1,
+      2
+    ],
+    "G-1": [
+      1,
+      2
+    ],
+    "G-2": [
+      1,
+      2
+    ],
+    "G-4": [
+      1,
+      2
+    ],
+    "F-5": [
+      3
+    ],
+    "F-6": [
+      3
+    ],
+    "H-1": [
+      1,
+      2
+    ],
+    "H-2": [
+      1,
+      2
+    ],
+    "H-3": [
+      1,
+      2
+    ],
+    "H-5": [
+      1,
+      2
+    ],
+    "H-6": [
+      1,
+      2
+    ],
+    "I-1": [
+      1,
+      2
+    ],
+    "J-1": [
+      1,
+      2
+    ],
+    "J-2": [
+      1,
+      2
+    ],
+    "H-4": [
+      3
+    ],
+    "F-3": [
+      1,
+      2
+    ],
+    "F-4": [
+      1,
+      2
+    ],
+    "F-9": [
+      3
+    ]
+  },
+  "notasTabelas": {
+    "A": "4A: N1–N6, pp. 14–15; medidas em áreas comuns; RTI considera área total do bloco único (A2, nota 3).",
+    "B": "4B: N1–N11, pp. 16–17; notas não automatizadas permanecem a conferir.",
+    "C": "4C: N1–N12, pp. 18–19; notas não automatizadas permanecem a conferir.",
+    "D": "4D: notas 1–8, pp. PDF 20–21; notas não automatizadas permanecem a conferir.",
+    "E": "4E: notas 1–7, pp. PDF 22–23; nota 6: PSIE para risco médio ou alto; demais notas sinalizadas.",
+    "F-2": "IT 01 Parte I (2019), Tabela 4F.2, pp. PDF 26–27; notas e condições de aplicação a conferir.",
+    "F-5": "IT 01 Parte I (2019), Tabela 4F.5, pp. PDF 32–33; notas e condições de aplicação a conferir.",
+    "F-6": "IT 01 Parte I (2019), Tabela 4F.6, pp. PDF 34–35; notas e condições de aplicação a conferir.",
+    "F-8": "IT 01 Parte I (2019), Tabela 4F.8, pp. PDF 37–38; notas e condições de aplicação a conferir.",
+    "G-1": "IT 01 Parte I (2019), Tabela 4G.1, pp. PDF 41; notas e condições de aplicação a conferir.",
+    "G-2": "IT 01 Parte I (2019), Tabela 4G.1, pp. PDF 41; notas e condições de aplicação a conferir.",
+    "G-4": "IT 01 Parte I (2019), Tabela 4G.3, pp. PDF 43–44; notas e condições de aplicação a conferir.",
+    "H-1": "IT 01 Parte I (2019), Tabela 4H.1, pp. PDF 47–48; notas não automatizadas permanecem a conferir.",
+    "H-2": "IT 01 Parte I (2019), Tabela 4H.2, pp. PDF 49–50; notas não automatizadas permanecem a conferir.",
+    "H-3": "IT 01 Parte I (2019), Tabela 4H.3, pp. PDF 51–52; notas não automatizadas permanecem a conferir.",
+    "H-4": "IT 01 Parte I (2019), Tabela 4H.4, pp. PDF 53–54; notas não automatizadas permanecem a conferir.",
+    "H-5": "IT 01 Parte I (2019), Tabela 4H.5, pp. PDF 55–56; notas não automatizadas permanecem a conferir.",
+    "H-6": "IT 01 Parte I (2019), Tabela 4H.6, pp. PDF 57–58; notas não automatizadas permanecem a conferir.",
+    "I-1": "IT 01 Parte I (2019), Tabela 4I.1, pp. PDF 59–60; notas não automatizadas permanecem a conferir.",
+    "I-2": "IT 01 Parte I (2019), Tabela 4I.2, pp. PDF 61–62; notas não automatizadas permanecem a conferir.",
+    "I-3": "IT 01 Parte I (2019), Tabela 4I.3, pp. PDF 63–64; notas não automatizadas permanecem a conferir.",
+    "J-1": "IT 01 Parte I (2019), Tabela 4J.1, pp. PDF 65–66; notas não automatizadas permanecem a conferir.",
+    "J-2": "IT 01 Parte I (2019), Tabela 4J.2, pp. PDF 67–68; notas não automatizadas permanecem a conferir.",
+    "J-3": "IT 01 Parte I (2019), Tabela 4J.3, pp. PDF 69–70; notas não automatizadas permanecem a conferir.",
+    "J-4": "IT 01 Parte I (2019), Tabela 4J.3, pp. PDF 69–70; notas não automatizadas permanecem a conferir.",
+    "F-1": "IT 01 Parte I (2019), Tabela 4F.1, pp. PDF 24–25; notas específicas e gerais a conferir.",
+    "F-3": "IT 01 Parte I (2019), Tabela 4F.3, pp. PDF 28–29; notas específicas e gerais a conferir.",
+    "F-9": "IT 01 Parte I (2019), Tabela 4F.3, pp. PDF 28–29; notas específicas e gerais a conferir.",
+    "F-4": "IT 01 Parte I (2019), Tabela 4F.4, pp. PDF 30–31; notas específicas e gerais a conferir."
+  },
+  "criterioOperacionalA2": {
+    "areaMaxSemHidrantesM2": 1200,
+    "alturaMaxSemHidrantesM": 12,
+    "fonte": "Critério operacional informado pelo usuário em 11/12/2026, adotado no portal; cabeçalho da Tabela 4A da IT 01 Parte I. Não equivale a uma nova disposição normativa. Ressalvada a nota 3 para térreas."
+  },
+  "tiposPorCarga": {
+    "D-1": {
+      "limiteMJm2": 300,
+      "ate": [
+        1,
+        2
+      ],
+      "acima": [
+        3
+      ]
+    },
+    "D-3": {
+      "limiteMJm2": 300,
+      "ate": [
+        1,
+        2
+      ],
+      "acima": [
+        3
+      ]
+    },
+    "D-4": {
+      "limiteMJm2": 300,
+      "ate": [
+        1,
+        2
+      ],
+      "acima": [
+        3
+      ]
+    },
+    "I-2": {
+      "limiteMJm2": 800,
+      "ate": [
+        3
+      ],
+      "acima": [
+        4
+      ]
+    },
+    "J-3": {
+      "limiteMJm2": 800,
+      "ate": [
+        3
+      ],
+      "acima": [
+        4
+      ]
+    },
+    "F-1": {
+      "limiteMJm2": 300,
+      "ate": [
+        1,
+        2
+      ],
+      "acima": [
+        3
+      ]
+    }
+  },
+  "notasAutomatizadas": {
+    "planoEmergenciaEPequenaPopAcima": 250,
+    "psieERiscos": [
+      "medio",
+      "alto"
+    ],
+    "planoEmergenciaF6PequenaPopAcima": 500,
+    "chuveirosF5PopAcima": 2500,
+    "chuveirosF6PopAcima": 3000,
+    "planoEmergenciaF6PopAcima": 1000
+  },
+  "tabelaPorDivisao": {
+    "F-2": "4F.2",
+    "F-5": "4F.5",
+    "F-6": "4F.6",
+    "F-8": "4F.8",
+    "G-1": "4G.1",
+    "G-2": "4G.1",
+    "G-4": "4G.3",
+    "H-1": "4H.1",
+    "H-2": "4H.2",
+    "H-3": "4H.3",
+    "H-4": "4H.4",
+    "H-5": "4H.5",
+    "H-6": "4H.6",
+    "I-1": "4I.1",
+    "I-2": "4I.2",
+    "I-3": "4I.3",
+    "J-1": "4J.1",
+    "J-2": "4J.2",
+    "J-3": "4J.3",
+    "J-4": "4J.3",
+    "F-1": "4F.1",
+    "F-3": "4F.3",
+    "F-9": "4F.3",
+    "F-4": "4F.4"
+  },
+  "colunaEspecialA2": {
+    "divisoes": [
+      "I-3",
+      "J-4"
+    ],
+    "tipos": [
+      4,
+      4,
+      5,
+      5
+    ],
+    "rtiM3": [
+      32,
+      48,
+      64,
+      96
+    ]
+  },
+  "analisesEspecificas": {
+    "A-1": {
+      "tabela": "4 / 4A",
+      "motivo": "Verifique a exclusão de residência exclusivamente unifamiliar pelo art. 7º, § 1º, I, do Decreto 2.247/2022. Condomínios horizontais e usos compartilhados exigem avaliação própria; não presumir dispensa.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4 / 4A, pp. PDF 13–15 (referência a conferir)."
+    },
+    "F-7": {
+      "tabela": "4F.7",
+      "motivo": "Instalação temporária: avaliar se está em edificação permanente (nota 1), características do evento e Comissão Técnica quando H > 6 m (nota geral b). Não aplicar automaticamente a tabela geral.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4F.7, pp. PDF 36 (referência a conferir)."
+    },
+    "F-10": {
+      "tabela": "4F.9",
+      "motivo": "Exposição permanente: a IT 02 Parte IV traz 2.000 MJ/m² na p. 24 e remete aos Anexos B ou C na p. 55. Determinar a carga aplicável com fundamentação antes de concluir.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4F.9, pp. PDF 39–40 (referência a conferir)."
+    },
+    "G-3": {
+      "tabela": "4G.2",
+      "motivo": "Posto de abastecimento: verificar as características do armazenamento de combustível, riscos específicos e regulamentação aplicável. Não presumir dispensa nem dimensionamento pelo CNAE.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4G.2, pp. PDF 42 (referência a conferir)."
+    },
+    "G-5": {
+      "tabela": "4G.4",
+      "motivo": "Hangar: avaliar abastecimento, riscos específicos e sistema de espuma (nota 2 da Tabela 4G.4). A coluna própria da A2 depende da exigência hidráulica confirmada. Tabela 4, nota geral c: verificar drenagem e vedação de armazenamento de líquidos combustíveis/inflamáveis no interior.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4G.4, pp. PDF 45–46 (referência a conferir)."
+    },
+    "L-1": {
+      "tabela": "4L",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C; medidas conforme legislação específica (Tabela 4L).",
+      "fonte": "IT 01 Parte I (2019), Tabela 4L, pp. PDF 71 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "L-2": {
+      "tabela": "4L",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C; legislação específica e análise por Comissão Técnica (Tabela 4L, nota 2).",
+      "fonte": "IT 01 Parte I (2019), Tabela 4L, pp. PDF 71 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "L-3": {
+      "tabela": "4L",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C; legislação específica e análise por Comissão Técnica (Tabela 4L, nota 2).",
+      "fonte": "IT 01 Parte I (2019), Tabela 4L, pp. PDF 71 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "M-1": {
+      "tabela": "4M.1",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C. Tabela 4M.1 remete à regulamentação de proteção e comunicação em túneis.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4M.1, pp. PDF 72 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "M-2": {
+      "tabela": "4M.1",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C. Conferir regulamentação específica de GLP, inflamáveis e sistema de espuma, conforme Tabela 4M.1.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4M.1, pp. PDF 72 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "M-3": {
+      "tabela": "4M.2",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C. Conferir Tabela 4M.2 e normas específicas; não presumir dispensa por área.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4M.2, pp. PDF 73–74 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "M-4": {
+      "tabela": "4M.1",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C. Conferir uso específico e divergência entre a Tabela 1 e o cabeçalho 4M.1.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4M.1, pp. PDF 72 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "M-5": {
+      "tabela": "4M.1",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C. A Tabela 1 denomina M-5 silos; a Tabela 4M.1 apresenta denominação divergente. Análise específica.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4M.1, pp. PDF 72 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "M-6": {
+      "tabela": "4M.1",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C. Conferir regulamentação de energia e sobreposição das descrições M-3 e M-6.",
+      "fonte": "IT 01 Parte I (2019), Tabela 4M.1, pp. PDF 72 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    },
+    "M-7": {
+      "tabela": "4M.1",
+      "motivo": "IT 02 Parte IV, item 5.2: método determinístico do Anexo C. Pátios descobertos exigem instrução específica (Tabela 4M.1, nota 2).",
+      "fonte": "IT 01 Parte I (2019), Tabela 4M.1, pp. PDF 72 (referência a conferir). IT 02 Parte IV, item 5.2, p. PDF 4 e Anexo C."
+    }
+  },
+  "equivalenciasREN09": {
+    "it02-a-p054-r031": {
+      "atividade": "Lojas de departamento ou centro de compras (shoppings)",
+      "divisao": "C-2/C-3",
+      "ciMJm2": 800,
+      "paginaPDF": 54
+    },
+    "it02-a-p055-r020": {
+      "atividade": "Escolas em geral",
+      "divisao": "E-1/E-2/E-4/E-6",
+      "ciMJm2": 300,
+      "paginaPDF": 55
+    },
+    "it02-a-p055-r033": {
+      "atividade": "Estacionamentos",
+      "divisao": "G-1/G-2",
+      "ciMJm2": 200,
+      "paginaPDF": 55
+    },
+    "it02-a-p055-r039": {
+      "atividade": "Hospitais em geral",
+      "divisao": "H-1/H-3",
+      "ciMJm2": 300,
+      "paginaPDF": 55
+    }
+  },
+  "notasIT01": {
+    "fonte": "IT 01 Parte I (2019), arquivo de referência do projeto; transcrição textual das notas, páginas PDF. Vigência não homologada.",
+    "tabelas": {
+      "4": {
+        "paginaPDF": 13,
+        "especificas": {
+          "1": "Para edificações do Grupo F-6;",
+          "2": "Para população acima de 250 pessoas;",
+          "3": "Para edificações do Grupo F-6 com população acima de 500 pessoas."
+        },
+        "gerais": {
+          "a": "Não serão exigidas as medidas de segurança contra incêndio e emergência para as torres de comunicação onde não haja edificação;",
+          "b": "Para o Grupo M (Especiais) ver tabelas específicas;",
+          "c": "Para a Divisão G-5 (Hangares): prever sistema de drenagem de líquidos nos pisos para bacias de contenção à distância. Não é permitido o armazenamento de líquidos combustíveis ou inflamáveis dentro dos hangares;",
+          "d": "Para o Grupo L(explosivos), atender tabela específica;",
+          "e": "Os subsolos das edificações devem ser compartimentados com PCF P-60 em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4A": {
+        "paginaPDF": 15,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de controle de fumaça somente nos átrios;",
+          "2": "Para áreas comuns;",
+          "3": "Será exigido quando as áreas comuns e cobertas ultrapassarem 1.200m²;",
+          "4": "Somente para altura maior que 80m;",
+          "5": "Somente para condomínios horizontais com raio de ação acima de 300m;",
+          "6": "Recomendado para vias de acesso e faixas de estacionamento. Exigido para portão de acesso ao condomínio."
+        },
+        "gerais": {
+          "a": "A área a ser considerada para a instalação dos sistemas de proteção exigidos serão as áreas comuns das divisões A1, A2 e A3;",
+          "b": "O pavimento superior da unidade duplex e tríplex do último piso da edificação não será computado para a altura da edificação;",
+          "c": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4B": {
+        "paginaPDF": 17,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de chuveiros automáticos;",
+          "2": "Pode ser substituída por sistema de detecção de incêndio e chuveiros automáticos;",
+          "3": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos, exceto para as compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "4": "Para edificações com área de maior pavimento superior a 750m²;",
+          "5": "Os detectores de incêndio devem ser instalados em todos os quartos e locais de concentração de público;",
+          "6": "Para edificações com área total construída superior a 5.000m²;",
+          "7": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "8": "Estão isentos os motéis que não possuam corredores internos de serviço;",
+          "9": "Para as ocupações da divisão B1 (hotéis) além da sinalização básica, devem possuir planta de emergência fotoluminescente nos corredores próximo ao elevador e interior dos quartos;",
+          "10": "Recomendado para vias de acesso e faixas de estacionamento. Exigido para portão de acesso à edificação;",
+          "11": "Somente para altura acima de 60m."
+        },
+        "gerais": {
+          "a": "Os acionadores manuais de alarme de incêndio devem ser instalados nos corredores;",
+          "b": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos;",
+          "c": "Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4C": {
+        "paginaPDF": 19,
+        "especificas": {
+          "1": "Pode ser substituído por sistema de chuveiros automáticos;",
+          "2": "Pode ser substituída por sistema de detecção de incêndio e chuveiros automáticos;",
+          "3": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos, exceto para as compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "4": "Para edificações de divisão C-3 (shopping centers);",
+          "5": "Para edificações de divisão C-2 e C-3 com área total construída de 5.000m²;",
+          "6": "Para edificações de divisão C-2 e C-3 com área total construída de 3.000m²;",
+          "7": "Somente para áreas de depósitos superiores a 750 m²;",
+          "8": "Além da sinalização básica, devem ser instaladas plantas de emergência fotoluminescente no átrio e corredores;",
+          "9": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso ao condomínio;",
+          "10": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência.",
+          "11": "Para edificações de divisão C3 com área total construída acima de 10.000m², além da exigência do plano de emergência, deverá haver simulado com o Corpo de Bombeiros;",
+          "12": "Para as edificações em que houver átrios é exigido controle de fumaça por extração natural através da abertura automática da claraboia, interligada ao sistema de detecção."
+        },
+        "gerais": {
+          "a": "As instalações elétricas e o SPDA devem estar em conformidade com as normas técnicas oficiais;",
+          "b": "Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4D": {
+        "paginaPDF": 21,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de chuveiros automáticos;",
+          "2": "Pode ser substituída por sistema de detecção de incêndio e chuveiros automáticos;",
+          "3": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos, exceto para as compartimentações das fachadas e dutos de instalações;",
+          "4": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "5": "Além da sinalização básica devem ser instaladas plantas de emergência fotoluminescente próximos aos elevadores;",
+          "6": "Recomendado para vias de acesso e faixas de estacionamento. Exigido para portão de acesso à edificação;",
+          "7": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "8": "Para altura maior que 60m."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4E": {
+        "paginaPDF": 23,
+        "especificas": {
+          "1": "Será considerada para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos, exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "3": "Além da sinalização básica devem ser instaladas plantas de emergência fotoluminescente nos corredores.",
+          "4": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação;",
+          "5": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "6": "Para edificações de risco médio ou alto;",
+          "7": "Acima de 60m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4F.1": {
+        "paginaPDF": 25,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de chuveiros automáticos quando houver abertura entre pavimentos, exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "É recomendável emprego de sistemas de extintores por gases inertes;",
+          "3": "É recomendável emprego de sistemas automáticos de supressão por gases nos compartimentos onde houver acervos históricos;",
+          "4": "Recomenda-se que o detector instalado seja de alta sensibilidade à fumaça;",
+          "5": "Além da sinalização básica, devem ser instaladas plantas de emergência fotoluminescente nos corredores.",
+          "6": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação;",
+          "7": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "8": "Deverá haver simulado com o Corpo de Bombeiros Militar;",
+          "9": "Acima de 60m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4F.2": {
+        "paginaPDF": 27,
+        "especificas": {
+          "1": "Será considerada para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Pode ser substituída por sistema de chuveiros automáticos quando houver abertura entre pavimentos, exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "3": "Além da sinalização básica, devem ser instaladas plantas de emergência fotoluminescente nos corredores.",
+          "4": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação;",
+          "5": "Somente para edificações de risco alto;",
+          "6": "Acima de 60m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4F.3": {
+        "paginaPDF": 29,
+        "especificas": {
+          "1": "A compartimentação vertical será considerada para as escadas de emergência, fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "3": "Devem ser instaladas plantas de emergência fotoluminescente nos corredores;",
+          "4": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação;",
+          "5": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "6": "Para população acima de 10.000 pessoas."
+        },
+        "gerais": {
+          "a": "A área a ser considerada para definição de exigências é a área total da edificação podendo ser subdividida se os riscos forem isolados."
+        }
+      },
+      "4F.4": {
+        "paginaPDF": 31,
+        "especificas": {
+          "1": "A compartimentação vertical será considerada para as escadas de emergência, fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Para os locais onde haja carga de incêndio como depósitos, escritórios, cozinhas, pisos técnicos, casa de máquinas etc;",
+          "3": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "4": "Devem ser instaladas plantas de emergência fotoluminescente nos corredores;",
+          "5": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "A área a ser considerada para definição de exigências é a área total da edificação podendo ser subdividida se os riscos forem isolados."
+        }
+      },
+      "4F.5": {
+        "paginaPDF": 33,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de detecção de incêndio e chuveiros automáticos;",
+          "2": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos; exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "3": "Para população acima de 2.500 pessoas.",
+          "4": "Devem ser instalados em locais onde haja carga de incêndio como depósitos, escritórios, cozinha, pisos técnicos, casa de máquinas etc, e nos locais de reunião onde houver teto ou forro falso;",
+          "5": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "6": "Devem ser instaladas plantas de emergência fotoluminescente nos corredores;",
+          "7": "Exigido para o portão de acesso à edificação;",
+          "8": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "9": "Para edificações de risco alto;",
+          "10": "Acima de 60m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "Nos locais de concentração de público, antes do início de cada evento, é obrigatória a explanação ao público, através de chamada oral ou vídeo de curta metragem, a localização das saídas de emergência, bem como dos sistemas de segurança contra incêndio existentes no local;",
+          "c": "As edificações que possuam projeto de segurança contra incêndio e emergências apenas aprovado ou que já possuam certificado de licenciamento deverão se adequar às exigências de Controle Materiais de Acabamento e Revestimento."
+        }
+      },
+      "4F.6": {
+        "paginaPDF": 35,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos;",
+          "2": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos, exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "3": "Com população acima de 3.000 pessoas;",
+          "4": "Para os locais onde haja carga de incêndio como depósitos, escritórios, cozinhas, pisos técnicos, casa de máquinas etc. e nos locais de reunião onde houver teto ou forro falso com revestimento combustível;",
+          "5": "Se as rotas de saída horizontais ultrapassarem 20m;",
+          "6": "Deve haver densidade de intensidade luminosa ao nível do chão não menos que 20 lux;",
+          "7": "Para ambientes fechados, além da sinalização básica, deve haver complementação de sinais indicativos fotoluminescentes de emergência em nível do solo nas rotas de saída;",
+          "8": "Recomendado para vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação;",
+          "9": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "10": "Com simulado para população acima de 5.000 pessoas;",
+          "11": "Para população acima de 1.000 pessoas;",
+          "12": "Pode ser substituído por sistema de chuveiros automáticos de resposta rápida com reserva de incêndio para 30 minutos."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "Nos locais de concentração de público, antes do início de cada evento, é obrigatória a explanação ao público, através de chamada oral ou vídeo de curta metragem, a localização das saídas de emergência, bem como dos sistemas de segurança contra incêndio existentes no local."
+        }
+      },
+      "4F.7": {
+        "paginaPDF": 36,
+        "especificas": {
+          "1": "Somente para instalações temporárias em edificações permanentes;",
+          "2": "Exigido para o portão de acesso à edificação;",
+          "3": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "4": "Para população acima 1.000 pessoas e específico para o evento."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "A Divisão F-7 com altura superior a 6m será submetida à Comissão Técnica para definição das medidas de segurança contra incêndio;",
+          "c": "Nos locais de concentração de público, antes do início de cada evento, é obrigatória a explanação ao público, através de chamada oral ou vídeo de curta metragem, a localização das saídas de emergência, bem como dos sistemas de segurança contra incêndio existentes no local."
+        }
+      },
+      "4F.8": {
+        "paginaPDF": 38,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de detecção de incêndio e chuveiros automáticos;",
+          "2": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos, exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "3": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "4": "Devem ser instaladas plantas de emergência fotoluminescente nos corredores;",
+          "5": "Exigido para o portão de acesso à edificação;",
+          "6": "Para edificações de risco alto;",
+          "7": "Para edificação acima de 60m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "Nos locais de concentração de público, antes do início de cada evento, é obrigatória a explanação ao público, através de chamada oral ou vídeo de curta metragem, a localização das saídas de emergência, bem como dos sistemas de segurança contra incêndio existentes no local;",
+          "c": "As edificações que possuam projeto de segurança contra incêndio e emergências apenas aprovado ou que já possuam certificado de licenciamento deverão se adequar às exigências de Controle Materiais de Acabamento e Revestimento."
+        }
+      },
+      "4F.9": {
+        "paginaPDF": 40,
+        "especificas": {
+          "1": "Pode ser substituído por sistema de chuveiros automáticos;",
+          "2": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos, exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "3": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "4": "Exigido para o portão de acesso à edificação;",
+          "5": "Para população acima 1.000 pessoas e específico para o evento;",
+          "6": "Acima de 60m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "Nos locais de concentração de público, antes do início de cada evento, é obrigatória a explanação ao público, através de chamada oral ou vídeo de curta metragem, a localização das saídas de emergência, bem como dos sistemas de segurança contra incêndio existentes no local."
+        }
+      },
+      "4G.1": {
+        "paginaPDF": 41,
+        "especificas": {
+          "1": "Será considerada para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Deve haver pelo menos um acionador manual por pavimento a no máximo 5m da saída de emergência;",
+          "3": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4G.2": {
+        "paginaPDF": 42,
+        "especificas": {
+          "1": "Será considerada para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Deve haver pelo menos um acionador manual por pavimento a no máximo 5m da saída de emergência;",
+          "3": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4G.3": {
+        "paginaPDF": 44,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de chuveiros automáticos;",
+          "2": "Será considerada para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "3": "Deve haver pelo menos um acionador manual por pavimento a no máximo 5m da saída de emergência;",
+          "4": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4G.4": {
+        "paginaPDF": 46,
+        "especificas": {
+          "1": "Prever extintores portáteis e extintores sobre rodas, conforme regras da parte I da Instrução Técnica 03;",
+          "2": "Não exigido entre 750 m² e 2.000 m². Para áreas entre 2.000 m² e 5.000 m², o sistema de espuma pode ser manual. Para áreas superiores a 5.000 m², o sistema de espuma deve ser fixo por meio de chuveiros, tipo dilúvio, podendo ser setorizado; quando automatizado, deve-se interligar ao sistema de detecção automática de incêndio;",
+          "3": "Somente para áreas superiores a 5.000m²;",
+          "4": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "Deve haver sistema de drenagem de líquidos nos pisos dos hangares para bacias de contenção à distância;",
+          "c": "Não é permitido o armazenamento de líquidos combustíveis ou inflamáveis dentro dos hangares."
+        }
+      },
+      "4H.1": {
+        "paginaPDF": 48,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos; exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Se as rotas de saídas ultrapassarem 20m;",
+          "3": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4H.2": {
+        "paginaPDF": 50,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e chuveiros automáticos; exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Os detectores serão obrigatórios em todos os quartos;",
+          "3": "Se as rotas de saídas ultrapassarem 20m;",
+          "4": "Recomendado para as vias de acesso e faixas de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4H.3": {
+        "paginaPDF": 52,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de controle de fumaça, detecção de incêndio e sistemas de chuveiros automáticos, exceto para as escadas de emergência, compartimentações das fachadas e selagens dos shafts e dutos de instalações;",
+          "2": "Os detectores deverão ser instalados em todos os quartos;",
+          "3": "Se as rotas horizontais ultrapassarem 20m;",
+          "4": "Além da sinalização básica deve haver complementação de sinais indicativos fotoluminescentes de emergência em nível do solo nas rotas de saída;",
+          "5": "Para edificações com área total construída acima de 10.000m² além da exigência do plano de emergência deverá haver simulado com o Corpo de Bombeiros;",
+          "6": "Acima de 60m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4H.4": {
+        "paginaPDF": 54,
+        "especificas": {
+          "1": "A compartimentação vertical será considerada para as escadas de emergência, fachadas e selagens dos shafts e dutos de instalação;",
+          "2": "Acima de 60mde altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4H.5": {
+        "paginaPDF": 56,
+        "especificas": {
+          "1": "Para as casas de detenção, penitenciárias, presídios etc., não é exigido detecção automática de incêndio. Para os hospitais psiquiátricos e assemelhados, é exigido detecção em todos os quartos;",
+          "2": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação;",
+          "3": "Acima de 60 m de altura."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4H.6": {
+        "paginaPDF": 58,
+        "especificas": {
+          "1": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4I.1": {
+        "paginaPDF": 60,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de chuveiros automático;",
+          "2": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "3": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação;",
+          "4": "Quando a edificação possuir área superior a 2.000m²."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4I.2": {
+        "paginaPDF": 62,
+        "especificas": {
+          "1": "Poderá ser substituída por sistema de chuveiros automático e detecção de incêndio;",
+          "2": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "3": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação;",
+          "4": "Quando a edificação possuir área superior a 2.000m²."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4I.3": {
+        "paginaPDF": 64,
+        "especificas": {
+          "1": "Poderá ser substituída por sistema de chuveiros automáticos e detecção;",
+          "2": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação;",
+          "3": "Consultar dimensionamento e aplicação de brigadista profissional na Parte II – Brigada de Incêndio Particular da IT 08 – Gerenciamento de Risco e Emergência;",
+          "4": "Para edificações com área total construída acima de 5.000m² além da exigência do plano de emergência deverá haver simulado com o Corpo de Bombeiros."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4J.1": {
+        "paginaPDF": 66,
+        "especificas": {
+          "1": "A compartimentação vertical será considerada para as escadas de emergência, fachadas e selagens dos shafts e dutos de instalação;",
+          "2": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5."
+        }
+      },
+      "4J.2": {
+        "paginaPDF": 68,
+        "especificas": {
+          "1": "Poderá ser substituída por sistema de chuveiros automáticos;",
+          "2": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação;",
+          "3": "Para áreas superiores a 2.500m²."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "Em qualquer tipo de ocupação, sempre que houver depósito de materiais combustíveis (J-2, J-3 e J-4) dispostos em áreas descobertas, será exigido nestes locais: b.1: Proteção por sistema de hidrantes e brigada de incêndio para áreas delimitadas de depósito superiores a 2.500 m2; b.2: Proteção por extintores, podendo estes ficarem agrupados em abrigos nas extremidades do terreno, com percurso máximo de 50 m; b.3: Recuos e afastamentos das divisas do lote (terreno): limite do passeio público de 3,0 m; limite das divisas laterais e dos fundos de 2,0 m; limite de bombas de combustíveis, equipamentos e máquinas que produzam calor e outras fontes de ignição de 3,0 m. b.4: O depósito deverá estar disposto em lotes máximos de 20 m de comprimento e largura, separados por corredores entre os lotes com largura mínima de 1,5 m."
+        }
+      },
+      "4J.3": {
+        "paginaPDF": 70,
+        "especificas": {
+          "1": "Pode ser substituída por sistema de chuveiros automáticos;",
+          "2": "Se altura de empilhamento ultrapassar 10m;",
+          "3": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação;",
+          "4": "Para ocupação J3 com área superior a 2.000m². Exigido para ocupação J4."
+        },
+        "gerais": {
+          "a": "Os subsolos das edificações devem ser compartimentados em relação aos demais pisos contíguos. Para subsolos ocupados ver Tabela 5;",
+          "b": "Em qualquer tipo de ocupação, sempre que houver depósito de materiais combustíveis (J-2, J-3 e J-4) dispostos em áreas descobertas, será exigido nestes locais: b.1: Proteção por sistema de hidrantes e brigada de incêndio para áreas delimitadas de depósito superiores a 2.500 m2; b.2: Proteção por extintores, podendo estes ficarem agrupados em abrigos nas extremidades do terreno, com percurso máximo de 50 m; b.3: Recuos e afastamentos das divisas do lote (terreno): limite do passeio público de 3,0 m; limite das divisas laterais e dos fundos de 2,0 m; limite de bombas de combustíveis, equipamentos e máquinas que produzam calor e outras fontes de ignição de 3,0 m; b.4: O depósito deverá estar disposto em lotes máximos de 20m de comprimento e largura, separados por corredores entre os lotes com largura mínima de 1,5m."
+        }
+      },
+      "4L": {
+        "paginaPDF": 71,
+        "especificas": {
+          "1": "As medidas de segurança contra incêndio e emergências das divisões L1,L2 e L3 serão estabelecidas conforme legislação específica;",
+          "2": "As divisões L2 e L3 serão analisadas por comissão técnica."
+        },
+        "gerais": {
+          "a": "Observar os critérios da Regulamentação Técnica específica;",
+          "b": "Observar ainda as exigências para os riscos específicos das respectivas Regulamentações Técnicas;",
+          "c": "Os pavimentos ocupados devem possuir aberturas para o exterior (por exemplo: janelas, painéis de vidro etc.) ou controle de fumaça, dimensionados conforme disposto em regulamentação específica."
+        }
+      },
+      "4M.2": {
+        "paginaPDF": 74,
+        "especificas": {
+          "1": "Poderá ser substituído por sistema de gases, através de supressão total do ambiente;",
+          "2": "Se as rotas de saídas horizontais ultrapassarem 20m;",
+          "3": "Recomendado para vias de estacionamento. Exigido para o portão de acesso à edificação."
+        },
+        "gerais": {
+          "a": "Outras medidas de segurança podem ser exigidas conforme o estipulado em normas específicas."
+        }
+      },
+      "5": {
+        "paginaPDF": 77,
+        "especificas": {
+          "1": "As paredes dos compartimentos devem ser construídas com TRRF igual ao da edificação e de no mínimo 60 minutos;",
+          "2": "Pode ser interligado à rede de hidrantes pressurizada, utilizando-se da bomba e da reserva de incêndio dimensionada para o sistema de hidrantes;",
+          "3": "Pode ser interligado à rede de hidrantes pressurizada, utilizando-se da reserva de incêndio dimensionada para o sistema de hidrantes, entretanto a bomba de incêndio deve ser dimensionada considerando o funcionamento simultâneo de seis bicos e um hidrante. Havendo chuveiros automáticos instalados no edifício, não há necessidade de trocar os bicos de projeto por bicos de resposta rápida;",
+          "4": "Controle de fumaça nos ambientes ocupados, com as regras prescritas da edificação sem janelas;",
+          "5": "Somente depósitos situados em edificações residenciais;",
+          "6": "Se a rota de fuga estiver fora do ambiente ocupado, as proteções exigidas nessa tabela devem ser previstas em todo subsolo."
+        },
+        "gerais": {
+          "a": "Ocupações permitidas nos subsolos (qualquer nível) sem necessidade de medidas adicionais: estacionamento de veículos, lavagem de autos, vestiários até 100 m², banheiros, áreas técnicas sem aproveitamento para quaisquer atividades ou permanência de pessoas (elétrica, telefonia, lógica, motogerador) e assemelhados;",
+          "b": "Medidas adicionais são aquelas complementares às exigências prescritas ao edifício;",
+          "c": "Para área total ocupada de até 500 m², se houver compartimentação de acordo com norma técnica específica, entre os ambientes, as exigências desta tabela podem ser consideradas individualmente para cada compartimento;",
+          "d": "O sistema de controle de fumaça será considerado para os ambientes ocupados.",
+          "e": "Para estações metroferroviárias não se aplica esta Tabela, devendo ser consultada a Tabela 4F.4."
+        }
+      },
+      "4M.1": {
+        "paginaPDF": 72,
+        "especificas": {},
+        "gerais": {
+          "M-1": "1. Para definição das medidas de segurança é necessário consultar as seguintes normas, levando-se em consideração todas as suas atualizações e outras que vierem substituí-las:  NBR 15.661 - Proteção contra incêndio em túneis;  NBR 15.981 - Sistemas de proteção contra incêndio em túneis – Sistemas de sinalização e de comunicação de emergência em túneis.",
+          "M-2": "1. Para definição das medidas de segurança das áreas de risco que abriguem tanques, cilindros ou produtos acondicionados, GLP ou GN será necessário consultar as seguintes normas, levando-se em consideração todas as suas atualizações e outras que vierem substituí-las, bem como demais documentos por elas citados: a) Parte II - Gás Liquefeito de Petróleo: armazenamento, comercialização e utilização da IT 12 - Instruções Técnicas Específicas; b) Parte V – Sistema de Proteção por Espuma da IT 03 – Controle de Crescimento e Supressão de Incêndio; c) NBR 17.505 – Armazenamento de líquidos inflamáveis e combustíveis (todas as partes); 2. Quando houver a previsão de sistema hidráulico por parte das normas supracitadas, será obrigatória a medida de segurança “Alarme de Incêndio”, “Brigada de Incêndio” e “Acesso de Viaturas”.",
+          "M-4/M-5/M-6/M-7": "1. As medidas de segurança contra incêndio e pânico para as edificações localizadas no interior de terra selvagem, propriedades em transformação, processamento de lixo e pátio de containers serão as exigidas para o uso específico. Ex.: administração (D-1), refeitório (F-8), depósito (J1); 2. Os pátios de contêineres descobertos devem atender à Instrução Técnica específica; 3. As edificações envolvidas em processamento industrial de lixo deverão ter as medidas de segurança definidas para ocupação I-2."
+        }
+      }
+    },
+    "regras": {
+      "4B|controle_fumaca|N11": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4D|controle_fumaca|N8": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4E|controle_fumaca|N7": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4F.1|controle_fumaca|N9": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4F.2|controle_fumaca|N6": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4F.5|controle_fumaca|N10": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4F.8|controle_fumaca|N7": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4H.3|controle_fumaca|N6": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4H.4|controle_fumaca|N2": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4H.5|controle_fumaca|N3": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 60
+      },
+      "4A|deteccao|N4": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 80
+      },
+      "4A|PSIE|N4": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 80
+      },
+      "4A|plano_emergencia|N4": {
+        "modo": "acima",
+        "campo": "alturaM",
+        "limite": 80
+      },
+      "4B|alarme|N6": {
+        "modo": "acima",
+        "campo": "areaM2",
+        "limite": 5000
+      },
+      "4C|CMAR|N4": {
+        "modo": "divisao",
+        "divisoes": [
+          "C-3"
+        ]
+      },
+      "4C|chuveiros|N5": {
+        "modo": "limite_comercial",
+        "limite": 5000,
+        "divisoes": [
+          "C-2",
+          "C-3"
+        ]
+      },
+      "4C|alarme|N5": {
+        "modo": "limite_comercial",
+        "limite": 5000,
+        "divisoes": [
+          "C-2",
+          "C-3"
+        ]
+      },
+      "4C|chuveiros|N6": {
+        "modo": "limite_comercial",
+        "limite": 3000,
+        "divisoes": [
+          "C-2",
+          "C-3"
+        ]
+      },
+      "4C|alarme|N6": {
+        "modo": "limite_comercial",
+        "limite": 3000,
+        "divisoes": [
+          "C-2",
+          "C-3"
+        ]
+      },
+      "4A|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4A|CMAR|N2": {
+        "modo": "base"
+      },
+      "4B|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4B|compartimentacao_horizontal|N2": {
+        "modo": "base"
+      },
+      "4B|compartimentacao_vertical|N3": {
+        "modo": "base"
+      },
+      "4B|deteccao|N5": {
+        "modo": "base"
+      },
+      "4B|sinalizacao|N9": {
+        "modo": "base"
+      },
+      "4C|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4C|compartimentacao_horizontal|N2": {
+        "modo": "base"
+      },
+      "4C|compartimentacao_vertical|N3": {
+        "modo": "base"
+      },
+      "4C|sinalizacao|N8": {
+        "modo": "base"
+      },
+      "4C|plano_emergencia|N11": {
+        "modo": "base"
+      },
+      "4D|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4D|compartimentacao_horizontal|N2": {
+        "modo": "base"
+      },
+      "4D|compartimentacao_vertical|N3": {
+        "modo": "base"
+      },
+      "4D|sinalizacao|N5": {
+        "modo": "base"
+      },
+      "4E|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4E|compartimentacao_vertical|N2": {
+        "modo": "base"
+      },
+      "4E|sinalizacao|N3": {
+        "modo": "base"
+      },
+      "4F.1|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4F.1|extintores|N2": {
+        "modo": "base"
+      },
+      "4F.1|deteccao|N4": {
+        "modo": "base"
+      },
+      "4F.1|sinalizacao|N5": {
+        "modo": "base"
+      },
+      "4F.1|plano_emergencia|N8": {
+        "modo": "base"
+      },
+      "4F.2|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4F.2|compartimentacao_vertical|N2": {
+        "modo": "base"
+      },
+      "4F.2|sinalizacao|N3": {
+        "modo": "base"
+      },
+      "4F.3|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4F.3|sinalizacao|N3": {
+        "modo": "base"
+      },
+      "4F.4|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4F.4|sinalizacao|N4": {
+        "modo": "base"
+      },
+      "4F.5|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4F.5|compartimentacao_vertical|N2": {
+        "modo": "base"
+      },
+      "4F.5|sinalizacao|N6": {
+        "modo": "base"
+      },
+      "4F.6|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4F.6|compartimentacao_vertical|N2": {
+        "modo": "base"
+      },
+      "4F.6|iluminacao|N6": {
+        "modo": "base"
+      },
+      "4F.6|sinalizacao|N7": {
+        "modo": "base"
+      },
+      "4F.8|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4F.8|compartimentacao_vertical|N2": {
+        "modo": "base"
+      },
+      "4F.8|sinalizacao|N4": {
+        "modo": "base"
+      },
+      "4G.1|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4G.1|alarme|N2": {
+        "modo": "base"
+      },
+      "4G.3|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4G.3|compartimentacao_vertical|N2": {
+        "modo": "base"
+      },
+      "4G.3|alarme|N3": {
+        "modo": "base"
+      },
+      "4H.1|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4H.2|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4H.2|deteccao|N2": {
+        "modo": "base"
+      },
+      "4H.3|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4H.3|deteccao|N2": {
+        "modo": "base"
+      },
+      "4H.3|sinalizacao|N4": {
+        "modo": "base"
+      },
+      "4H.4|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4I.1|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4I.2|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4I.3|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4J.1|compartimentacao_vertical|N1": {
+        "modo": "base"
+      },
+      "4J.2|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4J.3|compartimentacao_horizontal|N1": {
+        "modo": "base"
+      },
+      "4F.1|supressao|N3": {
+        "modo": "recomendacao"
+      }
+    }
+  }
+}

@@ -1,0 +1,2883 @@
+{
+  "versao": "0.17.15",
+  "configuracoes": [
+    {
+      "id": "bpi-bc92-s1c-0.75-119",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-92 S 1C",
+      "potenciaCv": 0.75,
+      "rotorMm": 119,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 26,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 8,
+          "qM3h": 13.4
+        },
+        {
+          "hMca": 10,
+          "qM3h": 12.4
+        },
+        {
+          "hMca": 12,
+          "qM3h": 11.3
+        },
+        {
+          "hMca": 14,
+          "qM3h": 10.1
+        },
+        {
+          "hMca": 16,
+          "qM3h": 8.9
+        },
+        {
+          "hMca": 18,
+          "qM3h": 7.5
+        },
+        {
+          "hMca": 20,
+          "qM3h": 6
+        },
+        {
+          "hMca": 22,
+          "qM3h": 4.2
+        },
+        {
+          "hMca": 24,
+          "qM3h": 2.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc92-s1c-1-132",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-92 S 1C",
+      "potenciaCv": 1,
+      "rotorMm": 132,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 32,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 14.1
+        },
+        {
+          "hMca": 12,
+          "qM3h": 13.3
+        },
+        {
+          "hMca": 14,
+          "qM3h": 12.5
+        },
+        {
+          "hMca": 16,
+          "qM3h": 11.6
+        },
+        {
+          "hMca": 18,
+          "qM3h": 10.7
+        },
+        {
+          "hMca": 20,
+          "qM3h": 9.7
+        },
+        {
+          "hMca": 22,
+          "qM3h": 8.6
+        },
+        {
+          "hMca": 24,
+          "qM3h": 7.4
+        },
+        {
+          "hMca": 26,
+          "qM3h": 6
+        },
+        {
+          "hMca": 28,
+          "qM3h": 4.3
+        },
+        {
+          "hMca": 30,
+          "qM3h": 2
+        }
+      ],
+      "alturasSobrecargaMca": [
+        8
+      ],
+      "alturasSemDadosMca": [
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc92-s1c-1.5-142",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-92 S 1C",
+      "potenciaCv": 1.5,
+      "rotorMm": 142,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 36,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 14.6
+        },
+        {
+          "hMca": 12,
+          "qM3h": 14
+        },
+        {
+          "hMca": 14,
+          "qM3h": 13.3
+        },
+        {
+          "hMca": 16,
+          "qM3h": 12.6
+        },
+        {
+          "hMca": 18,
+          "qM3h": 11.9
+        },
+        {
+          "hMca": 20,
+          "qM3h": 11.1
+        },
+        {
+          "hMca": 22,
+          "qM3h": 10.3
+        },
+        {
+          "hMca": 24,
+          "qM3h": 9.4
+        },
+        {
+          "hMca": 26,
+          "qM3h": 8.4
+        },
+        {
+          "hMca": 28,
+          "qM3h": 7.3
+        },
+        {
+          "hMca": 30,
+          "qM3h": 6
+        },
+        {
+          "hMca": 32,
+          "qM3h": 4.4
+        },
+        {
+          "hMca": 34,
+          "qM3h": 2.2
+        }
+      ],
+      "alturasSobrecargaMca": [
+        8
+      ],
+      "alturasSemDadosMca": [
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc92-s1c-2-158",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-92 S 1C",
+      "potenciaCv": 2,
+      "rotorMm": 158,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 44,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 15.3
+        },
+        {
+          "hMca": 14,
+          "qM3h": 14.8
+        },
+        {
+          "hMca": 16,
+          "qM3h": 14.3
+        },
+        {
+          "hMca": 18,
+          "qM3h": 13.8
+        },
+        {
+          "hMca": 20,
+          "qM3h": 13.2
+        },
+        {
+          "hMca": 22,
+          "qM3h": 12.7
+        },
+        {
+          "hMca": 24,
+          "qM3h": 12
+        },
+        {
+          "hMca": 26,
+          "qM3h": 11.4
+        },
+        {
+          "hMca": 28,
+          "qM3h": 10.7
+        },
+        {
+          "hMca": 30,
+          "qM3h": 10
+        },
+        {
+          "hMca": 32,
+          "qM3h": 9.2
+        },
+        {
+          "hMca": 34,
+          "qM3h": 8.4
+        },
+        {
+          "hMca": 36,
+          "qM3h": 7.4
+        },
+        {
+          "hMca": 38,
+          "qM3h": 6.3
+        },
+        {
+          "hMca": 40,
+          "qM3h": 5
+        },
+        {
+          "hMca": 42,
+          "qM3h": 3.1
+        }
+      ],
+      "alturasSobrecargaMca": [
+        8,
+        10
+      ],
+      "alturasSemDadosMca": [
+        44,
+        46
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc92-s1c-3-159",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-92 S 1C",
+      "potenciaCv": 3,
+      "rotorMm": 159,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 47,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 18.1
+        },
+        {
+          "hMca": 14,
+          "qM3h": 17.7
+        },
+        {
+          "hMca": 16,
+          "qM3h": 17.3
+        },
+        {
+          "hMca": 18,
+          "qM3h": 16.8
+        },
+        {
+          "hMca": 20,
+          "qM3h": 16.4
+        },
+        {
+          "hMca": 22,
+          "qM3h": 15.9
+        },
+        {
+          "hMca": 24,
+          "qM3h": 15.4
+        },
+        {
+          "hMca": 26,
+          "qM3h": 14.8
+        },
+        {
+          "hMca": 28,
+          "qM3h": 14.2
+        },
+        {
+          "hMca": 30,
+          "qM3h": 13.5
+        },
+        {
+          "hMca": 32,
+          "qM3h": 12.8
+        },
+        {
+          "hMca": 34,
+          "qM3h": 12
+        },
+        {
+          "hMca": 36,
+          "qM3h": 11.1
+        },
+        {
+          "hMca": 38,
+          "qM3h": 10
+        },
+        {
+          "hMca": 40,
+          "qM3h": 8.7
+        },
+        {
+          "hMca": 42,
+          "qM3h": 7.1
+        },
+        {
+          "hMca": 44,
+          "qM3h": 4.8
+        },
+        {
+          "hMca": 46,
+          "qM3h": 1.7
+        }
+      ],
+      "alturasSobrecargaMca": [
+        8,
+        10
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi92-st-1-94",
+      "fabricante": "Schneider",
+      "modelo": "BPI-92 S/T R 2 1/2",
+      "potenciaCv": 1,
+      "rotorMm": 94,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 15,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 2,
+          "qM3h": 28.7
+        },
+        {
+          "hMca": 3,
+          "qM3h": 27.4
+        },
+        {
+          "hMca": 4,
+          "qM3h": 26.1
+        },
+        {
+          "hMca": 5,
+          "qM3h": 24.8
+        },
+        {
+          "hMca": 6,
+          "qM3h": 23.3
+        },
+        {
+          "hMca": 7,
+          "qM3h": 21.8
+        },
+        {
+          "hMca": 8,
+          "qM3h": 20.2
+        },
+        {
+          "hMca": 9,
+          "qM3h": 18.5
+        },
+        {
+          "hMca": 10,
+          "qM3h": 16.6
+        },
+        {
+          "hMca": 11,
+          "qM3h": 14.5
+        },
+        {
+          "hMca": 12,
+          "qM3h": 12.2
+        },
+        {
+          "hMca": 13,
+          "qM3h": 9.6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        24,
+        26
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi92-st-1.5-105",
+      "fabricante": "Schneider",
+      "modelo": "BPI-92 S/T R 2 1/2",
+      "potenciaCv": 1.5,
+      "rotorMm": 105,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 19,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 3,
+          "qM3h": 31.6
+        },
+        {
+          "hMca": 4,
+          "qM3h": 30.5
+        },
+        {
+          "hMca": 5,
+          "qM3h": 29.4
+        },
+        {
+          "hMca": 6,
+          "qM3h": 28.3
+        },
+        {
+          "hMca": 7,
+          "qM3h": 27.1
+        },
+        {
+          "hMca": 8,
+          "qM3h": 25.9
+        },
+        {
+          "hMca": 9,
+          "qM3h": 24.6
+        },
+        {
+          "hMca": 10,
+          "qM3h": 23.3
+        },
+        {
+          "hMca": 11,
+          "qM3h": 21.9
+        },
+        {
+          "hMca": 12,
+          "qM3h": 20.4
+        },
+        {
+          "hMca": 13,
+          "qM3h": 18.8
+        },
+        {
+          "hMca": 14,
+          "qM3h": 17.1
+        },
+        {
+          "hMca": 15,
+          "qM3h": 15.3
+        },
+        {
+          "hMca": 16,
+          "qM3h": 13.3
+        },
+        {
+          "hMca": 17,
+          "qM3h": 11
+        },
+        {
+          "hMca": 18,
+          "qM3h": 8.4
+        }
+      ],
+      "alturasSobrecargaMca": [
+        2
+      ],
+      "alturasSemDadosMca": [
+        19,
+        20,
+        22,
+        24,
+        26
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi92-st-2-115",
+      "fabricante": "Schneider",
+      "modelo": "BPI-92 S/T R 2 1/2",
+      "potenciaCv": 2,
+      "rotorMm": 115,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 23,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 4,
+          "qM3h": 34.5
+        },
+        {
+          "hMca": 5,
+          "qM3h": 33.6
+        },
+        {
+          "hMca": 6,
+          "qM3h": 32.6
+        },
+        {
+          "hMca": 7,
+          "qM3h": 31.5
+        },
+        {
+          "hMca": 8,
+          "qM3h": 30.5
+        },
+        {
+          "hMca": 9,
+          "qM3h": 29.4
+        },
+        {
+          "hMca": 10,
+          "qM3h": 28.2
+        },
+        {
+          "hMca": 11,
+          "qM3h": 27.1
+        },
+        {
+          "hMca": 12,
+          "qM3h": 25.9
+        },
+        {
+          "hMca": 13,
+          "qM3h": 24.6
+        },
+        {
+          "hMca": 14,
+          "qM3h": 23.3
+        },
+        {
+          "hMca": 15,
+          "qM3h": 21.9
+        },
+        {
+          "hMca": 16,
+          "qM3h": 20.5
+        },
+        {
+          "hMca": 17,
+          "qM3h": 18.9
+        },
+        {
+          "hMca": 18,
+          "qM3h": 17.3
+        },
+        {
+          "hMca": 19,
+          "qM3h": 15.5
+        },
+        {
+          "hMca": 20,
+          "qM3h": 13.5
+        },
+        {
+          "hMca": 22,
+          "qM3h": 8.9
+        }
+      ],
+      "alturasSobrecargaMca": [
+        2,
+        3
+      ],
+      "alturasSemDadosMca": [
+        24,
+        26
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi92-st-3-127",
+      "fabricante": "Schneider",
+      "modelo": "BPI-92 S/T R 2 1/2",
+      "potenciaCv": 3,
+      "rotorMm": 127,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 28,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 58,
+        "paginaPdf": 58,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 6,
+          "qM3h": 36.8
+        },
+        {
+          "hMca": 7,
+          "qM3h": 35.9
+        },
+        {
+          "hMca": 8,
+          "qM3h": 35
+        },
+        {
+          "hMca": 9,
+          "qM3h": 34
+        },
+        {
+          "hMca": 10,
+          "qM3h": 33
+        },
+        {
+          "hMca": 11,
+          "qM3h": 32
+        },
+        {
+          "hMca": 12,
+          "qM3h": 31
+        },
+        {
+          "hMca": 13,
+          "qM3h": 30
+        },
+        {
+          "hMca": 14,
+          "qM3h": 28.9
+        },
+        {
+          "hMca": 15,
+          "qM3h": 27.7
+        },
+        {
+          "hMca": 16,
+          "qM3h": 26.6
+        },
+        {
+          "hMca": 17,
+          "qM3h": 25.4
+        },
+        {
+          "hMca": 18,
+          "qM3h": 24.1
+        },
+        {
+          "hMca": 19,
+          "qM3h": 22.8
+        },
+        {
+          "hMca": 20,
+          "qM3h": 21.4
+        },
+        {
+          "hMca": 22,
+          "qM3h": 18.4
+        },
+        {
+          "hMca": 24,
+          "qM3h": 15
+        },
+        {
+          "hMca": 26,
+          "qM3h": 10.9
+        }
+      ],
+      "alturasSobrecargaMca": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-21-r-2-1-2-4-133",
+      "fabricante": "Schneider",
+      "modelo": "BPI-21 R 2 1/2",
+      "potenciaCv": 4,
+      "rotorMm": 133,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 29,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "paginaPdf": 59,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 21,
+          "qM3h": 32.1
+        },
+        {
+          "hMca": 22,
+          "qM3h": 30.5
+        },
+        {
+          "hMca": 23,
+          "qM3h": 28.8
+        },
+        {
+          "hMca": 24,
+          "qM3h": 26.9
+        },
+        {
+          "hMca": 25,
+          "qM3h": 24.6
+        },
+        {
+          "hMca": 26,
+          "qM3h": 22.1
+        },
+        {
+          "hMca": 27,
+          "qM3h": 19.1
+        },
+        {
+          "hMca": 28,
+          "qM3h": 15.6
+        }
+      ],
+      "alturasSobrecargaMca": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "alturasSemDadosMca": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-21-r-2-1-2-5-145",
+      "fabricante": "Schneider",
+      "modelo": "BPI-21 R 2 1/2",
+      "potenciaCv": 5,
+      "rotorMm": 145,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 35,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "paginaPdf": 59,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 29,
+          "qM3h": 31.7
+        },
+        {
+          "hMca": 30,
+          "qM3h": 29.8
+        },
+        {
+          "hMca": 31,
+          "qM3h": 27.7
+        },
+        {
+          "hMca": 32,
+          "qM3h": 25.3
+        },
+        {
+          "hMca": 33,
+          "qM3h": 22.3
+        },
+        {
+          "hMca": 34,
+          "qM3h": 18.9
+        }
+      ],
+      "alturasSobrecargaMca": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-22-r-2-1-2-12.5-162",
+      "fabricante": "Schneider",
+      "modelo": "BPI-22 R 2 1/2",
+      "potenciaCv": 12.5,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 51,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "paginaPdf": 59,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 40,
+          "qM3h": 66.5
+        },
+        {
+          "hMca": 41,
+          "qM3h": 63.4
+        },
+        {
+          "hMca": 42,
+          "qM3h": 60.1
+        },
+        {
+          "hMca": 43,
+          "qM3h": 56.6
+        },
+        {
+          "hMca": 44,
+          "qM3h": 53.1
+        },
+        {
+          "hMca": 45,
+          "qM3h": 49.3
+        },
+        {
+          "hMca": 46,
+          "qM3h": 45.3
+        },
+        {
+          "hMca": 47,
+          "qM3h": 41.1
+        },
+        {
+          "hMca": 48,
+          "qM3h": 36.7
+        },
+        {
+          "hMca": 49,
+          "qM3h": 31.8
+        },
+        {
+          "hMca": 50,
+          "qM3h": 26.5
+        }
+      ],
+      "alturasSobrecargaMca": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "alturasSemDadosMca": [
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-22-r-2-1-2-15-172",
+      "fabricante": "Schneider",
+      "modelo": "BPI-22 R 2 1/2",
+      "potenciaCv": 15,
+      "rotorMm": 172,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 58,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "paginaPdf": 59,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 46,
+          "qM3h": 71.2
+        },
+        {
+          "hMca": 47,
+          "qM3h": 68.4
+        },
+        {
+          "hMca": 48,
+          "qM3h": 65.4
+        },
+        {
+          "hMca": 49,
+          "qM3h": 62.3
+        },
+        {
+          "hMca": 50,
+          "qM3h": 59.1
+        },
+        {
+          "hMca": 52,
+          "qM3h": 52.1
+        },
+        {
+          "hMca": 54,
+          "qM3h": 44.2
+        },
+        {
+          "hMca": 56,
+          "qM3h": 34.9
+        }
+      ],
+      "alturasSobrecargaMca": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "alturasSemDadosMca": [
+        58,
+        60,
+        62,
+        64,
+        66,
+        68
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-22-r-2-1-2-20-190",
+      "fabricante": "Schneider",
+      "modelo": "BPI-22 R 2 1/2",
+      "potenciaCv": 20,
+      "rotorMm": 190,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 71,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "paginaPdf": 59,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 60,
+          "qM3h": 73.6
+        },
+        {
+          "hMca": 62,
+          "qM3h": 67.5
+        },
+        {
+          "hMca": 64,
+          "qM3h": 60.8
+        },
+        {
+          "hMca": 66,
+          "qM3h": 53.4
+        },
+        {
+          "hMca": 68,
+          "qM3h": 45
+        }
+      ],
+      "alturasSobrecargaMca": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        54,
+        56,
+        58
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-4-25-245",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-23 R 1 1/4",
+      "potenciaCv": 25,
+      "rotorMm": 245,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 112,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "paginaPdf": 60,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 74,
+          "qM3h": 43.6
+        },
+        {
+          "hMca": 78,
+          "qM3h": 41.4
+        },
+        {
+          "hMca": 82,
+          "qM3h": 39
+        },
+        {
+          "hMca": 86,
+          "qM3h": 36.5
+        },
+        {
+          "hMca": 90,
+          "qM3h": 33.7
+        },
+        {
+          "hMca": 94,
+          "qM3h": 30.6
+        },
+        {
+          "hMca": 98,
+          "qM3h": 27.1
+        },
+        {
+          "hMca": 102,
+          "qM3h": 22.9
+        },
+        {
+          "hMca": 106,
+          "qM3h": 17.1
+        }
+      ],
+      "alturasSobrecargaMca": [
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        66,
+        70
+      ],
+      "alturasSemDadosMca": [
+        110,
+        114
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-4-30-250",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-23 R 1 1/4",
+      "potenciaCv": 30,
+      "rotorMm": 250,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 117,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "paginaPdf": 60,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 78,
+          "qM3h": 45
+        },
+        {
+          "hMca": 82,
+          "qM3h": 42.9
+        },
+        {
+          "hMca": 86,
+          "qM3h": 40.7
+        },
+        {
+          "hMca": 90,
+          "qM3h": 38.2
+        },
+        {
+          "hMca": 94,
+          "qM3h": 35.6
+        },
+        {
+          "hMca": 98,
+          "qM3h": 32.7
+        },
+        {
+          "hMca": 102,
+          "qM3h": 29.5
+        },
+        {
+          "hMca": 106,
+          "qM3h": 25.8
+        },
+        {
+          "hMca": 110,
+          "qM3h": 21.1
+        },
+        {
+          "hMca": 114,
+          "qM3h": 14
+        }
+      ],
+      "alturasSobrecargaMca": [
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        66,
+        70,
+        74
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-2-15-193",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-23 R 1 1/2",
+      "potenciaCv": 15,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 67,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "paginaPdf": 60,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 46,
+          "qM3h": 53.3
+        },
+        {
+          "hMca": 48,
+          "qM3h": 51.1
+        },
+        {
+          "hMca": 50,
+          "qM3h": 48.8
+        },
+        {
+          "hMca": 52,
+          "qM3h": 46.3
+        },
+        {
+          "hMca": 54,
+          "qM3h": 43.7
+        },
+        {
+          "hMca": 56,
+          "qM3h": 41
+        },
+        {
+          "hMca": 58,
+          "qM3h": 38
+        },
+        {
+          "hMca": 60,
+          "qM3h": 34.7
+        },
+        {
+          "hMca": 62,
+          "qM3h": 30.9
+        },
+        {
+          "hMca": 64,
+          "qM3h": 26.6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78,
+        80,
+        82,
+        84,
+        86,
+        90,
+        94,
+        98
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-2-20-209",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-23 R 1 1/2",
+      "potenciaCv": 20,
+      "rotorMm": 209,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 80,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "paginaPdf": 60,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 50,
+          "qM3h": 61.3
+        },
+        {
+          "hMca": 52,
+          "qM3h": 59.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 57.5
+        },
+        {
+          "hMca": 56,
+          "qM3h": 55.5
+        },
+        {
+          "hMca": 58,
+          "qM3h": 53.4
+        },
+        {
+          "hMca": 60,
+          "qM3h": 51.1
+        },
+        {
+          "hMca": 62,
+          "qM3h": 48.8
+        },
+        {
+          "hMca": 64,
+          "qM3h": 46.4
+        },
+        {
+          "hMca": 66,
+          "qM3h": 43.8
+        },
+        {
+          "hMca": 68,
+          "qM3h": 41
+        },
+        {
+          "hMca": 70,
+          "qM3h": 38
+        },
+        {
+          "hMca": 72,
+          "qM3h": 34.6
+        },
+        {
+          "hMca": 74,
+          "qM3h": 30.8
+        },
+        {
+          "hMca": 76,
+          "qM3h": 26.4
+        }
+      ],
+      "alturasSobrecargaMca": [
+        46,
+        48
+      ],
+      "alturasSemDadosMca": [
+        78,
+        80,
+        82,
+        84,
+        86,
+        90,
+        94,
+        98
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-2-25-225",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-23 R 1 1/2",
+      "potenciaCv": 25,
+      "rotorMm": 225,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 88,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "paginaPdf": 60,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 60,
+          "qM3h": 58.4
+        },
+        {
+          "hMca": 62,
+          "qM3h": 56.6
+        },
+        {
+          "hMca": 64,
+          "qM3h": 54.6
+        },
+        {
+          "hMca": 66,
+          "qM3h": 52.6
+        },
+        {
+          "hMca": 68,
+          "qM3h": 50.5
+        },
+        {
+          "hMca": 70,
+          "qM3h": 48.2
+        },
+        {
+          "hMca": 72,
+          "qM3h": 45.9
+        },
+        {
+          "hMca": 74,
+          "qM3h": 43.4
+        },
+        {
+          "hMca": 76,
+          "qM3h": 40.7
+        },
+        {
+          "hMca": 78,
+          "qM3h": 37.8
+        },
+        {
+          "hMca": 80,
+          "qM3h": 34.6
+        },
+        {
+          "hMca": 82,
+          "qM3h": 31
+        },
+        {
+          "hMca": 84,
+          "qM3h": 26.7
+        }
+      ],
+      "alturasSobrecargaMca": [
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58
+      ],
+      "alturasSemDadosMca": [
+        86,
+        90,
+        94,
+        98
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-2-30-240",
+      "fabricante": "Schneider",
+      "modelo": "BPI BC-23 R 1 1/2",
+      "potenciaCv": 30,
+      "rotorMm": 240,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 103,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "paginaPdf": 60,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 68,
+          "qM3h": 65.4
+        },
+        {
+          "hMca": 70,
+          "qM3h": 63.6
+        },
+        {
+          "hMca": 72,
+          "qM3h": 61.8
+        },
+        {
+          "hMca": 74,
+          "qM3h": 59.9
+        },
+        {
+          "hMca": 76,
+          "qM3h": 57.9
+        },
+        {
+          "hMca": 78,
+          "qM3h": 55.9
+        },
+        {
+          "hMca": 80,
+          "qM3h": 53.8
+        },
+        {
+          "hMca": 82,
+          "qM3h": 51.6
+        },
+        {
+          "hMca": 84,
+          "qM3h": 49.2
+        },
+        {
+          "hMca": 86,
+          "qM3h": 46.8
+        },
+        {
+          "hMca": 90,
+          "qM3h": 41.3
+        },
+        {
+          "hMca": 94,
+          "qM3h": 34.9
+        },
+        {
+          "hMca": 98,
+          "qM3h": 26.7
+        }
+      ],
+      "alturasSobrecargaMca": [
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-me-in-1315-n",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-IN 1315 N",
+      "potenciaCv": 1.5,
+      "rotorMm": 110,
+      "estagios": 3,
+      "pressaoSemVazaoMca": 63,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 62,
+        "paginaPdf": 62,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 45,
+          "qM3h": 5.6
+        },
+        {
+          "hMca": 50,
+          "qM3h": 4.7
+        },
+        {
+          "hMca": 55,
+          "qM3h": 3.7
+        },
+        {
+          "hMca": 60,
+          "qM3h": 2.2
+        }
+      ],
+      "alturasSobrecargaMca": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "alturasSemDadosMca": [
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95,
+        100
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        110,
+        110,
+        110
+      ]
+    },
+    {
+      "id": "bpi-me-in-1320-n",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-IN 1320 N",
+      "potenciaCv": 2,
+      "rotorMm": 110,
+      "estagios": 3,
+      "pressaoSemVazaoMca": 63,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 62,
+        "paginaPdf": 62,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 8.6
+        },
+        {
+          "hMca": 25,
+          "qM3h": 8.1
+        },
+        {
+          "hMca": 30,
+          "qM3h": 7.6
+        },
+        {
+          "hMca": 35,
+          "qM3h": 7
+        },
+        {
+          "hMca": 40,
+          "qM3h": 6.3
+        },
+        {
+          "hMca": 45,
+          "qM3h": 5.6
+        },
+        {
+          "hMca": 50,
+          "qM3h": 4.7
+        },
+        {
+          "hMca": 55,
+          "qM3h": 3.7
+        },
+        {
+          "hMca": 60,
+          "qM3h": 2.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95,
+        100
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        110,
+        110,
+        110
+      ]
+    },
+    {
+      "id": "bpi-me-in-1430-n",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-IN 1430 N",
+      "potenciaCv": 3,
+      "rotorMm": 110,
+      "estagios": 4,
+      "pressaoSemVazaoMca": 84,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 62,
+        "paginaPdf": 62,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 25,
+          "qM3h": 8.8
+        },
+        {
+          "hMca": 30,
+          "qM3h": 8.4
+        },
+        {
+          "hMca": 35,
+          "qM3h": 8
+        },
+        {
+          "hMca": 40,
+          "qM3h": 7.6
+        },
+        {
+          "hMca": 45,
+          "qM3h": 7.1
+        },
+        {
+          "hMca": 50,
+          "qM3h": 6.6
+        },
+        {
+          "hMca": 55,
+          "qM3h": 6.1
+        },
+        {
+          "hMca": 60,
+          "qM3h": 5.6
+        },
+        {
+          "hMca": 65,
+          "qM3h": 4.9
+        },
+        {
+          "hMca": 70,
+          "qM3h": 4.2
+        },
+        {
+          "hMca": 75,
+          "qM3h": 3.3
+        },
+        {
+          "hMca": 80,
+          "qM3h": 2.2
+        }
+      ],
+      "alturasSobrecargaMca": [
+        20
+      ],
+      "alturasSemDadosMca": [
+        85,
+        90,
+        95,
+        100
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        110,
+        110,
+        110,
+        110
+      ]
+    },
+    {
+      "id": "bpi-me-in-1530-n",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-IN 1530 N",
+      "potenciaCv": 3,
+      "rotorMm": 110,
+      "estagios": 5,
+      "pressaoSemVazaoMca": 102,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1,
+      "bocalRecalquePol": 1,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 62,
+        "paginaPdf": 62,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 25,
+          "qM3h": 9
+        },
+        {
+          "hMca": 30,
+          "qM3h": 8.7
+        },
+        {
+          "hMca": 35,
+          "qM3h": 8.3
+        },
+        {
+          "hMca": 40,
+          "qM3h": 8
+        },
+        {
+          "hMca": 45,
+          "qM3h": 7.7
+        },
+        {
+          "hMca": 50,
+          "qM3h": 7.3
+        },
+        {
+          "hMca": 55,
+          "qM3h": 7
+        },
+        {
+          "hMca": 60,
+          "qM3h": 6.6
+        },
+        {
+          "hMca": 65,
+          "qM3h": 6.2
+        },
+        {
+          "hMca": 70,
+          "qM3h": 5.7
+        },
+        {
+          "hMca": 75,
+          "qM3h": 5.3
+        },
+        {
+          "hMca": 80,
+          "qM3h": 4.7
+        },
+        {
+          "hMca": 85,
+          "qM3h": 4.1
+        },
+        {
+          "hMca": 90,
+          "qM3h": 3.5
+        },
+        {
+          "hMca": 95,
+          "qM3h": 2.6
+        },
+        {
+          "hMca": 100,
+          "qM3h": 1.3
+        }
+      ],
+      "alturasSobrecargaMca": [
+        20
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        110,
+        110,
+        110,
+        110,
+        110
+      ]
+    },
+    {
+      "id": "bpi-me-al-2230",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-AL 2230",
+      "potenciaCv": 3,
+      "rotorMm": null,
+      "estagios": 2,
+      "pressaoSemVazaoMca": 51,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 63,
+        "paginaPdf": 63,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 20.4
+        },
+        {
+          "hMca": 15,
+          "qM3h": 19.4
+        },
+        {
+          "hMca": 20,
+          "qM3h": 18.4
+        },
+        {
+          "hMca": 25,
+          "qM3h": 17.3
+        },
+        {
+          "hMca": 30,
+          "qM3h": 16
+        },
+        {
+          "hMca": 35,
+          "qM3h": 14.4
+        },
+        {
+          "hMca": 40,
+          "qM3h": 12.3
+        },
+        {
+          "hMca": 45,
+          "qM3h": 9.3
+        },
+        {
+          "hMca": 50,
+          "qM3h": 1.9
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95,
+        100
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        122,
+        115
+      ]
+    },
+    {
+      "id": "bpi-me-al-2250-v",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-AL 2250 V",
+      "potenciaCv": 5,
+      "rotorMm": 140,
+      "estagios": 2,
+      "pressaoSemVazaoMca": 72,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 63,
+        "paginaPdf": 63,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 30,
+          "qM3h": 21.5
+        },
+        {
+          "hMca": 35,
+          "qM3h": 20.5
+        },
+        {
+          "hMca": 40,
+          "qM3h": 19.4
+        },
+        {
+          "hMca": 45,
+          "qM3h": 18.2
+        },
+        {
+          "hMca": 50,
+          "qM3h": 16.8
+        },
+        {
+          "hMca": 55,
+          "qM3h": 15
+        },
+        {
+          "hMca": 60,
+          "qM3h": 12.8
+        },
+        {
+          "hMca": 65,
+          "qM3h": 9.6
+        },
+        {
+          "hMca": 70,
+          "qM3h": 2.6
+        }
+      ],
+      "alturasSobrecargaMca": [
+        10,
+        15,
+        20,
+        25
+      ],
+      "alturasSemDadosMca": [
+        75,
+        80,
+        85,
+        90,
+        95,
+        100
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        140,
+        140
+      ]
+    },
+    {
+      "id": "bpi-me-al-2275-v",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-AL 2275 V",
+      "potenciaCv": 7.5,
+      "rotorMm": 146,
+      "estagios": 2,
+      "pressaoSemVazaoMca": 80,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 63,
+        "paginaPdf": 63,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 20,
+          "qM3h": 25.4
+        },
+        {
+          "hMca": 25,
+          "qM3h": 24.7
+        },
+        {
+          "hMca": 30,
+          "qM3h": 23.7
+        },
+        {
+          "hMca": 35,
+          "qM3h": 22.7
+        },
+        {
+          "hMca": 40,
+          "qM3h": 21.4
+        },
+        {
+          "hMca": 45,
+          "qM3h": 19.9
+        },
+        {
+          "hMca": 50,
+          "qM3h": 18.1
+        },
+        {
+          "hMca": 55,
+          "qM3h": 16
+        },
+        {
+          "hMca": 60,
+          "qM3h": 13.7
+        },
+        {
+          "hMca": 65,
+          "qM3h": 11.3
+        },
+        {
+          "hMca": 70,
+          "qM3h": 8.6
+        },
+        {
+          "hMca": 75,
+          "qM3h": 4.8
+        }
+      ],
+      "alturasSobrecargaMca": [
+        10,
+        15
+      ],
+      "alturasSemDadosMca": [
+        80,
+        85,
+        90,
+        95,
+        100
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        146,
+        146
+      ]
+    },
+    {
+      "id": "bpi-me-al-2340",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-AL 2340",
+      "potenciaCv": 4,
+      "rotorMm": null,
+      "estagios": 3,
+      "pressaoSemVazaoMca": 83,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 63,
+        "paginaPdf": 63,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 60,
+          "qM3h": 11.3
+        },
+        {
+          "hMca": 65,
+          "qM3h": 10.5
+        },
+        {
+          "hMca": 70,
+          "qM3h": 9.2
+        },
+        {
+          "hMca": 75,
+          "qM3h": 6.1
+        },
+        {
+          "hMca": 80,
+          "qM3h": 2.9
+        }
+      ],
+      "alturasSobrecargaMca": [
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55
+      ],
+      "alturasSemDadosMca": [
+        85,
+        90,
+        95,
+        100
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        146,
+        115,
+        115
+      ]
+    },
+    {
+      "id": "bpi-me-al-23100-v",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-AL 23100 V",
+      "potenciaCv": 10,
+      "rotorMm": null,
+      "estagios": 3,
+      "pressaoSemVazaoMca": 105,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 63,
+        "paginaPdf": 63,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 50,
+          "qM3h": 24.3
+        },
+        {
+          "hMca": 55,
+          "qM3h": 23.3
+        },
+        {
+          "hMca": 60,
+          "qM3h": 22.2
+        },
+        {
+          "hMca": 65,
+          "qM3h": 21.1
+        },
+        {
+          "hMca": 70,
+          "qM3h": 19.9
+        },
+        {
+          "hMca": 75,
+          "qM3h": 18.6
+        },
+        {
+          "hMca": 80,
+          "qM3h": 17.2
+        },
+        {
+          "hMca": 85,
+          "qM3h": 15.6
+        },
+        {
+          "hMca": 90,
+          "qM3h": 13.8
+        },
+        {
+          "hMca": 95,
+          "qM3h": 11.6
+        },
+        {
+          "hMca": 100,
+          "qM3h": 8.7
+        }
+      ],
+      "alturasSobrecargaMca": [
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        146,
+        146,
+        135
+      ]
+    },
+    {
+      "id": "bpi-me-al-23125-v",
+      "fabricante": "Schneider",
+      "modelo": "BPI ME-AL 23125 V",
+      "potenciaCv": 12.5,
+      "rotorMm": null,
+      "estagios": 3,
+      "pressaoSemVazaoMca": 105,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 1.5,
+      "bocalRecalquePol": 1.5,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 63,
+        "paginaPdf": 63,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 25,
+          "qM3h": 28.8
+        },
+        {
+          "hMca": 30,
+          "qM3h": 28
+        },
+        {
+          "hMca": 35,
+          "qM3h": 27.1
+        },
+        {
+          "hMca": 40,
+          "qM3h": 26.2
+        },
+        {
+          "hMca": 45,
+          "qM3h": 25.3
+        },
+        {
+          "hMca": 50,
+          "qM3h": 24.3
+        },
+        {
+          "hMca": 55,
+          "qM3h": 23.3
+        },
+        {
+          "hMca": 60,
+          "qM3h": 22.2
+        },
+        {
+          "hMca": 65,
+          "qM3h": 21.1
+        },
+        {
+          "hMca": 70,
+          "qM3h": 19.9
+        },
+        {
+          "hMca": 75,
+          "qM3h": 18.6
+        },
+        {
+          "hMca": 80,
+          "qM3h": 17.2
+        },
+        {
+          "hMca": 85,
+          "qM3h": 15.6
+        },
+        {
+          "hMca": 90,
+          "qM3h": 13.8
+        },
+        {
+          "hMca": 95,
+          "qM3h": 11.6
+        },
+        {
+          "hMca": 100,
+          "qM3h": 8.7
+        }
+      ],
+      "alturasSobrecargaMca": [
+        10,
+        15,
+        20
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null,
+      "rotoresMm": [
+        146,
+        146,
+        135
+      ]
+    },
+    {
+      "id": "bpi-fit-080-050-200-25-177",
+      "fabricante": "Schneider",
+      "modelo": "BPI FIT 080-050-200 F/R/MANC",
+      "potenciaCv": 25,
+      "rotorMm": 177,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 63,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 67,
+        "paginaPdf": 67,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 42,
+          "qM3h": 92.9
+        },
+        {
+          "hMca": 46,
+          "qM3h": 86.2
+        },
+        {
+          "hMca": 50,
+          "qM3h": 78.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 69.1
+        },
+        {
+          "hMca": 58,
+          "qM3h": 56
+        }
+      ],
+      "alturasSobrecargaMca": [
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38
+      ],
+      "alturasSemDadosMca": [
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-fit-080-050-200-30-187",
+      "fabricante": "Schneider",
+      "modelo": "BPI FIT 080-050-200 F/R/MANC",
+      "potenciaCv": 30,
+      "rotorMm": 187,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 70,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 67,
+        "paginaPdf": 67,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 46,
+          "qM3h": 99.9
+        },
+        {
+          "hMca": 50,
+          "qM3h": 93.8
+        },
+        {
+          "hMca": 54,
+          "qM3h": 86.9
+        },
+        {
+          "hMca": 58,
+          "qM3h": 79
+        },
+        {
+          "hMca": 62,
+          "qM3h": 69.3
+        },
+        {
+          "hMca": 66,
+          "qM3h": 55.3
+        }
+      ],
+      "alturasSobrecargaMca": [
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42
+      ],
+      "alturasSemDadosMca": [
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-fit-080-050-200-40-206",
+      "fabricante": "Schneider",
+      "modelo": "BPI FIT 080-050-200 F/R/MANC",
+      "potenciaCv": 40,
+      "rotorMm": 206,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 89,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 67,
+        "paginaPdf": 67,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 58,
+          "qM3h": 118
+        },
+        {
+          "hMca": 62,
+          "qM3h": 113
+        },
+        {
+          "hMca": 66,
+          "qM3h": 107
+        },
+        {
+          "hMca": 70,
+          "qM3h": 100
+        },
+        {
+          "hMca": 74,
+          "qM3h": 92.2
+        },
+        {
+          "hMca": 78,
+          "qM3h": 82.5
+        },
+        {
+          "hMca": 82,
+          "qM3h": 69.7
+        },
+        {
+          "hMca": 86,
+          "qM3h": 49
+        }
+      ],
+      "alturasSobrecargaMca": [
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54
+      ],
+      "alturasSemDadosMca": [
+        90,
+        94,
+        98
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-fit-080-050-200-50-219",
+      "fabricante": "Schneider",
+      "modelo": "BPI FIT 080-050-200 F/R/MANC",
+      "potenciaCv": 50,
+      "rotorMm": 219,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 101,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "margemNpshMca": 0.6,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 67,
+        "paginaPdf": 67,
+        "condicao": "Tabela do fabricante; somente células numéricas positivas. Vazões para sucção de 0 mca ou água a 25 °C ao nível do mar, conforme tabela."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 66,
+          "qM3h": 118
+        },
+        {
+          "hMca": 70,
+          "qM3h": 113
+        },
+        {
+          "hMca": 74,
+          "qM3h": 108
+        },
+        {
+          "hMca": 78,
+          "qM3h": 102
+        },
+        {
+          "hMca": 82,
+          "qM3h": 95.9
+        },
+        {
+          "hMca": 86,
+          "qM3h": 88.3
+        },
+        {
+          "hMca": 90,
+          "qM3h": 78.9
+        },
+        {
+          "hMca": 94,
+          "qM3h": 66.2
+        },
+        {
+          "hMca": 98,
+          "qM3h": 44.6
+        }
+      ],
+      "alturasSobrecargaMca": [
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62
+      ],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    }
+  ]
+}

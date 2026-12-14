@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {criterioNpshFabricante,simularSuccaoBomba,rotuloCriterioNpsh} from '../src/lib/hidraulica/simulador-succao.mjs';
+import {avaliarNpshReferencia,localizarFolhaNpsh} from '../src/lib/hidraulica/npsh-curva.mjs';
+import {selecionar,adotarCandidataPreservada,nomeFabricante} from '../src/lib/hidraulica/selecao-bombas.mjs';
+const read=n=>JSON.parse(fs.readFileSync(new URL('../src/data/bombas/'+n+'.json',import.meta.url),'utf8'));
+const all=['schneider-bpi-2025.piloto','schneider-bpi-2025.ampliacao','thebe-p18-2020a.piloto','thebe-curvas.ampliacao','ksb-housing.principal','dancor-principal'].flatMap(n=>read(n).configuracoes);
+const folhas=[read('schneider-bc23-npsh-2012.piloto'),...read('thebe-npsh.ampliacao').folhas,...read('ksb-npsh.referencia').folhas];
+const entradas={hs:1,qLmin:400,perdaNominal:0.5};
+const esperado={Schneider:[.6,false],Thebe:[1,false],KSB:[.5,true],Dancor:[1,false]};
+test('NPSH: política aplica-se a todas as 218 configurações principais, sem alterar dados de catálogo',()=>{assert.equal(all.length,218);for(const b of all){const antes=JSON.stringify(b),x=simularSuccaoBomba(b,entradas),[m,i]=esperado[nomeFabricante(b)];assert.equal(x.margem,m);assert.equal(x.margemInclusiva,i);assert.ok(Math.abs(x.limiteNpshr-(x.npshd-m))<1e-9);assert.equal(JSON.stringify(b),antes);assert.equal(x.verificacaoCompleta,false);}});
+test('NPSH: fronteiras estritas para Schneider, Thebe e Dancor; inclusiva para KSB',()=>{for(const [fabricante,[m,i]] of Object.entries(esperado)){const x=simularSuccaoBomba({fabricante,alturaMaximaSuccaoCatalogoMca:null},entradas),folha={ids:['teste'],pontos:[[36,3],[40,3]]};assert.equal(avaliarNpshReferencia(folha,'teste',{...x,npshd:3+m}).atende,i);assert.equal(avaliarNpshReferencia(folha,'teste',{...x,npshd:3+m-.01}).atende,false);assert.equal(avaliarNpshReferencia(folha,'teste',{...x,npshd:3+m+.01}).atende,true);}});
+test('NPSH: troca manual de fabricante recalcula margem sem alterar NPSHd',()=>{const r=selecionar(all,200,30);assert.equal(r.opcoesEconomicas.length,4);const sims=r.opcoesEconomicas.map(b=>{const s=adotarCandidataPreservada(r,b.id);const x=simularSuccaoBomba(s.candidata,entradas);assert.equal(x.criterio.fabricante,nomeFabricante(b));return x;});assert.equal(new Set(sims.map(x=>x.npshd)).size,1);assert.equal(new Set(sims.map(x=>x.margem)).size,3);});
+test('Dancor: margem é decisão de projeto, sem curva atribuída nem aprovação implícita',()=>{for(const b of all.filter(b=>b.fabricante==='Dancor')){assert.equal(b.margemNpshMca,null);assert.equal(localizarFolhaNpsh(folhas,b.id),null);const x=simularSuccaoBomba(b,entradas);assert.equal(x.margem,1);assert.match(rotuloCriterioNpsh(x.criterio),/conservador do projeto/);assert.notEqual(x.estado,'aprovado');}assert.equal(simularSuccaoBomba(null,entradas),null);assert.equal(criterioNpshFabricante('Outro').margemFabricante,null);});
+test('NPSH: falta de margem positiva continua desfavorável, mesmo sem curva',()=>{const x=simularSuccaoBomba({fabricante:'Dancor',alturaMaximaSuccaoCatalogoMca:null},{hs:10,qLmin:400,perdaNominal:1});assert.equal(x.estado,'desfavoravel');assert.ok(x.limiteNpshr<0);});

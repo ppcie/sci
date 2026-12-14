@@ -1,0 +1,571 @@
+{
+  "versao": "piloto-0.17.8",
+  "fabricante": "Schneider Motobombas / Franklin Electric",
+  "ano": 2025,
+  "unidades": {
+    "vazao": "m³/h",
+    "altura": "mca",
+    "potencia": "cv"
+  },
+  "configuracoes": [
+    {
+      "id": "bpi-21-r-2-1-2-3-123",
+      "modelo": "BPI-21 R 2 1/2",
+      "potenciaCv": 3,
+      "rotorMm": 123,
+      "pressaoSemVazaoMca": 23,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "monofasico": false,
+      "trifasico": true,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "condicao": "Vazão válida para sucção de 0 mca"
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 32.8
+        },
+        {
+          "hMca": 15,
+          "qM3h": 31.3
+        },
+        {
+          "hMca": 16,
+          "qM3h": 29.8
+        },
+        {
+          "hMca": 17,
+          "qM3h": 28.1
+        },
+        {
+          "hMca": 18,
+          "qM3h": 26.4
+        },
+        {
+          "hMca": 19,
+          "qM3h": 24.4
+        },
+        {
+          "hMca": 20,
+          "qM3h": 22.2
+        },
+        {
+          "hMca": 21,
+          "qM3h": 19.6
+        },
+        {
+          "hMca": 22,
+          "qM3h": 16.3
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-21-r-2-1-2-5-141",
+      "modelo": "BPI-21 R 2 1/2",
+      "potenciaCv": 5,
+      "rotorMm": 141,
+      "pressaoSemVazaoMca": 33,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "monofasico": true,
+      "trifasico": true,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "condicao": "Vazão válida para sucção de 0 mca"
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 36.9
+        },
+        {
+          "hMca": 23,
+          "qM3h": 35.5
+        },
+        {
+          "hMca": 24,
+          "qM3h": 34.1
+        },
+        {
+          "hMca": 25,
+          "qM3h": 32.6
+        },
+        {
+          "hMca": 26,
+          "qM3h": 31
+        },
+        {
+          "hMca": 27,
+          "qM3h": 29.3
+        },
+        {
+          "hMca": 28,
+          "qM3h": 27.3
+        },
+        {
+          "hMca": 29,
+          "qM3h": 25.2
+        },
+        {
+          "hMca": 30,
+          "qM3h": 22.8
+        },
+        {
+          "hMca": 31,
+          "qM3h": 20.1
+        },
+        {
+          "hMca": 32,
+          "qM3h": 16.9
+        }
+      ],
+      "alturasSobrecargaMca": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "alturasSemDadosMca": [
+        33,
+        34
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-22-r-2-1-2-7.5-155",
+      "modelo": "BPI-22 R 2 1/2",
+      "potenciaCv": 7.5,
+      "rotorMm": 155,
+      "pressaoSemVazaoMca": 44,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "monofasico": true,
+      "trifasico": true,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "condicao": "Vazão válida para sucção de 0 mca"
+      },
+      "curvaHQ": [
+        {
+          "hMca": 36,
+          "qM3h": 38.3
+        },
+        {
+          "hMca": 37,
+          "qM3h": 35.5
+        },
+        {
+          "hMca": 38,
+          "qM3h": 32.7
+        },
+        {
+          "hMca": 39,
+          "qM3h": 29.8
+        },
+        {
+          "hMca": 40,
+          "qM3h": 26.8
+        },
+        {
+          "hMca": 41,
+          "qM3h": 23.8
+        },
+        {
+          "hMca": 42,
+          "qM3h": 20.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-22-r-2-1-2-10-162",
+      "modelo": "BPI-22 R 2 1/2",
+      "potenciaCv": 10,
+      "rotorMm": 162,
+      "pressaoSemVazaoMca": 49,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "monofasico": true,
+      "trifasico": true,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 59,
+        "condicao": "Vazão válida para sucção de 0 mca"
+      },
+      "curvaHQ": [
+        {
+          "hMca": 37,
+          "qM3h": 49.3
+        },
+        {
+          "hMca": 38,
+          "qM3h": 47.2
+        },
+        {
+          "hMca": 39,
+          "qM3h": 45.1
+        },
+        {
+          "hMca": 40,
+          "qM3h": 42.9
+        },
+        {
+          "hMca": 41,
+          "qM3h": 40.6
+        },
+        {
+          "hMca": 42,
+          "qM3h": 38.2
+        },
+        {
+          "hMca": 43,
+          "qM3h": 35.7
+        },
+        {
+          "hMca": 44,
+          "qM3h": 33.1
+        },
+        {
+          "hMca": 45,
+          "qM3h": 30.3
+        },
+        {
+          "hMca": 46,
+          "qM3h": 27.4
+        },
+        {
+          "hMca": 47,
+          "qM3h": 24.2
+        }
+      ],
+      "alturasSobrecargaMca": [
+        36
+      ],
+      "alturasSemDadosMca": [
+        48,
+        49,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-4-12.5-197",
+      "modelo": "BPI BC-23 R 1 1/4",
+      "potenciaCv": 12.5,
+      "rotorMm": 197,
+      "pressaoSemVazaoMca": 72,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "monofasico": false,
+      "trifasico": true,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "condicao": "Vazão válida para sucção de 0 mca"
+      },
+      "curvaHQ": [
+        {
+          "hMca": 42,
+          "qM3h": 40.6
+        },
+        {
+          "hMca": 44,
+          "qM3h": 39.4
+        },
+        {
+          "hMca": 46,
+          "qM3h": 38.2
+        },
+        {
+          "hMca": 48,
+          "qM3h": 36.9
+        },
+        {
+          "hMca": 50,
+          "qM3h": 35.6
+        },
+        {
+          "hMca": 52,
+          "qM3h": 34.2
+        },
+        {
+          "hMca": 54,
+          "qM3h": 32.7
+        },
+        {
+          "hMca": 56,
+          "qM3h": 31.1
+        },
+        {
+          "hMca": 58,
+          "qM3h": 29.4
+        },
+        {
+          "hMca": 60,
+          "qM3h": 27.6
+        },
+        {
+          "hMca": 62,
+          "qM3h": 25.5
+        },
+        {
+          "hMca": 66,
+          "qM3h": 20.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-4-15-208",
+      "modelo": "BPI BC-23 R 1 1/4",
+      "potenciaCv": 15,
+      "rotorMm": 208,
+      "pressaoSemVazaoMca": 81,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "monofasico": false,
+      "trifasico": true,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "condicao": "Vazão válida para sucção de 0 mca"
+      },
+      "curvaHQ": [
+        {
+          "hMca": 50,
+          "qM3h": 41
+        },
+        {
+          "hMca": 52,
+          "qM3h": 39.9
+        },
+        {
+          "hMca": 54,
+          "qM3h": 38.6
+        },
+        {
+          "hMca": 56,
+          "qM3h": 37.3
+        },
+        {
+          "hMca": 58,
+          "qM3h": 36
+        },
+        {
+          "hMca": 60,
+          "qM3h": 34.6
+        },
+        {
+          "hMca": 62,
+          "qM3h": 33.1
+        },
+        {
+          "hMca": 66,
+          "qM3h": 29.8
+        },
+        {
+          "hMca": 70,
+          "qM3h": 25.9
+        },
+        {
+          "hMca": 74,
+          "qM3h": 20.9
+        }
+      ],
+      "alturasSobrecargaMca": [
+        42,
+        44,
+        46,
+        48
+      ],
+      "alturasSemDadosMca": [
+        78,
+        82,
+        86,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "bpi-bc-23-r-1-1-4-20-228",
+      "modelo": "BPI BC-23 R 1 1/4",
+      "potenciaCv": 20,
+      "rotorMm": 228,
+      "pressaoSemVazaoMca": 98,
+      "alturaMaximaSuccaoCatalogoMca": 8,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 1.25,
+      "monofasico": false,
+      "trifasico": true,
+      "frequenciaHz": 60,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Schneider Tabela de seleção 2025",
+        "pagina": 60,
+        "condicao": "Vazão válida para sucção de 0 mca"
+      },
+      "curvaHQ": [
+        {
+          "hMca": 62,
+          "qM3h": 43.8
+        },
+        {
+          "hMca": 66,
+          "qM3h": 41.6
+        },
+        {
+          "hMca": 70,
+          "qM3h": 39.1
+        },
+        {
+          "hMca": 74,
+          "qM3h": 36.5
+        },
+        {
+          "hMca": 78,
+          "qM3h": 33.6
+        },
+        {
+          "hMca": 82,
+          "qM3h": 30.3
+        },
+        {
+          "hMca": 86,
+          "qM3h": 26.3
+        },
+        {
+          "hMca": 90,
+          "qM3h": 21.1
+        }
+      ],
+      "alturasSobrecargaMca": [
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60
+      ],
+      "alturasSemDadosMca": [
+        94,
+        98,
+        102,
+        106,
+        110,
+        114
+      ],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# v0.17.4 — Perdas na sucção
+
+- Preserva reservatório e seleção comercial v0.17.3. Sucção de percurso único, diâmetro constante, aço galvanizado ou preto molhado (C=120, tubos novos, IT 03 II Tabela 1). Outros materiais não foram habilitados porque o catálogo dimensional atual é de aço.
+- Hazen-Williams: IT 03 II 5.8.7 Eq. 02 (605 × 10⁴, Q L/min e D mm), não a variante SI da planilha (10,641), nem os expoentes 1,87/4,85 do exercício. Diferenças numéricas esperadas.
+- Fonte Le: Planilha para cálculos de hidrantes.xlsx, Comp. Equivalente (LE), fórmulas C5:C14, colunas D:V. 19 peças, nove bitolas em comum, 171 coeficientes. 16″ e reduções/ampliações/peças externas requerem Le e referência fornecidos pelo RT. Não se extrapola nem se associa Le diretamente ao diâmetro interno. O exercício chama de raio longo o Le=2,5 m (3″), mas a planilha atribui esse valor ao raio curto; raio longo=1,6 m. Mantida a classificação da planilha.
+- A lista deve representar o percurso real. O usuário pode acrescentar e remover peças e confirmar a completude. O resultado é preliminar e não comprova adequação mecânica, DN50, condição normativa da sucção ou NPSH. Alterações de parâmetros invalidam a confirmação. Sem cálculo de redes paralelas ou múltiplos diâmetros.
+- Não há alturas nesta etapa. Recalque, altura geométrica, NPSH a 1,5 Q e bomba ficam para rodadas futuras. Dados da sucção armazenados na sessão, vinculados ao contexto.

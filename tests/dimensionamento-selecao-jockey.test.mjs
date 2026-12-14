@@ -1,0 +1,14 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+import {selecionarJockeyBT4 as sel,vazaoJockeyLmin as q} from '../src/lib/hidraulica/selecao-jockey.mjs';
+const banco=JSON.parse(readFileSync(new URL('../src/data/bombas/schneider-bt4-jockey-2025.piloto.json',import.meta.url))).configuracoes;
+const [a,b]=banco;
+const perto=(x,y)=>assert.ok(Math.abs(x-y)<1e-8,`${x} != ${y}`);
+test('BT4: vazões tabeladas',()=>{perto(q(a,60),20);perto(q(a,80),.4/.06);perto(q(b,90),.8/.06)});
+test('BT4: shut-off explícito',()=>{assert.equal(q(a,85),0);assert.equal(q(b,100),0)});
+test('BT4: sem extrapolação ou faixa com asterisco',()=>{for(const h of [20,30,39,86,NaN])assert.equal(q(a,h),null)});
+test('Schneider 81: meia potência e faixa',()=>{const x=sel(banco,81).candidata;assert.equal(x.bomba.modelo,a.modelo);perto(x.qReferenciaLmin,5.333333333333333);perto(x.qInferiorLmin,14.166666666666667)});
+test('Thebe 76,8: meia potência e faixa',()=>{const x=sel(banco,76.8).candidata;assert.equal(x.bomba.modelo,a.modelo);perto(x.qReferenciaLmin,9.333333333333333);perto(x.qInferiorLmin,16.6)});
+test('BT4: 1 cv quando meia potência insuficiente',()=>{assert.equal(sel(banco,95).candidata.bomba.modelo,b.modelo)});
+test('BT4: não recomenda faixa acima de 20',()=>{assert.equal(sel(banco,65).candidata,null);assert.equal(sel(banco,90).candidata,null)});
+test('BT4: sem pressão, sem candidata',()=>{assert.equal(sel(banco,null).estado,'pendente');assert.equal(sel(banco,101).estado,'sem-candidata');assert.equal(sel(banco,100).candidata,null)});
+test('BT4: independência da ordem do catálogo',()=>{assert.equal(sel([...banco].reverse(),81).candidata.bomba.modelo,a.modelo)});

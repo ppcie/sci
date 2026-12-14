@@ -1,0 +1,3 @@
+# v0.17.10.1 — Interface da jockey
+
+Quatro opções: Elevado; No nível do piso (sem/com hidrantes acima do nível máximo da RTI); Subterrâneo. Sincronização com a implantação original mediante o mesmo evento de mudança, que recalcula os resultados e requer revisão dos dados de altura/perdas quando a posição muda. As variantes de nível não mudam a implantação. A posição superior inicial não comprova dispensa normativa; preservada a confirmação de reservatório elevado para fins da IT. Quantidade de saídas e demais critérios C.1.15 mantidos. Sem seleção comercial, sem novas fórmulas, sem persistência permanente. Próximo pacote: seleção comercial da jockey (v0.17.10.2).

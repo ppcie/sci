@@ -1,6 +1,7 @@
 ---
 import { tools, calculate } from '../lib/calculos.mjs';
-const {id}: {id:string}=Astro.props;
+interface Props { id: string }
+const {id}=Astro.props;
 const tool=tools[id];
 if (!tool) throw new Error(`Ferramenta desconhecida: ${id}`);
 const format=(v:number)=>v.toLocaleString('pt-BR',{maximumSignificantDigits:7});

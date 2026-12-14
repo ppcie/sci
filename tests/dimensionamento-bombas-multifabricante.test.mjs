@@ -1,0 +1,17 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+import {selecionar,adotarCandidata,alturaNaVazao,nomeFabricante,rotulosRotores} from '../src/lib/hidraulica/selecao-bombas.mjs';
+import {simularSuccao} from '../src/lib/hidraulica/simulador-succao.mjs';
+import {geometriaCurva} from '../src/lib/hidraulica/curva-bomba.mjs';
+const read=n=>JSON.parse(readFileSync(new URL('../src/data/bombas/'+n,import.meta.url))).configuracoes;
+const s=read('schneider-bpi-2025.piloto.json'),t=read('thebe-p18-2020a.piloto.json'),b=[...s,...t];
+const ref=()=>selecionar(b,400,67.198);
+const near=(x,y)=>assert.ok(Math.abs(x-y)<1e-8,`${x} != ${y}`);
+test('11 registros e 16 pontos Thebe; todos monotônicos e únicos',()=>{assert.equal(b.length,11);assert.equal(new Set(b.map(x=>x.id)).size,11);assert.equal(t.reduce((n,x)=>n+x.curvaHQ.length,0),16);for(const x of t){for(let i=0;i<x.curvaHQ.length;i++){const p=x.curvaHQ[i];assert.equal(alturaNaVazao(x,p.qM3h),p.hMca);if(i)assert.ok(p.qM3h<x.curvaHQ[i-1].qM3h&&p.hMca>x.curvaHQ[i-1].hMca);}}});
+test('referência: Thebe de dois rotores de 150 mm é a primeira; 6 candidatas',()=>{const r=ref();assert.equal(r.candidata.id,t[0].id);assert.equal(r.candidatas.length,6);near(r.candidata.hNaVazaoMca,65+(27-24)/9.2*10);});
+test('escolha Schneider preserva recomendação e altera curva',()=>{const r=adotarCandidata(ref(),s[5].id);assert.equal(r.candidata.id,s[5].id);assert.equal(r.recomendada.id,t[0].id);near(r.candidata.hNaVazaoMca,71.52);assert.equal(geometriaCurva(r).trechos[0].length,s[5].curvaHQ.length);});
+test('escolha inelegível ou desconhecida retorna recomendada',()=>{for(const id of [s[4].id,'x',null])assert.equal(adotarCandidata(ref(),id).candidata.id,t[0].id);});
+test('vazão e altura incompatíveis não retornam bomba',()=>assert.equal(adotarCandidata(selecionar(b,400,200),t[0].id).candidata,null));
+test('não extrapola Thebe',()=>{for(const q of [0,10,50])assert.equal(alturaNaVazao(t[0],q),null);});
+test('identifica fabricante e rotores distintos',()=>{assert.equal(nomeFabricante(s[0]),'Schneider');assert.equal(nomeFabricante(t[1]),'Thebe');assert.equal(rotulosRotores(t[1]),'150 + 165 mm');});
+test('Thebe sem limite e margem cadastrados não herda Schneider',()=>{const x=simularSuccao({hs:4,qLmin:400,perdaNominal:1.021,alturaMaxCatalogo:t[0].alturaMaximaSuccaoCatalogoMca,margemFabricante:t[0].margemNpshMca});assert.equal(x.limite,null);assert.equal(x.margem,null);near(x.limiteNpshr,x.npshd);assert.equal(x.verificacaoCompleta,false);});
+test('Schneider mantém margem 0,6 e altura de catálogo',()=>{const x=simularSuccao({hs:4,qLmin:400,perdaNominal:1.021,alturaMaxCatalogo:s[5].alturaMaximaSuccaoCatalogoMca});assert.equal(x.limite,8);near(x.npshd-x.limiteNpshr,.6);});

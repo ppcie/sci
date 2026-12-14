@@ -1,0 +1,161 @@
+{
+  "versao": "0.17.15",
+  "folhas": [
+    {
+      "ids": [
+        "thebe-curvas-thsi-18-10-179"
+      ],
+      "pontos": [
+        [
+          12,
+          2.2
+        ],
+        [
+          15,
+          2.2
+        ],
+        [
+          20,
+          2.3
+        ],
+        [
+          25,
+          2.6
+        ],
+        [
+          30,
+          3.3
+        ],
+        [
+          35,
+          4.3
+        ],
+        [
+          37,
+          5.0
+        ]
+      ],
+      "fonte": "Thebe Catálogo geral de curvas, p. 31, 3500 rpm, Ø 179 mm",
+      "associacao": "Leitura gráfica aproximada da curva identificada para o rotor indicado. Confirmar a versão comercial e as condições reais de sucção."
+    },
+    {
+      "ids": [
+        "thebe-curvas-thb-18-20-179"
+      ],
+      "pontos": [
+        [
+          20,
+          2.1
+        ],
+        [
+          30,
+          2.9
+        ],
+        [
+          40,
+          3.6
+        ],
+        [
+          50,
+          4.3
+        ],
+        [
+          60,
+          5.0
+        ],
+        [
+          70,
+          5.8
+        ],
+        [
+          80,
+          6.5
+        ]
+      ],
+      "fonte": "Thebe Catálogo geral de curvas, p. 32, 3500 rpm, Ø 179 mm",
+      "associacao": "Leitura gráfica aproximada da curva identificada para o rotor indicado. Confirmar a versão comercial e as condições reais de sucção."
+    },
+    {
+      "ids": [
+        "thebe-curvas-r-18-r-7.5-179"
+      ],
+      "pontos": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          10,
+          2.1
+        ],
+        [
+          15,
+          2.8
+        ],
+        [
+          20,
+          4
+        ],
+        [
+          25,
+          5.4
+        ],
+        [
+          26,
+          5.6
+        ]
+      ],
+      "fonte": "Thebe Catálogo geral de curvas, p. 37, 3500 rpm, Ø 179 mm",
+      "associacao": "Leitura gráfica aproximada da curva identificada para o rotor indicado. Confirmar a versão comercial e as condições reais de sucção."
+    },
+    {
+      "ids": [
+        "thebe-curvas-p-18-3-40-179"
+      ],
+      "pontos": [
+        [
+          5,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          15,
+          2.1
+        ],
+        [
+          20,
+          2.4
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          30,
+          3.7
+        ],
+        [
+          35,
+          4.7
+        ],
+        [
+          40,
+          5.8
+        ],
+        [
+          45,
+          7.1
+        ]
+      ],
+      "fonte": "Thebe Catálogo geral de curvas, p. 64, 3500 rpm, Ø 179 mm",
+      "associacao": "Leitura gráfica aproximada da curva identificada para o rotor indicado. Confirmar a versão comercial e as condições reais de sucção."
+    }
+  ]
+}

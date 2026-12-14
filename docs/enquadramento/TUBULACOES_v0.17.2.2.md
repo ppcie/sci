@@ -1,0 +1,6 @@
+# v0.17.2.2 — Catálogo piloto de tubulações
+- Base v0.17.2.1. Preserva enquadramento, SVGs e cálculo de velocidades.
+- Fonte dimensional: imagens fornecidas pelo usuário em 11/12/2026 (referências indicadas: Tubonasa e Açovisa). Transcritas as dez bitolas de 2 a 16 pol. presentes na tabela; 5 pol. e outras ausentes não foram incluídas. Catálogo de aço piloto, não homologação de produto. SCH 10, 40, 80, sem tratar STD e XS como sinônimos universais. Confirmar dados do fabricante e classe de pressão. Não foi verificado o catálogo de cada fabricante.
+- IT 03 Parte II, 5.11.6.1 e 5.11.6.2: DN65 mínimo geral; DN50 apenas tipos 1/2 mediante comprovação de desempenho hidráulico dos componentes e do sistema por laudo de laboratório oficial competente. Aviso obrigatório na interface quando escolhido DN50, independente de resultado de velocidade. Não declara conformidade integral.
+- Di = De - 2e, em mm; cálculo de velocidade usa Di. Sem padrão de Schedule escolhido automaticamente. Campos vazios no início. Sessão schema 3 guarda DN e SCH, não converte diâmetros manuais antigos por aproximação. Mantém índice de configuração e vazão Tipo 5 quando contexto é o mesmo.
+- Coeficientes C, perdas e demais verificações permanecem para as próximas etapas. Material e especificação mecânica serão tratados separadamente.

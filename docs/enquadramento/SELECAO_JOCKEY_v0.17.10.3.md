@@ -1,0 +1,7 @@
+# v0.17.10.3 — Terminologia, SVG e banco BT4
+
+Base: v0.17.10.2 aprovada. Três SVG estáticos originais preservados byte a byte. Simulador dinâmico usa a geometria e estilo do cartão enterrado (tomada vertical e símbolo de válvula de pé para Hs positivo, eixo, apoio e labels), mantendo slider independente. Rótulos: elevado, ao nível do solo, enterrado. IDs internos e regra normativa inalterados.
+
+Schneider Tabela de seleção 2025, p. 61: BPI BT4-0505E7 (0,5 cv, 7 estágios, shut-off 85 mca), BPI BT4-1010E8 (1 cv, 8 estágios, shut-off 100 mca). Ambas 3 m de sucção, 1″/1″, rotor 79 mm, trifásicas 60 Hz. Vazões para sucção 0 mca. Asteriscos em 20 e 30 mca excluídos; não extrapolar. Interpolação até shut-off explícito aproxima a curva.
+
+Triagem: shut-off da jockey superior à referência da principal; Q positivo na referência; Q ≤20 L/min na referência e 10 mca abaixo. Faixa de 10 mca é hipótese preliminar de triagem, não regulagem de pressostatos nem certificação de vazão máxima da bomba em todo o domínio. A escolha segue menor potência e menor shut-off. Sem candidata não se inventa equipamento. A altura de sucção da principal é apenas cenário independente: alerta se excede 3 m, caso jockey esteja à mesma cota. Confirmar geometria real, escorva, NPSH, faixa efetiva e perdas, conforme IT 03 Parte II C.1.15/C.1.15.1. Não se usa a altura manométrica de projeto como referência. Pressostatos e outros fabricantes pendentes.

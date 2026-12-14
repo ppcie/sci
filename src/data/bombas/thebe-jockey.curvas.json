@@ -1,0 +1,812 @@
+{
+  "fabricante": "Thebe",
+  "catalogo": "Catálogo geral de curvas",
+  "frequenciaHz": 60,
+  "observacao": "Pontos positivos tabelados. Altura máxima adotada como shut-off para triagem, a confirmar; zeros em colunas posteriores à altura máxima não usados. Limites de sucção não informados no recorte.",
+  "configuracoes": [
+    {
+      "id": "thebe-tbo-0509-0.5",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 57,
+      "modelo": "TBO-0509",
+      "potenciaCv": 0.5,
+      "estagios": 9,
+      "rotorMm": null,
+      "shutoffMca": 83.2,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1¼″",
+      "bocalRecalque": "1¼″",
+      "pontos": [
+        [
+          20,
+          1.7
+        ],
+        [
+          30,
+          1.6
+        ],
+        [
+          40,
+          1.4
+        ],
+        [
+          50,
+          1.2
+        ],
+        [
+          60,
+          1
+        ],
+        [
+          70,
+          0.7
+        ],
+        [
+          80,
+          0.2
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-tbo-0512-0.75",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 57,
+      "modelo": "TBO-0512",
+      "potenciaCv": 0.75,
+      "estagios": 12,
+      "rotorMm": null,
+      "shutoffMca": 111,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1¼″",
+      "bocalRecalque": "1¼″",
+      "pontos": [
+        [
+          30,
+          1.7
+        ],
+        [
+          40,
+          1.6
+        ],
+        [
+          50,
+          1.4
+        ],
+        [
+          60,
+          1.3
+        ],
+        [
+          70,
+          1.1
+        ],
+        [
+          80,
+          0.9
+        ],
+        [
+          90,
+          0.8
+        ],
+        [
+          100,
+          0.5
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-tbo-0515-1",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 57,
+      "modelo": "TBO-0515",
+      "potenciaCv": 1,
+      "estagios": 15,
+      "rotorMm": null,
+      "shutoffMca": 139,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1¼″",
+      "bocalRecalque": "1¼″",
+      "pontos": [
+        [
+          40,
+          1.7
+        ],
+        [
+          50,
+          1.6
+        ],
+        [
+          60,
+          1.5
+        ],
+        [
+          70,
+          1.3
+        ],
+        [
+          80,
+          1.2
+        ],
+        [
+          90,
+          1.1
+        ],
+        [
+          100,
+          0.9
+        ],
+        [
+          115,
+          0.7
+        ],
+        [
+          130,
+          0.3
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-tbo-0520-1.5",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 57,
+      "modelo": "TBO-0520",
+      "potenciaCv": 1.5,
+      "estagios": 20,
+      "rotorMm": null,
+      "shutoffMca": 185,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1¼″",
+      "bocalRecalque": "1¼″",
+      "pontos": [
+        [
+          60,
+          1.6
+        ],
+        [
+          70,
+          1.5
+        ],
+        [
+          80,
+          1.5
+        ],
+        [
+          90,
+          1.4
+        ],
+        [
+          100,
+          1.2
+        ],
+        [
+          115,
+          1.1
+        ],
+        [
+          130,
+          1
+        ],
+        [
+          140,
+          0.9
+        ],
+        [
+          165,
+          0.6
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-tbo-0526-2",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 57,
+      "modelo": "TBO-0526",
+      "potenciaCv": 2,
+      "estagios": 26,
+      "rotorMm": null,
+      "shutoffMca": 241,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1¼″",
+      "bocalRecalque": "1¼″",
+      "pontos": [
+        [
+          80,
+          1.6
+        ],
+        [
+          90,
+          1.5
+        ],
+        [
+          100,
+          1.4
+        ],
+        [
+          115,
+          1.4
+        ],
+        [
+          130,
+          1.3
+        ],
+        [
+          140,
+          1.2
+        ],
+        [
+          165,
+          1
+        ],
+        [
+          180,
+          0.9
+        ],
+        [
+          190,
+          0.7
+        ],
+        [
+          200,
+          0.7
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-tbo-0533-3",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 57,
+      "modelo": "TBO-0533",
+      "potenciaCv": 3,
+      "estagios": 33,
+      "rotorMm": null,
+      "shutoffMca": 305,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "1¼″",
+      "bocalRecalque": "1¼″",
+      "pontos": [
+        [
+          90,
+          1.7
+        ],
+        [
+          100,
+          1.6
+        ],
+        [
+          115,
+          1.5
+        ],
+        [
+          130,
+          1.5
+        ],
+        [
+          140,
+          1.4
+        ],
+        [
+          165,
+          1.3
+        ],
+        [
+          180,
+          1.2
+        ],
+        [
+          190,
+          1.1
+        ],
+        [
+          200,
+          1
+        ],
+        [
+          255,
+          0.7
+        ],
+        [
+          270,
+          0.6
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16a-0.5",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 70,
+      "modelo": "RE-16A",
+      "potenciaCv": 0.5,
+      "estagios": 1,
+      "rotorMm": 120,
+      "shutoffMca": 44,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          20,
+          2.38
+        ],
+        [
+          25,
+          2.25
+        ],
+        [
+          30,
+          1.5
+        ],
+        [
+          35,
+          0.9
+        ],
+        [
+          40,
+          0.4
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16a-1",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 70,
+      "modelo": "RE-16A",
+      "potenciaCv": 1,
+      "estagios": 1,
+      "rotorMm": 137,
+      "shutoffMca": 58,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          30,
+          2.18
+        ],
+        [
+          35,
+          2.17
+        ],
+        [
+          40,
+          1.95
+        ],
+        [
+          45,
+          1.35
+        ],
+        [
+          50,
+          0.75
+        ],
+        [
+          55,
+          0.25
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16a-1.5",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 70,
+      "modelo": "RE-16A",
+      "potenciaCv": 1.5,
+      "estagios": 1,
+      "rotorMm": 150,
+      "shutoffMca": 72,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          35,
+          2.25
+        ],
+        [
+          40,
+          2.24
+        ],
+        [
+          45,
+          2.22
+        ],
+        [
+          50,
+          2.05
+        ],
+        [
+          55,
+          1.55
+        ],
+        [
+          60,
+          1.1
+        ],
+        [
+          70,
+          0.2
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16a-2",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 70,
+      "modelo": "RE-16A",
+      "potenciaCv": 2,
+      "estagios": 1,
+      "rotorMm": 155,
+      "shutoffMca": 75,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          25,
+          1.92
+        ],
+        [
+          30,
+          1.91
+        ],
+        [
+          35,
+          1.91
+        ],
+        [
+          40,
+          1.91
+        ],
+        [
+          45,
+          1.9
+        ],
+        [
+          50,
+          1.85
+        ],
+        [
+          55,
+          1.65
+        ],
+        [
+          60,
+          1.4
+        ],
+        [
+          70,
+          0.5
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16a-3",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 70,
+      "modelo": "RE-16A",
+      "potenciaCv": 3,
+      "estagios": 1,
+      "rotorMm": 159,
+      "shutoffMca": 84,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          50,
+          2.2
+        ],
+        [
+          55,
+          2.18
+        ],
+        [
+          60,
+          2.1
+        ],
+        [
+          70,
+          1.3
+        ],
+        [
+          80,
+          0.3
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16bv-0.5",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 71,
+      "modelo": "RE-16BV",
+      "potenciaCv": 0.5,
+      "estagios": 1,
+      "rotorMm": 120,
+      "shutoffMca": 58,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          20,
+          1.3
+        ],
+        [
+          25,
+          1.26
+        ],
+        [
+          30,
+          1.23
+        ],
+        [
+          35,
+          1.16
+        ],
+        [
+          40,
+          0.76
+        ],
+        [
+          45,
+          0.52
+        ],
+        [
+          50,
+          0.32
+        ],
+        [
+          55,
+          0.1
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16bv-1",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 71,
+      "modelo": "RE-16BV",
+      "potenciaCv": 1,
+      "estagios": 1,
+      "rotorMm": 137,
+      "shutoffMca": 78,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          40,
+          1.17
+        ],
+        [
+          45,
+          1.16
+        ],
+        [
+          50,
+          1.14
+        ],
+        [
+          55,
+          0.94
+        ],
+        [
+          60,
+          0.68
+        ],
+        [
+          70,
+          0.28
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16bv-1.5",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 71,
+      "modelo": "RE-16BV",
+      "potenciaCv": 1.5,
+      "estagios": 1,
+      "rotorMm": 150,
+      "shutoffMca": 94,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          35,
+          1.23
+        ],
+        [
+          40,
+          1.22
+        ],
+        [
+          45,
+          1.21
+        ],
+        [
+          50,
+          1.2
+        ],
+        [
+          55,
+          1.2
+        ],
+        [
+          60,
+          1.18
+        ],
+        [
+          70,
+          1.04
+        ],
+        [
+          80,
+          0.56
+        ],
+        [
+          90,
+          0.2
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16bv-2",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 71,
+      "modelo": "RE-16BV",
+      "potenciaCv": 2,
+      "estagios": 1,
+      "rotorMm": 155,
+      "shutoffMca": 108,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          35,
+          0.95
+        ],
+        [
+          40,
+          0.95
+        ],
+        [
+          45,
+          0.94
+        ],
+        [
+          50,
+          0.93
+        ],
+        [
+          55,
+          0.92
+        ],
+        [
+          60,
+          0.91
+        ],
+        [
+          70,
+          0.85
+        ],
+        [
+          80,
+          0.7
+        ],
+        [
+          90,
+          0.44
+        ],
+        [
+          100,
+          0.19
+        ]
+      ],
+      "faixaProibidaMca": []
+    },
+    {
+      "id": "thebe-re-16bv-3",
+      "fabricante": "Thebe",
+      "catalogo": "Catálogo geral de curvas",
+      "pagina": 71,
+      "modelo": "RE-16BV",
+      "potenciaCv": 3,
+      "estagios": 1,
+      "rotorMm": 159,
+      "shutoffMca": 118,
+      "shutoffInferido": true,
+      "succaoMaxMca": null,
+      "bocalSuccao": "¾″",
+      "bocalRecalque": "¾″",
+      "pontos": [
+        [
+          40,
+          1.2
+        ],
+        [
+          45,
+          1.19
+        ],
+        [
+          50,
+          1.18
+        ],
+        [
+          55,
+          1.17
+        ],
+        [
+          60,
+          1.16
+        ],
+        [
+          70,
+          1.15
+        ],
+        [
+          80,
+          1.06
+        ],
+        [
+          90,
+          0.76
+        ],
+        [
+          100,
+          0.49
+        ],
+        [
+          110,
+          0.18
+        ]
+      ],
+      "faixaProibidaMca": []
+    }
+  ]
+}

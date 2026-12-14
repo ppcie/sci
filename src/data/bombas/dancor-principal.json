@@ -1,0 +1,3298 @@
+{
+  "versao": "0.17.15.4",
+  "fabricante": "Dancor",
+  "configuracoes": [
+    {
+      "id": "dancor-77-4-0-138",
+      "fabricante": "Dancor",
+      "modelo": "416 TJM/MJM",
+      "potenciaCv": 4,
+      "rotorMm": 138,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 31,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 77,
+        "paginas": [
+          77
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 24,
+          "qM3h": 25.7
+        },
+        {
+          "hMca": 26,
+          "qM3h": 22.7
+        },
+        {
+          "hMca": 28,
+          "qM3h": 19
+        },
+        {
+          "hMca": 30,
+          "qM3h": 13.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-77-5-0-145",
+      "fabricante": "Dancor",
+      "modelo": "616 TJM/MJM",
+      "potenciaCv": 5,
+      "rotorMm": 145,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 35,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 77,
+        "paginas": [
+          77
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 24,
+          "qM3h": 31.9
+        },
+        {
+          "hMca": 26,
+          "qM3h": 29.5
+        },
+        {
+          "hMca": 28,
+          "qM3h": 26.8
+        },
+        {
+          "hMca": 30,
+          "qM3h": 23.4
+        },
+        {
+          "hMca": 32,
+          "qM3h": 19.1
+        },
+        {
+          "hMca": 34,
+          "qM3h": 12.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-77-7-5-155",
+      "fabricante": "Dancor",
+      "modelo": "646 TJM/MJM",
+      "potenciaCv": 7.5,
+      "rotorMm": 155,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 43,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 77,
+        "paginas": [
+          77
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 34,
+          "qM3h": 39
+        },
+        {
+          "hMca": 36,
+          "qM3h": 36.3
+        },
+        {
+          "hMca": 38,
+          "qM3h": 32.7
+        },
+        {
+          "hMca": 40,
+          "qM3h": 27.7
+        },
+        {
+          "hMca": 42,
+          "qM3h": 16.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-77-10-0-180",
+      "fabricante": "Dancor",
+      "modelo": "666 TJM",
+      "potenciaCv": 10,
+      "rotorMm": 180,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 62,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 77,
+        "paginas": [
+          77
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 52,
+          "qM3h": 34
+        },
+        {
+          "hMca": 54,
+          "qM3h": 30.6
+        },
+        {
+          "hMca": 56,
+          "qM3h": 26.9
+        },
+        {
+          "hMca": 58,
+          "qM3h": 22.7
+        },
+        {
+          "hMca": 60,
+          "qM3h": 17.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-79-0-75-125",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-10 com flange",
+      "potenciaCv": 0.75,
+      "rotorMm": 125,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 26,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 79,
+        "paginas": [
+          79
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 12
+        },
+        {
+          "hMca": 14,
+          "qM3h": 11.1
+        },
+        {
+          "hMca": 16,
+          "qM3h": 10.1
+        },
+        {
+          "hMca": 18,
+          "qM3h": 9
+        },
+        {
+          "hMca": 20,
+          "qM3h": 7.7
+        },
+        {
+          "hMca": 22,
+          "qM3h": 6.2
+        },
+        {
+          "hMca": 24,
+          "qM3h": 4.3
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-79-1-0-133",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-10 com flange",
+      "potenciaCv": 1,
+      "rotorMm": 133,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 31,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 79,
+        "paginas": [
+          79
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 14.1
+        },
+        {
+          "hMca": 14,
+          "qM3h": 13.4
+        },
+        {
+          "hMca": 16,
+          "qM3h": 12.6
+        },
+        {
+          "hMca": 18,
+          "qM3h": 11.7
+        },
+        {
+          "hMca": 20,
+          "qM3h": 10.7
+        },
+        {
+          "hMca": 22,
+          "qM3h": 9.5
+        },
+        {
+          "hMca": 24,
+          "qM3h": 8.2
+        },
+        {
+          "hMca": 26,
+          "qM3h": 6.6
+        },
+        {
+          "hMca": 28,
+          "qM3h": 4.5
+        },
+        {
+          "hMca": 30,
+          "qM3h": 1.3
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-79-1-5-143",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-10 com flange",
+      "potenciaCv": 1.5,
+      "rotorMm": 143,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 33,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 79,
+        "paginas": [
+          79
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 13.4
+        },
+        {
+          "hMca": 16,
+          "qM3h": 12.9
+        },
+        {
+          "hMca": 18,
+          "qM3h": 12.2
+        },
+        {
+          "hMca": 20,
+          "qM3h": 11.5
+        },
+        {
+          "hMca": 22,
+          "qM3h": 10.7
+        },
+        {
+          "hMca": 24,
+          "qM3h": 9.8
+        },
+        {
+          "hMca": 26,
+          "qM3h": 8.7
+        },
+        {
+          "hMca": 28,
+          "qM3h": 7.3
+        },
+        {
+          "hMca": 30,
+          "qM3h": 5.3
+        },
+        {
+          "hMca": 32,
+          "qM3h": 2.4
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-79-2-0-153",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-10 com flange",
+      "potenciaCv": 2,
+      "rotorMm": 153,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 40,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 79,
+        "paginas": [
+          79
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 15.1
+        },
+        {
+          "hMca": 16,
+          "qM3h": 14.7
+        },
+        {
+          "hMca": 18,
+          "qM3h": 14.3
+        },
+        {
+          "hMca": 20,
+          "qM3h": 13.8
+        },
+        {
+          "hMca": 22,
+          "qM3h": 13.3
+        },
+        {
+          "hMca": 24,
+          "qM3h": 12.7
+        },
+        {
+          "hMca": 26,
+          "qM3h": 12.1
+        },
+        {
+          "hMca": 28,
+          "qM3h": 11.3
+        },
+        {
+          "hMca": 30,
+          "qM3h": 10.4
+        },
+        {
+          "hMca": 32,
+          "qM3h": 9.3
+        },
+        {
+          "hMca": 34,
+          "qM3h": 7.7
+        },
+        {
+          "hMca": 36,
+          "qM3h": 5.2
+        },
+        {
+          "hMca": 38,
+          "qM3h": 2.3
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-79-3-0-162",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-10 com flange",
+      "potenciaCv": 3,
+      "rotorMm": 162,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 44,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 79,
+        "paginas": [
+          79
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 14.4
+        },
+        {
+          "hMca": 16,
+          "qM3h": 14.1
+        },
+        {
+          "hMca": 18,
+          "qM3h": 13.7
+        },
+        {
+          "hMca": 20,
+          "qM3h": 13.3
+        },
+        {
+          "hMca": 22,
+          "qM3h": 12.8
+        },
+        {
+          "hMca": 24,
+          "qM3h": 12.4
+        },
+        {
+          "hMca": 26,
+          "qM3h": 11.8
+        },
+        {
+          "hMca": 28,
+          "qM3h": 11.3
+        },
+        {
+          "hMca": 30,
+          "qM3h": 10.6
+        },
+        {
+          "hMca": 32,
+          "qM3h": 9.8
+        },
+        {
+          "hMca": 34,
+          "qM3h": 8.8
+        },
+        {
+          "hMca": 36,
+          "qM3h": 7.4
+        },
+        {
+          "hMca": 38,
+          "qM3h": 5.6
+        },
+        {
+          "hMca": 40,
+          "qM3h": 3.4
+        },
+        {
+          "hMca": 42,
+          "qM3h": 1.7
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-81-1-5-129",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-14 com flange",
+      "potenciaCv": 1.5,
+      "rotorMm": 129,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 30,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 81,
+        "paginas": [
+          81
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 12.2
+        },
+        {
+          "hMca": 28,
+          "qM3h": 8.7
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-81-2-0-135",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-14 com flange",
+      "potenciaCv": 2,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 35,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 81,
+        "paginas": [
+          81
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 30,
+          "qM3h": 15.2
+        },
+        {
+          "hMca": 32,
+          "qM3h": 12.1
+        },
+        {
+          "hMca": 34,
+          "qM3h": 6.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-81-3-0-148",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-14 com flange",
+      "potenciaCv": 3,
+      "rotorMm": 148,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 41,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 81,
+        "paginas": [
+          81
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 34,
+          "qM3h": 14.8
+        },
+        {
+          "hMca": 36,
+          "qM3h": 13.1
+        },
+        {
+          "hMca": 38,
+          "qM3h": 11.1
+        },
+        {
+          "hMca": 40,
+          "qM3h": 8.6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-83-0-75-96",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-16 com flange",
+      "potenciaCv": 0.75,
+      "rotorMm": 96,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 15,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 83,
+        "paginas": [
+          83
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 4,
+          "qM3h": 14.6
+        },
+        {
+          "hMca": 6,
+          "qM3h": 13.7
+        },
+        {
+          "hMca": 8,
+          "qM3h": 12.8
+        },
+        {
+          "hMca": 10,
+          "qM3h": 11.7
+        },
+        {
+          "hMca": 12,
+          "qM3h": 10.3
+        },
+        {
+          "hMca": 14,
+          "qM3h": 8.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-83-1-0-104",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-16 com flange",
+      "potenciaCv": 1,
+      "rotorMm": 104,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 18,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 83,
+        "paginas": [
+          83
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 6,
+          "qM3h": 15
+        },
+        {
+          "hMca": 8,
+          "qM3h": 14.1
+        },
+        {
+          "hMca": 10,
+          "qM3h": 13.2
+        },
+        {
+          "hMca": 12,
+          "qM3h": 12.1
+        },
+        {
+          "hMca": 14,
+          "qM3h": 10.8
+        },
+        {
+          "hMca": 16,
+          "qM3h": 9.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-83-1-5-112",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-16 com flange",
+      "potenciaCv": 1.5,
+      "rotorMm": 112,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 83,
+        "paginas": [
+          83
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 8,
+          "qM3h": 17.6
+        },
+        {
+          "hMca": 10,
+          "qM3h": 16.9
+        },
+        {
+          "hMca": 12,
+          "qM3h": 16.1
+        },
+        {
+          "hMca": 14,
+          "qM3h": 15.2
+        },
+        {
+          "hMca": 16,
+          "qM3h": 14.2
+        },
+        {
+          "hMca": 18,
+          "qM3h": 12.8
+        },
+        {
+          "hMca": 20,
+          "qM3h": 10.7
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-83-2-0-121",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-16 com flange",
+      "potenciaCv": 2,
+      "rotorMm": 121,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 25,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 83,
+        "paginas": [
+          83
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 17.8
+        },
+        {
+          "hMca": 12,
+          "qM3h": 17.3
+        },
+        {
+          "hMca": 14,
+          "qM3h": 16.6
+        },
+        {
+          "hMca": 16,
+          "qM3h": 15.9
+        },
+        {
+          "hMca": 18,
+          "qM3h": 15.1
+        },
+        {
+          "hMca": 20,
+          "qM3h": 14.1
+        },
+        {
+          "hMca": 22,
+          "qM3h": 12.7
+        },
+        {
+          "hMca": 24,
+          "qM3h": 10.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-83-3-0-135",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-16 com flange",
+      "potenciaCv": 3,
+      "rotorMm": 135,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 32,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2,
+      "bocalRecalquePol": 2,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 83,
+        "paginas": [
+          83
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 16,
+          "qM3h": 17.9
+        },
+        {
+          "hMca": 18,
+          "qM3h": 17.3
+        },
+        {
+          "hMca": 20,
+          "qM3h": 16.7
+        },
+        {
+          "hMca": 22,
+          "qM3h": 16
+        },
+        {
+          "hMca": 24,
+          "qM3h": 15.2
+        },
+        {
+          "hMca": 26,
+          "qM3h": 14.2
+        },
+        {
+          "hMca": 28,
+          "qM3h": 12.9
+        },
+        {
+          "hMca": 30,
+          "qM3h": 10.6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-85-2-0-113",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-21 com flange",
+      "potenciaCv": 2,
+      "rotorMm": 113,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 21,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 85,
+        "paginas": [
+          85
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 6,
+          "qM3h": 36.2
+        },
+        {
+          "hMca": 8,
+          "qM3h": 34
+        },
+        {
+          "hMca": 10,
+          "qM3h": 31.5
+        },
+        {
+          "hMca": 12,
+          "qM3h": 28.7
+        },
+        {
+          "hMca": 14,
+          "qM3h": 26.1
+        },
+        {
+          "hMca": 16,
+          "qM3h": 23.2
+        },
+        {
+          "hMca": 18,
+          "qM3h": 18.5
+        },
+        {
+          "hMca": 20,
+          "qM3h": 13.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-85-3-0-125",
+      "fabricante": "Dancor",
+      "modelo": "CAM W-21 com flange",
+      "potenciaCv": 3,
+      "rotorMm": 125,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 26,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 85,
+        "paginas": [
+          85
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 34.3
+        },
+        {
+          "hMca": 16,
+          "qM3h": 31.9
+        },
+        {
+          "hMca": 18,
+          "qM3h": 29.2
+        },
+        {
+          "hMca": 20,
+          "qM3h": 26.1
+        },
+        {
+          "hMca": 22,
+          "qM3h": 22.5
+        },
+        {
+          "hMca": 24,
+          "qM3h": 18.6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-87-2-0-108",
+      "fabricante": "Dancor",
+      "modelo": "27-50 JM",
+      "potenciaCv": 2,
+      "rotorMm": 108,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 17,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 87,
+        "paginas": [
+          87
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 6,
+          "qM3h": 41.1
+        },
+        {
+          "hMca": 8,
+          "qM3h": 37.6
+        },
+        {
+          "hMca": 10,
+          "qM3h": 33.6
+        },
+        {
+          "hMca": 12,
+          "qM3h": 28.5
+        },
+        {
+          "hMca": 14,
+          "qM3h": 21.7
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-87-3-0-118",
+      "fabricante": "Dancor",
+      "modelo": "27-50 JM",
+      "potenciaCv": 3,
+      "rotorMm": 118,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 22,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 87,
+        "paginas": [
+          87
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 59.6
+        },
+        {
+          "hMca": 12,
+          "qM3h": 55.4
+        },
+        {
+          "hMca": 14,
+          "qM3h": 50.3
+        },
+        {
+          "hMca": 16,
+          "qM3h": 44.9
+        },
+        {
+          "hMca": 18,
+          "qM3h": 39.4
+        },
+        {
+          "hMca": 20,
+          "qM3h": 32.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-87-4-0-125",
+      "fabricante": "Dancor",
+      "modelo": "27-50 JM",
+      "potenciaCv": 4,
+      "rotorMm": 125,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 25,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 87,
+        "paginas": [
+          87
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 10,
+          "qM3h": 63.2
+        },
+        {
+          "hMca": 12,
+          "qM3h": 59.1
+        },
+        {
+          "hMca": 14,
+          "qM3h": 55.2
+        },
+        {
+          "hMca": 16,
+          "qM3h": 51
+        },
+        {
+          "hMca": 18,
+          "qM3h": 45.6
+        },
+        {
+          "hMca": 20,
+          "qM3h": 41.8
+        },
+        {
+          "hMca": 22,
+          "qM3h": 35.4
+        },
+        {
+          "hMca": 24,
+          "qM3h": 27.9
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-87-5-0-130",
+      "fabricante": "Dancor",
+      "modelo": "27-50 JM",
+      "potenciaCv": 5,
+      "rotorMm": 130,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 27,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 87,
+        "paginas": [
+          87
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 12,
+          "qM3h": 67
+        },
+        {
+          "hMca": 14,
+          "qM3h": 63.2
+        },
+        {
+          "hMca": 16,
+          "qM3h": 59.1
+        },
+        {
+          "hMca": 18,
+          "qM3h": 54.3
+        },
+        {
+          "hMca": 20,
+          "qM3h": 50
+        },
+        {
+          "hMca": 22,
+          "qM3h": 44.8
+        },
+        {
+          "hMca": 24,
+          "qM3h": 38.2
+        },
+        {
+          "hMca": 26,
+          "qM3h": 28
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-87-7-5-140",
+      "fabricante": "Dancor",
+      "modelo": "27-50 JM",
+      "potenciaCv": 7.5,
+      "rotorMm": 140,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 35,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 87,
+        "paginas": [
+          87
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 14,
+          "qM3h": 68.5
+        },
+        {
+          "hMca": 16,
+          "qM3h": 66.7
+        },
+        {
+          "hMca": 18,
+          "qM3h": 64.5
+        },
+        {
+          "hMca": 20,
+          "qM3h": 61.8
+        },
+        {
+          "hMca": 22,
+          "qM3h": 58.7
+        },
+        {
+          "hMca": 24,
+          "qM3h": 54.3
+        },
+        {
+          "hMca": 26,
+          "qM3h": 51
+        },
+        {
+          "hMca": 28,
+          "qM3h": 46.9
+        },
+        {
+          "hMca": 30,
+          "qM3h": 41.8
+        },
+        {
+          "hMca": 32,
+          "qM3h": 34.6
+        },
+        {
+          "hMca": 34,
+          "qM3h": 26.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-89-10-0-139",
+      "fabricante": "Dancor",
+      "modelo": "63-90 JM",
+      "potenciaCv": 10,
+      "rotorMm": 139,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 29,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 89,
+        "paginas": [
+          89
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 18,
+          "qM3h": 73.8
+        },
+        {
+          "hMca": 20,
+          "qM3h": 67.5
+        },
+        {
+          "hMca": 22,
+          "qM3h": 62.2
+        },
+        {
+          "hMca": 24,
+          "qM3h": 55.6
+        },
+        {
+          "hMca": 26,
+          "qM3h": 50.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-89-12-5-152",
+      "fabricante": "Dancor",
+      "modelo": "63-90 JM",
+      "potenciaCv": 12.5,
+      "rotorMm": 152,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 37,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 89,
+        "paginas": [
+          89
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 79.5
+        },
+        {
+          "hMca": 24,
+          "qM3h": 76
+        },
+        {
+          "hMca": 26,
+          "qM3h": 72.1
+        },
+        {
+          "hMca": 28,
+          "qM3h": 67.8
+        },
+        {
+          "hMca": 30,
+          "qM3h": 63
+        },
+        {
+          "hMca": 32,
+          "qM3h": 57.2
+        },
+        {
+          "hMca": 34,
+          "qM3h": 50.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-89-15-0-161",
+      "fabricante": "Dancor",
+      "modelo": "63-90 JM",
+      "potenciaCv": 15,
+      "rotorMm": 161,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 44,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 89,
+        "paginas": [
+          89
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 26,
+          "qM3h": 89.8
+        },
+        {
+          "hMca": 28,
+          "qM3h": 85.8
+        },
+        {
+          "hMca": 30,
+          "qM3h": 81.5
+        },
+        {
+          "hMca": 32,
+          "qM3h": 76.9
+        },
+        {
+          "hMca": 34,
+          "qM3h": 71.9
+        },
+        {
+          "hMca": 36,
+          "qM3h": 66.4
+        },
+        {
+          "hMca": 38,
+          "qM3h": 60.1
+        },
+        {
+          "hMca": 40,
+          "qM3h": 52.7
+        },
+        {
+          "hMca": 42,
+          "qM3h": 43.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-89-20-0-172",
+      "fabricante": "Dancor",
+      "modelo": "63-90 JM",
+      "potenciaCv": 20,
+      "rotorMm": 172,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 55,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 89,
+        "paginas": [
+          89
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 28,
+          "qM3h": 98.2
+        },
+        {
+          "hMca": 30,
+          "qM3h": 97.6
+        },
+        {
+          "hMca": 32,
+          "qM3h": 96.9
+        },
+        {
+          "hMca": 34,
+          "qM3h": 96.6
+        },
+        {
+          "hMca": 36,
+          "qM3h": 96.3
+        },
+        {
+          "hMca": 38,
+          "qM3h": 95.4
+        },
+        {
+          "hMca": 40,
+          "qM3h": 93.4
+        },
+        {
+          "hMca": 42,
+          "qM3h": 89.9
+        },
+        {
+          "hMca": 44,
+          "qM3h": 86.2
+        },
+        {
+          "hMca": 46,
+          "qM3h": 81
+        },
+        {
+          "hMca": 48,
+          "qM3h": 74.6
+        },
+        {
+          "hMca": 50,
+          "qM3h": 67
+        },
+        {
+          "hMca": 52,
+          "qM3h": 59.4
+        },
+        {
+          "hMca": 54,
+          "qM3h": 49.3
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-89-25-0-184",
+      "fabricante": "Dancor",
+      "modelo": "63-90 JM",
+      "potenciaCv": 25,
+      "rotorMm": 184,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 65,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 89,
+        "paginas": [
+          89
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 52,
+          "qM3h": 97.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 92.1
+        },
+        {
+          "hMca": 56,
+          "qM3h": 86.2
+        },
+        {
+          "hMca": 58,
+          "qM3h": 79.5
+        },
+        {
+          "hMca": 60,
+          "qM3h": 71.8
+        },
+        {
+          "hMca": 62,
+          "qM3h": 62.4
+        },
+        {
+          "hMca": 64,
+          "qM3h": 49.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-89-30-0-194",
+      "fabricante": "Dancor",
+      "modelo": "63-90 JM",
+      "potenciaCv": 30,
+      "rotorMm": 194,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 74,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 3,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 89,
+        "paginas": [
+          89
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 60,
+          "qM3h": 92.7
+        },
+        {
+          "hMca": 62,
+          "qM3h": 87.5
+        },
+        {
+          "hMca": 64,
+          "qM3h": 83.2
+        },
+        {
+          "hMca": 66,
+          "qM3h": 76.5
+        },
+        {
+          "hMca": 68,
+          "qM3h": 70.3
+        },
+        {
+          "hMca": 70,
+          "qM3h": 64
+        },
+        {
+          "hMca": 72,
+          "qM3h": 55
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-91-4-0-140",
+      "fabricante": "Dancor",
+      "modelo": "51-30 JM",
+      "potenciaCv": 4,
+      "rotorMm": 140,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 33,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 91,
+        "paginas": [
+          91
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 22,
+          "qM3h": 31.3
+        },
+        {
+          "hMca": 24,
+          "qM3h": 29.7
+        },
+        {
+          "hMca": 26,
+          "qM3h": 27.9
+        },
+        {
+          "hMca": 28,
+          "qM3h": 25.8
+        },
+        {
+          "hMca": 30,
+          "qM3h": 23
+        },
+        {
+          "hMca": 32,
+          "qM3h": 18.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-91-5-0-148",
+      "fabricante": "Dancor",
+      "modelo": "51-30 JM",
+      "potenciaCv": 5,
+      "rotorMm": 148,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 39,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 91,
+        "paginas": [
+          91
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 28,
+          "qM3h": 31.4
+        },
+        {
+          "hMca": 30,
+          "qM3h": 29.7
+        },
+        {
+          "hMca": 32,
+          "qM3h": 27.7
+        },
+        {
+          "hMca": 34,
+          "qM3h": 25.2
+        },
+        {
+          "hMca": 36,
+          "qM3h": 21.7
+        },
+        {
+          "hMca": 38,
+          "qM3h": 13.9
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-91-7-5-168",
+      "fabricante": "Dancor",
+      "modelo": "51-30 JM",
+      "potenciaCv": 7.5,
+      "rotorMm": 168,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 56,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 91,
+        "paginas": [
+          91
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 38,
+          "qM3h": 33.9
+        },
+        {
+          "hMca": 40,
+          "qM3h": 33.1
+        },
+        {
+          "hMca": 42,
+          "qM3h": 32.2
+        },
+        {
+          "hMca": 44,
+          "qM3h": 31.2
+        },
+        {
+          "hMca": 46,
+          "qM3h": 30
+        },
+        {
+          "hMca": 48,
+          "qM3h": 28.7
+        },
+        {
+          "hMca": 50,
+          "qM3h": 27
+        },
+        {
+          "hMca": 52,
+          "qM3h": 24.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 17.6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-91-10-0-180",
+      "fabricante": "Dancor",
+      "modelo": "51-30 JM",
+      "potenciaCv": 10,
+      "rotorMm": 180,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 63,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 91,
+        "paginas": [
+          91
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 44,
+          "qM3h": 32.8
+        },
+        {
+          "hMca": 46,
+          "qM3h": 32.4
+        },
+        {
+          "hMca": 48,
+          "qM3h": 31.9
+        },
+        {
+          "hMca": 50,
+          "qM3h": 31.4
+        },
+        {
+          "hMca": 52,
+          "qM3h": 30.8
+        },
+        {
+          "hMca": 54,
+          "qM3h": 30.1
+        },
+        {
+          "hMca": 56,
+          "qM3h": 28.9
+        },
+        {
+          "hMca": 58,
+          "qM3h": 26.1
+        },
+        {
+          "hMca": 60,
+          "qM3h": 20.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-93-20-0-190",
+      "fabricante": "Dancor",
+      "modelo": "89-62 TJM",
+      "potenciaCv": 20,
+      "rotorMm": 190,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 67,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 93,
+        "paginas": [
+          93
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 46,
+          "qM3h": 62.7
+        },
+        {
+          "hMca": 50,
+          "qM3h": 60.8
+        },
+        {
+          "hMca": 52,
+          "qM3h": 56.8
+        },
+        {
+          "hMca": 54,
+          "qM3h": 55
+        },
+        {
+          "hMca": 56,
+          "qM3h": 53.1
+        },
+        {
+          "hMca": 58,
+          "qM3h": 51.3
+        },
+        {
+          "hMca": 60,
+          "qM3h": 47
+        },
+        {
+          "hMca": 62,
+          "qM3h": 44.3
+        },
+        {
+          "hMca": 64,
+          "qM3h": 38.6
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-93-25-0-208",
+      "fabricante": "Dancor",
+      "modelo": "89-62 TJM",
+      "potenciaCv": 25,
+      "rotorMm": 208,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 84,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 93,
+        "paginas": [
+          93
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 60,
+          "qM3h": 66.8
+        },
+        {
+          "hMca": 62,
+          "qM3h": 66.3
+        },
+        {
+          "hMca": 64,
+          "qM3h": 66.1
+        },
+        {
+          "hMca": 66,
+          "qM3h": 65.5
+        },
+        {
+          "hMca": 68,
+          "qM3h": 64.3
+        },
+        {
+          "hMca": 70,
+          "qM3h": 63.7
+        },
+        {
+          "hMca": 72,
+          "qM3h": 62.4
+        },
+        {
+          "hMca": 74,
+          "qM3h": 60.5
+        },
+        {
+          "hMca": 76,
+          "qM3h": 57.5
+        },
+        {
+          "hMca": 78,
+          "qM3h": 53.1
+        },
+        {
+          "hMca": 80,
+          "qM3h": 47.8
+        },
+        {
+          "hMca": 82,
+          "qM3h": 42.9
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-93-30-0-220",
+      "fabricante": "Dancor",
+      "modelo": "89-62 TJM",
+      "potenciaCv": 30,
+      "rotorMm": 220,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 94,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 93,
+        "paginas": [
+          93
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 74,
+          "qM3h": 66
+        },
+        {
+          "hMca": 76,
+          "qM3h": 65.5
+        },
+        {
+          "hMca": 78,
+          "qM3h": 64.4
+        },
+        {
+          "hMca": 80,
+          "qM3h": 62.9
+        },
+        {
+          "hMca": 82,
+          "qM3h": 60
+        },
+        {
+          "hMca": 84,
+          "qM3h": 57.8
+        },
+        {
+          "hMca": 86,
+          "qM3h": 54.6
+        },
+        {
+          "hMca": 88,
+          "qM3h": 51.2
+        },
+        {
+          "hMca": 90,
+          "qM3h": 46.5
+        },
+        {
+          "hMca": 92,
+          "qM3h": 40.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-93-40-0-234",
+      "fabricante": "Dancor",
+      "modelo": "89-62 TJM",
+      "potenciaCv": 40,
+      "rotorMm": 234,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 108,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 93,
+        "paginas": [
+          93
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 88,
+          "qM3h": 71.3
+        },
+        {
+          "hMca": 92,
+          "qM3h": 68.1
+        },
+        {
+          "hMca": 94,
+          "qM3h": 66.3
+        },
+        {
+          "hMca": 96,
+          "qM3h": 64.3
+        },
+        {
+          "hMca": 98,
+          "qM3h": 61.9
+        },
+        {
+          "hMca": 100,
+          "qM3h": 59
+        },
+        {
+          "hMca": 102,
+          "qM3h": 54.9
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-93-50-0-248",
+      "fabricante": "Dancor",
+      "modelo": "89-62 TJM",
+      "potenciaCv": 50,
+      "rotorMm": 248,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 127,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 93,
+        "paginas": [
+          93
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 96,
+          "qM3h": 71.9
+        },
+        {
+          "hMca": 98,
+          "qM3h": 71.4
+        },
+        {
+          "hMca": 100,
+          "qM3h": 70.8
+        },
+        {
+          "hMca": 102,
+          "qM3h": 70.1
+        },
+        {
+          "hMca": 104,
+          "qM3h": 69.6
+        },
+        {
+          "hMca": 106,
+          "qM3h": 69
+        },
+        {
+          "hMca": 108,
+          "qM3h": 68.3
+        },
+        {
+          "hMca": 110,
+          "qM3h": 67.4
+        },
+        {
+          "hMca": 112,
+          "qM3h": 66.5
+        },
+        {
+          "hMca": 114,
+          "qM3h": 65.7
+        },
+        {
+          "hMca": 116,
+          "qM3h": 61.3
+        },
+        {
+          "hMca": 118,
+          "qM3h": 58.5
+        },
+        {
+          "hMca": 120,
+          "qM3h": 55.2
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-95-20-0-203",
+      "fabricante": "Dancor",
+      "modelo": "105-50 TJM",
+      "potenciaCv": 20,
+      "rotorMm": 203,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 77,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 95,
+        "paginas": [
+          95
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 56,
+          "qM3h": 49
+        },
+        {
+          "hMca": 60,
+          "qM3h": 48.1
+        },
+        {
+          "hMca": 62,
+          "qM3h": 47.5
+        },
+        {
+          "hMca": 64,
+          "qM3h": 46.8
+        },
+        {
+          "hMca": 66,
+          "qM3h": 45.8
+        },
+        {
+          "hMca": 68,
+          "qM3h": 44.7
+        },
+        {
+          "hMca": 70,
+          "qM3h": 43.1
+        },
+        {
+          "hMca": 72,
+          "qM3h": 41.4
+        },
+        {
+          "hMca": 74,
+          "qM3h": 39.7
+        },
+        {
+          "hMca": 76,
+          "qM3h": 32.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-95-25-0-220",
+      "fabricante": "Dancor",
+      "modelo": "105-50 TJM",
+      "potenciaCv": 25,
+      "rotorMm": 220,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 95,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 95,
+        "paginas": [
+          95
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 74,
+          "qM3h": 48.7
+        },
+        {
+          "hMca": 76,
+          "qM3h": 48.4
+        },
+        {
+          "hMca": 78,
+          "qM3h": 48.1
+        },
+        {
+          "hMca": 80,
+          "qM3h": 47.8
+        },
+        {
+          "hMca": 84,
+          "qM3h": 47.2
+        },
+        {
+          "hMca": 86,
+          "qM3h": 46.7
+        },
+        {
+          "hMca": 88,
+          "qM3h": 45.8
+        },
+        {
+          "hMca": 90,
+          "qM3h": 44.9
+        },
+        {
+          "hMca": 92,
+          "qM3h": 41.5
+        },
+        {
+          "hMca": 94,
+          "qM3h": 32.8
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-95-30-0-235",
+      "fabricante": "Dancor",
+      "modelo": "105-50 TJM",
+      "potenciaCv": 30,
+      "rotorMm": 235,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 106,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 95,
+        "paginas": [
+          95
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 90,
+          "qM3h": 47.8
+        },
+        {
+          "hMca": 92,
+          "qM3h": 47.5
+        },
+        {
+          "hMca": 94,
+          "qM3h": 47
+        },
+        {
+          "hMca": 96,
+          "qM3h": 46.5
+        },
+        {
+          "hMca": 98,
+          "qM3h": 45.9
+        },
+        {
+          "hMca": 100,
+          "qM3h": 45.3
+        },
+        {
+          "hMca": 102,
+          "qM3h": 44.3
+        },
+        {
+          "hMca": 104,
+          "qM3h": 41
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-97-20-0-217",
+      "fabricante": "Dancor",
+      "modelo": "109-40 TJM",
+      "potenciaCv": 20,
+      "rotorMm": 217,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 85,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 97,
+        "paginas": [
+          97
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 52,
+          "qM3h": 41.5
+        },
+        {
+          "hMca": 54,
+          "qM3h": 41.1
+        },
+        {
+          "hMca": 56,
+          "qM3h": 40.6
+        },
+        {
+          "hMca": 58,
+          "qM3h": 40.2
+        },
+        {
+          "hMca": 60,
+          "qM3h": 39.7
+        },
+        {
+          "hMca": 62,
+          "qM3h": 39.1
+        },
+        {
+          "hMca": 64,
+          "qM3h": 38.6
+        },
+        {
+          "hMca": 66,
+          "qM3h": 38
+        },
+        {
+          "hMca": 68,
+          "qM3h": 37.4
+        },
+        {
+          "hMca": 70,
+          "qM3h": 36.8
+        },
+        {
+          "hMca": 72,
+          "qM3h": 36.1
+        },
+        {
+          "hMca": 74,
+          "qM3h": 35.3
+        },
+        {
+          "hMca": 76,
+          "qM3h": 34.5
+        },
+        {
+          "hMca": 78,
+          "qM3h": 33.7
+        },
+        {
+          "hMca": 80,
+          "qM3h": 32.7
+        },
+        {
+          "hMca": 82,
+          "qM3h": 31.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-97-25-0-235",
+      "fabricante": "Dancor",
+      "modelo": "109-40 TJM",
+      "potenciaCv": 25,
+      "rotorMm": 235,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 101,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 97,
+        "paginas": [
+          97
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 78,
+          "qM3h": 35.8
+        },
+        {
+          "hMca": 80,
+          "qM3h": 35.3
+        },
+        {
+          "hMca": 82,
+          "qM3h": 34.6
+        },
+        {
+          "hMca": 84,
+          "qM3h": 34
+        },
+        {
+          "hMca": 86,
+          "qM3h": 33.3
+        },
+        {
+          "hMca": 88,
+          "qM3h": 32.5
+        },
+        {
+          "hMca": 90,
+          "qM3h": 31.7
+        },
+        {
+          "hMca": 92,
+          "qM3h": 30.9
+        },
+        {
+          "hMca": 94,
+          "qM3h": 29.9
+        },
+        {
+          "hMca": 96,
+          "qM3h": 28.8
+        },
+        {
+          "hMca": 98,
+          "qM3h": 27.5
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-97-30-0-250",
+      "fabricante": "Dancor",
+      "modelo": "109-40 TJM",
+      "potenciaCv": 30,
+      "rotorMm": 250,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 119,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 2.5,
+      "bocalRecalquePol": 2.5,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 97,
+        "paginas": [
+          97
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 92,
+          "qM3h": 39.7
+        },
+        {
+          "hMca": 94,
+          "qM3h": 39.2
+        },
+        {
+          "hMca": 96,
+          "qM3h": 38.6
+        },
+        {
+          "hMca": 98,
+          "qM3h": 38
+        },
+        {
+          "hMca": 100,
+          "qM3h": 37.3
+        },
+        {
+          "hMca": 102,
+          "qM3h": 36.4
+        },
+        {
+          "hMca": 104,
+          "qM3h": 35.5
+        },
+        {
+          "hMca": 106,
+          "qM3h": 34.4
+        },
+        {
+          "hMca": 108,
+          "qM3h": 33.3
+        },
+        {
+          "hMca": 110,
+          "qM3h": 32.4
+        },
+        {
+          "hMca": 112,
+          "qM3h": 31.6
+        },
+        {
+          "hMca": 114,
+          "qM3h": 30.8
+        },
+        {
+          "hMca": 116,
+          "qM3h": 29.4
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-99-30-0-193",
+      "fabricante": "Dancor",
+      "modelo": "91-100 TJM",
+      "potenciaCv": 30,
+      "rotorMm": 193,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 52,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 6,
+      "bocalRecalquePol": 4,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 99,
+        "paginas": [
+          99
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 30,
+          "qM3h": 171.6
+        },
+        {
+          "hMca": 32,
+          "qM3h": 164.2
+        },
+        {
+          "hMca": 34,
+          "qM3h": 156.5
+        },
+        {
+          "hMca": 36,
+          "qM3h": 148.4
+        },
+        {
+          "hMca": 38,
+          "qM3h": 139.7
+        },
+        {
+          "hMca": 40,
+          "qM3h": 130.5
+        },
+        {
+          "hMca": 42,
+          "qM3h": 120.5
+        },
+        {
+          "hMca": 44,
+          "qM3h": 109.5
+        },
+        {
+          "hMca": 46,
+          "qM3h": 97
+        },
+        {
+          "hMca": 48,
+          "qM3h": 82.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-99-40-0-207",
+      "fabricante": "Dancor",
+      "modelo": "91-100 TJM",
+      "potenciaCv": 40,
+      "rotorMm": 207,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 64,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 6,
+      "bocalRecalquePol": 4,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 99,
+        "paginas": [
+          99
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 40,
+          "qM3h": 183
+        },
+        {
+          "hMca": 42,
+          "qM3h": 175.9
+        },
+        {
+          "hMca": 44,
+          "qM3h": 168.5
+        },
+        {
+          "hMca": 46,
+          "qM3h": 160.7
+        },
+        {
+          "hMca": 48,
+          "qM3h": 152.6
+        },
+        {
+          "hMca": 50,
+          "qM3h": 144
+        },
+        {
+          "hMca": 52,
+          "qM3h": 134.8
+        },
+        {
+          "hMca": 54,
+          "qM3h": 124.9
+        },
+        {
+          "hMca": 56,
+          "qM3h": 114.1
+        },
+        {
+          "hMca": 58,
+          "qM3h": 101.9
+        },
+        {
+          "hMca": 60,
+          "qM3h": 87.7
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-99-50-0-217",
+      "fabricante": "Dancor",
+      "modelo": "91-100 TJM",
+      "potenciaCv": 50,
+      "rotorMm": 217,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 75,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 6,
+      "bocalRecalquePol": 4,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 99,
+        "paginas": [
+          99
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 52,
+          "qM3h": 179.7
+        },
+        {
+          "hMca": 54,
+          "qM3h": 172.5
+        },
+        {
+          "hMca": 56,
+          "qM3h": 165
+        },
+        {
+          "hMca": 58,
+          "qM3h": 157.4
+        },
+        {
+          "hMca": 60,
+          "qM3h": 149.4
+        },
+        {
+          "hMca": 62,
+          "qM3h": 141.2
+        },
+        {
+          "hMca": 64,
+          "qM3h": 132.5
+        },
+        {
+          "hMca": 66,
+          "qM3h": 123.2
+        },
+        {
+          "hMca": 68,
+          "qM3h": 113.2
+        },
+        {
+          "hMca": 70,
+          "qM3h": 102.2
+        },
+        {
+          "hMca": 72,
+          "qM3h": 89.7
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-99-60-0-228",
+      "fabricante": "Dancor",
+      "modelo": "91-100 TJM",
+      "potenciaCv": 60,
+      "rotorMm": 228,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 84,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 6,
+      "bocalRecalquePol": 4,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 99,
+        "paginas": [
+          99
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 62,
+          "qM3h": 177.3
+        },
+        {
+          "hMca": 64,
+          "qM3h": 171.8
+        },
+        {
+          "hMca": 66,
+          "qM3h": 164.2
+        },
+        {
+          "hMca": 68,
+          "qM3h": 157.4
+        },
+        {
+          "hMca": 70,
+          "qM3h": 149.1
+        },
+        {
+          "hMca": 72,
+          "qM3h": 140.2
+        },
+        {
+          "hMca": 74,
+          "qM3h": 132.5
+        },
+        {
+          "hMca": 76,
+          "qM3h": 122.8
+        },
+        {
+          "hMca": 78,
+          "qM3h": 110.6
+        },
+        {
+          "hMca": 80,
+          "qM3h": 96.7
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    },
+    {
+      "id": "dancor-99-75-0-242",
+      "fabricante": "Dancor",
+      "modelo": "91-100 TJM",
+      "potenciaCv": 75,
+      "rotorMm": 242,
+      "estagios": 1,
+      "pressaoSemVazaoMca": 97,
+      "shutoffInferido": true,
+      "alturaMaximaSuccaoCatalogoMca": null,
+      "margemNpshMca": null,
+      "bocalSuccaoPol": 6,
+      "bocalRecalquePol": 4,
+      "frequenciaHz": 60,
+      "rotacaoRpm": 3500,
+      "polos": 2,
+      "fonte": {
+        "catalogo": "Dancor Catálogo geral 60 Hz",
+        "pagina": 99,
+        "paginas": [
+          99
+        ],
+        "condicao": "Tabela de seleção; somente pontos positivos publicados, fora das células sem valores; altura máxima como shut-off de referência, confirmar. Potência absorvida, NPSH e margem do fabricante pendentes."
+      },
+      "curvaHQ": [
+        {
+          "hMca": 70,
+          "qM3h": 179.2
+        },
+        {
+          "hMca": 72,
+          "qM3h": 173.2
+        },
+        {
+          "hMca": 74,
+          "qM3h": 167.5
+        },
+        {
+          "hMca": 76,
+          "qM3h": 161.2
+        },
+        {
+          "hMca": 78,
+          "qM3h": 154.1
+        },
+        {
+          "hMca": 80,
+          "qM3h": 147.8
+        },
+        {
+          "hMca": 82,
+          "qM3h": 141.3
+        },
+        {
+          "hMca": 84,
+          "qM3h": 132.9
+        },
+        {
+          "hMca": 86,
+          "qM3h": 123.7
+        },
+        {
+          "hMca": 88,
+          "qM3h": 113.6
+        },
+        {
+          "hMca": 90,
+          "qM3h": 103.9
+        },
+        {
+          "hMca": 92,
+          "qM3h": 93.1
+        }
+      ],
+      "alturasSobrecargaMca": [],
+      "alturasSemDadosMca": [],
+      "curvaNPSHr": null,
+      "curvaPotenciaAbsorvida": null,
+      "curvaRendimento": null
+    }
+  ]
+}

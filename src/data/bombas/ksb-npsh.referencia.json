@@ -1,0 +1,54 @@
+{
+  "versao": "0.17.15.3",
+  "folhas": [
+    {
+      "ids": [
+        "ksb-megabloc-080-050-250-1750-10-260"
+      ],
+      "pontos": [
+        [
+          15,
+          1.4
+        ],
+        [
+          20,
+          1.4
+        ],
+        [
+          25,
+          1.5
+        ],
+        [
+          30,
+          1.6
+        ],
+        [
+          35,
+          1.7
+        ],
+        [
+          40,
+          1.9
+        ],
+        [
+          45,
+          2.1
+        ],
+        [
+          50,
+          2.6
+        ],
+        [
+          55,
+          3.4
+        ],
+        [
+          60,
+          4.6
+        ]
+      ],
+      "fonte": "KSB Manual de curvas A2740/42/44.4 P/E/S/5, p. 48 (PDF 50), tamanho 50-250, 1750 rpm, Ø 260 mm; margem p. 2 do PDF",
+      "associacao": "Leitura gráfica aproximada; tamanho 50-250, rotação e rotor coincidem com Housing p. 20, mas edição e execução comercial precisam ser confirmadas. Não extrapolar. Acréscimo mínimo de 0,5 m."
+    }
+  ]
+}

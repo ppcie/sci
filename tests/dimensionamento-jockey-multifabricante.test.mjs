@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {selecionarJockey,idJockey,vazaoJockeyLmin} from '../src/lib/hidraulica/selecao-jockey.mjs';
+import {exemploReferencia,lerArquivo,CHAVE_COMPLEMENTOS} from '../src/lib/hidraulica/persistencia.mjs';
+const load=n=>JSON.parse(readFileSync(new URL('../src/data/bombas/'+n,import.meta.url),'utf8')).configuracoes;
+const sch=load('schneider-bt4-jockey-2025.piloto.json'),the=load('thebe-jockey.curvas.json'),all=[...sch,...the];
+const t=the.find(b=>b.modelo==='TBO-0509'),re=the.find(b=>b.modelo==='RE-16BV'&&b.potenciaCv===1.5);
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`);
+test('18 configurações distintas e pontos Thebe válidos',()=>{assert.equal(all.length,18);assert.equal(new Set(all.map(idJockey)).size,18);for(const b of the){assert.equal(b.succaoMaxMca,null);assert.ok(b.shutoffInferido);assert.ok(b.pontos.every(([h,q],i)=>h<b.shutoffMca&&q>0&&(!i||h>b.pontos[i-1][0])));}});
+test('TBO-0509: interpolação nas pressões de referência',()=>{near(vazaoJockeyLmin(t,71),.65/.06);near(vazaoJockeyLmin(t,81),.1375/.06);assert.equal(vazaoJockeyLmin(t,84),null);});
+test('RE-16BV 1,5 cv: interpolação correta',()=>{near(vazaoJockeyLmin(re,71),.992/.06);near(vazaoJockeyLmin(re,81),.524/.06);});
+test('C-3: uma opção econômica de cada marca',()=>{const r=selecionarJockey(all,81);assert.equal(r.opcoes.length,2);assert.equal(r.opcoes.find(c=>c.bomba.fabricante==='Thebe').bomba.modelo,'TBO-0509');assert.equal(r.opcoes.find(c=>!c.bomba.fabricante).bomba.modelo,'BPI BT4-0505E7');});
+test('escolha explícita da Schneider ou Thebe é mantida',()=>{for(const b of [sch[0],t])assert.equal(idJockey(selecionarJockey(all,81,idJockey(b)).candidata.bomba),idJockey(b));});
+test('modelo incompatível não é mantido',()=>{assert.notEqual(selecionarJockey(all,95,idJockey(t)).candidata?.bomba.modelo,t.modelo);assert.equal(selecionarJockey(all,500).candidata,null);});
+test('vazão excedente em ponto interno da banda invalida configuração',()=>{const b={...t,pontos:[[65,.5],[75,1.4],[80,.5]]};assert.equal(selecionarJockey([b],80).candidata,null);});
+test('JSON anterior e escolha da jockey continuam compatíveis',()=>{const a=exemploReferencia();assert.doesNotThrow(()=>lerArquivo(JSON.stringify(a)));const c=JSON.parse(a.dados[CHAVE_COMPLEMENTOS]);a.dados[CHAVE_COMPLEMENTOS]=JSON.stringify({...c,jockey:idJockey(t)});assert.equal(JSON.parse(lerArquivo(JSON.stringify(a)).dados[CHAVE_COMPLEMENTOS]).jockey,idJockey(t));a.dados[CHAVE_COMPLEMENTOS]=JSON.stringify({...c,jockey:42});assert.throws(()=>lerArquivo(JSON.stringify(a)));});

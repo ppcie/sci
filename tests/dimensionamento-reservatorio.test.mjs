@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {criarConfiguracaoReservatorio as criar,lerConfiguracaoReservatorio as ler,alturaGeometricaSucao as hs,POSICOES} from '../src/lib/hidraulica/reservatorio.mjs';
+const ctx={schema:1,uf:'PA',estado:'preliminar',versaoMotor:'0.15.1',atividade:'Escola',cnae:'',divisao:'E-1',tabela:'4E',metodo:'direto',ciMJm2:300,risco:'baixo',areaM2:2000,alturaM:0,pavimentos:1,populacao:200,tipo:2,rtiM3:8,configuracoes:[{dn:40,mangueiraM:30,vazaoLmin:150,pressaoMca:30,expedicoes:'simples',vazaoDoisJatosLmin:300}],pendencias:[],observacao:'Dados preliminares',criadoEm:1000};
+for(const p of POSICOES)test('seleção '+p+' preserva desnível não informado',()=>{const x=criar(ctx,p);assert.equal(x.posicao,p);assert.equal(x.alturaSucaoM,null);assert.deepEqual(ler(JSON.stringify(x),ctx),x);});
+test('sem contexto válido ou posição inválida não cria seleção',()=>{assert.throws(()=>criar(null,'nivel'));assert.throws(()=>criar(ctx,'outra'));});
+test('novo enquadramento ou tipo invalida escolha antiga',()=>{const raw=JSON.stringify(criar(ctx,'nivel'));assert.equal(ler(raw,{...ctx,criadoEm:1001}),null);assert.equal(ler(raw,{...ctx,areaM2:3000}),null);});
+test('estado inválido não é restaurado',()=>{const x=criar(ctx,'superior');for(const raw of [null,'{','{}',JSON.stringify({...x,schema:2}),JSON.stringify({...x,posicao:'x'}),JSON.stringify({...x,alturaSucaoM:0})])assert.equal(ler(raw,ctx),null);});
+test('convenção: reservatório acima favorece',()=>assert.equal(hs(0,4),-4));
+test('convenção: abaixo desfavorece',()=>assert.equal(hs(4,0),4));
+test('cotas coincidentes: zero',()=>assert.equal(hs(1.5,1.5),0));
+test('mesmo piso não implica Hs nulo',()=>assert.ok(Math.abs(hs(0.4,1.4)+1)<1e-12));
+test('cotas ausentes ou não finitas',()=>{for(const z of [null,undefined,NaN,Infinity,'4'])assert.throws(()=>hs(z,0));});
+test('não modifica parâmetros importados',()=>{const original=structuredClone(ctx);criar(ctx,'inferior');assert.deepEqual(ctx,original);});
